@@ -1,1 +1,454 @@
-[]
+[
+  {
+    "id": "2611.36865",
+    "title": "global stability of minkowski spacetime with borderline decay",
+    "authors": [
+      "dawei shen"
+    ],
+    "abstract": "we prove the global stability of minkowski spacetime for initial data with borderline decay. the maximal globally hyperbolic development is future causally geodesically complete and admits a global maximal-null foliation in its future region. the main difficulty in the case of borderline decay is the logarithmic divergence of certain nonlinear error terms when estimated using pointwise decay alone. we overcome this difficulty by establishing weighted flux and spacetime bulk estimates for both curvature and connection coefficients, which allow the nonlinear interactions to be controlled without any loss of decay.",
+    "submitted": "2026-11-27",
+    "categories": [
+      "math.ap",
+      "gr-qc",
+      "math.dg"
+    ],
+    "link": "https://arxiv.org/abs/2611.36865",
+    "filter_reason": "math.AP + gr-qc cross-listing",
+    "relevance_score": 3
+  },
+  {
+    "id": "2611.37146",
+    "title": "late-time asymptotics for scalar perturbations from hypersurfaces with a static end",
+    "authors": [
+      "stefanos aretakis"
+    ],
+    "abstract": "we study spherically symmetric solutions of the scalar wave equation arising from noncompact initial data on stationary, spherically symmetric, asymptotically flat black hole exteriors with a nondegenerate horizon. the spacelike initial hypersurface extends from the bifurcation sphere or a regular future-horizon cross-section to spatial infinity and has a static end: it agrees exactly with t = 0 for sufficiently large radius. the initial scalar field and its stationary time derivative have leading coefficients a and b and radial powers -p and -p-1, respectively, with remainders smaller by a positive power of the radius. the exponent p may be any real number. we obtain global late-time asymptotics for solutions arising from such data. for p = 3, the spatial tail contributes at the same order as the curvature-generated tail. we also derive logarithmic divergence of the scalar field multiplied by the radius towards null infinity for generic p = 1 data, the constant limit a+b at p = 0, and polynomial growth for generic p < 0 data.",
+    "submitted": "2026-11-27",
+    "categories": [
+      "gr-qc",
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2611.37146",
+    "filter_reason": "math.AP + gr-qc cross-listing",
+    "relevance_score": 3,
+    "matched_author": "Stefanos Aretakis"
+  },
+  {
+    "id": "2602.05061",
+    "title": "asymptotic expansion of the metric at null infinity",
+    "authors": [
+      "marc mars",
+      "gabriel sánchez-pérez"
+    ],
+    "abstract": "in this paper we analyze the conformal einstein equations to all orders at null infinity without imposing any restriction on the spacetime dimension, the topology of $\\mathscr{i}$, or fall-off conditions for the weyl tensor. in particular, we study how the equations constrain the geometry of null infinity when it is assumed to be foliated by cross-sections, not necessarily spheres. our approach is coordinate-free and treats the conformal factor $ω$ as a dynamical variable. after identifying the free data at $\\mathscr{i}$, we show that any two asymptotically flat spacetimes sharing the same free data at null infinity are necessarily isometric to infinite order. in addition, we provide a detached definition of null infinity and prove an existence theorem for asymptotically flat spacetimes solving the field equations to infinite order at $\\mathscr{i}$ realizing the prescribed initial data.",
+    "submitted": "2026-11-27",
+    "categories": [
+      "gr-qc",
+      "math.dg"
+    ],
+    "link": "https://arxiv.org/abs/2602.05061",
+    "relevance_score": 2,
+    "filter_reason": "mathematical cross-listing + keyword match"
+  },
+  {
+    "id": "2611.37134",
+    "title": "projective fundamental forms at de sitter infinity",
+    "authors": [
+      "jarosław kopiński",
+      "tyler valenti"
+    ],
+    "abstract": "the einstein equations constrain the geometry at infinity of asymptotically de sitter spacetimes. we formulate such constraints for smooth projective compactifications of order two in terms of higher fundamental forms of the projective boundary. the resulting relations link the boundary curvature data encoded by these forms to the asymptotic stress-energy tensor.",
+    "submitted": "2026-11-27",
+    "categories": [
+      "gr-qc",
+      "math.dg"
+    ],
+    "link": "https://arxiv.org/abs/2611.37134",
+    "relevance_score": 2,
+    "filter_reason": "mathematical cross-listing + keyword match"
+  },
+  {
+    "id": "2407.14781",
+    "title": "bernstein-von mises theorems for time evolution equations",
+    "authors": [
+      "richard nickl"
+    ],
+    "abstract": "we consider a class of infinite-dimensional dynamical systems driven by non-linear parabolic partial differential equations with initial condition $θ$ modelled by a gaussian process `prior' probability measure. given discrete samples of the state of the system evolving in space-time, one obtains updated `posterior' measures on a function space containing all possible trajectories. we give a general set of conditions under which these non-gaussian posterior distributions are approximated, in wasserstein distance for the supremum-norm metric, by the law of a gaussian random function. we demonstrate the applicability of our results to periodic non-linear reaction diffusion equations \\begin{align*} \\frac{\\partial}{\\partial t} u - δu &= f(u) \\\\ u(0) &= θ\\end{align*} where $f$ is any smooth and compactly supported reaction function. in this case the limiting gaussian measure can be characterised as the solution of a time-dependent schrödinger equation with `rough' gaussian initial conditions whose covariance operator we describe.",
+    "submitted": "2026-11-27",
+    "categories": [
+      "math.st",
+      "cs.na",
+      "math.ap",
+      "math.na",
+      "math.pr",
+      "stat.th"
+    ],
+    "link": "https://arxiv.org/abs/2407.14781",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2511.05670",
+    "title": "on semilinear damped wave equations with initial data in homogeneous sobolev spaces",
+    "authors": [
+      "mitsuhiro matsunaga"
+    ],
+    "abstract": "in this paper, we study semilinear damped equations $u_{tt}+u_t-δu=|u|^p$ with the initial data in $(\\dot{h}^{-γ}\\cap h^s)\\times(\\dot{h}^{-γ}\\cap l^2)$ with the dimension $n\\le 6$. chen-reissig(2023) studied the case $0<γ\\le\\min\\{\\frac{n}{2}, (-n+\\sqrt{n^2+16n})/4\\}$ and showed that the exponent $p_{\\mathrm{crit}}=1+4/(n+2γ)$ of $p$ distinguishes the time global existence and the blow-up of solution. in this paper, we discuss the case $γ\\ge\\min\\{\\frac{n}{2}, (-n+\\sqrt{n^2+16n})/4\\}$ and show that the critical exponent is not $1+4/(n+2γ)$ but $1+\\frac{2}{n}$ for $n=1,2$, and $(n+\\sqrt{n^2+16n})/(2n)$ for $3\\le n\\le 6$.",
+    "submitted": "2026-11-27",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2511.05670",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2511.06910",
+    "title": "profile of a touch-down solution to a nonlocal mems model with critical parameters",
+    "authors": [
+      "maissâ boughrara"
+    ],
+    "abstract": "this work investigates a generalisation of a mathematical model arising in the study of mems devices, described by the following parabolic equation on $[0,t)\\timesω$: $$\\partial_t v = δv + \\fracλ{(1-v)^{\\bar p}\\left( 1 + γ\\int_ω \\frac{1}{(1-v)^r}\\, dx \\right)^{q}} , \\qquad 0 \\leq v < 1,$$ where $ω\\subset \\mathbb{r}^n$ is a bounded domain and $λ, γ, \\bar p, q, r > 0$, in some critical regime for the parameters. we construct a solution with a prescribed profile, which quenches in finite time $t$ at exactly one interior point $a \\in ω$. moreover, we are able to provide an asymptotic description of the quenching profile.   we reformulate the problem as a blow-up problem to utilize the techniques employed in merle, zaag in 1997, duong, zaag in 2019 and duong, ghoul, kavallaris, zaag in 2022. the proof proceeds through two principal steps: a reduction to a finite-dimensional dynamical system and a classical topological argument employing index theory. the main challenge lies in managing the nonlocal integral term, which generates an additional gradient term when the problem is transformed into the blow-up framework. this situation is more delicate than the subcritical regime considered by duong, zaag in 2019. the critical setting treated by duong, ghoul, kavallaris, zaag in 2022, is useful for us, though not enough. indeed, we introduce new idea in this paper, in particular, for the dynamics in similarity variables.",
+    "submitted": "2026-11-27",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2511.06910",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2604.01244",
+    "title": "finite-time blow-up of the unified $θ$-dependent apex dynamics for the 3d axisymmetric euler equations and the 2d inviscid boussinesq equations",
+    "authors": [
+      "yaoming shi"
+    ],
+    "abstract": "we consider velocity fields that are homogeneous of degree one near the origin, for the 3d axisymmetric euler equations ($m=2$) and the 2d inviscid boussinesq equations ($m=1$) in the unified form $(em)$. at the origin these equations reduce to two evolution equations in time and in the polar angle $θ$: one for the square of the swirl, one for the mean $\\mathcal w$ of the two strain variables. this $θ$-dependent apex dynamics is a transport system for an angular vorticity profile. its angular biot--savart law leaves one constant free, the level of $\\mathcal w$, which is the harmonic part of the pressure and is determined by a solvability condition. in a log-angle variable, formal asymptotics predict that the level blows up like $(κ_m(t-t))^{-1}$. the explicit rate $κ_m$ is selected by taylor coefficients at the plane, and we prove that this selection follows from a decay estimate for one of them. computations confirm the rates for $1\\le m\\le4$ and show finite-time blow-up for $m=1$ and $m=2$. the blow-up is driven by the swirl, which becomes subdominant at the singular time; without swirl the solutions do not grow. we also give the pressure anisotropy at the two ends of the ridge for general scaling parameters, and show that the swirl-free part of $(em)$ is the axisymmetric euler system in dimension $m+1$.",
+    "submitted": "2026-11-27",
+    "categories": [
+      "nlin.si",
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2604.01244",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2611.17444",
+    "title": "dispersive decay for the modified benjamin-ono equation with small data",
+    "authors": [
+      "allison byars"
+    ],
+    "abstract": "we study the modified benjamin-ono equation for small, localized initial data where no solitons arise, and prove a dispersive estimate. unlike the standard benjamin-ono equation, the modified version is not known to be completely integrable, so we cannot rely on integrable systems tools. first, to manage the nonlocal hilbert transform in the linear part of the equation, we project the equation to positive and negative frequencies. we then combine wave packet testing of ifrim-tataru, the klainerman-sobolev vector field method, and a bootstrap argument.",
+    "submitted": "2026-11-27",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2611.17444",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2611.36841",
+    "title": "subsonic euler flows past an airfoil with an attached contact discontinuity in a semi-infinite nozzle",
+    "authors": [
+      "jun chen",
+      "xiaoguang you",
+      "aibin zang"
+    ],
+    "abstract": "for variable inlet data and prescribed downstream pressure, we prove the existence and uniqueness of two-dimensional steady subsonic euler flows past an airfoil attached to the entrance of a semi-infinite nozzle, with a contact discontinuity issuing from its cusped trailing edge. an euler--lagrange coordinate transformation is employed to decouple the elliptic--hyperbolic system and reduce the free boundary problem to a nonlinear elliptic problem in a fixed strip with a finite slit. to handle the resulting boundary degeneracy, we develop a new approach in which tubular neighbourhoods of the slit are excised to obtain lipschitz approximating domains. on these domains, barrier functions adapted to the contact discontinuity conditions are constructed in suitably chosen local comparison regions to obtain weighted hölder estimates independent of the tube thickness. these estimates allow us to pass to the limit and construct the desired flow.",
+    "submitted": "2026-11-27",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2611.36841",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2611.37064",
+    "title": "optimal decay and pointwise asymptotics for two dimensional schrödinger maps",
+    "authors": [
+      "ze li",
+      "xiaotong sun",
+      "lifeng zhao"
+    ],
+    "abstract": "the schrödinger map equation describes the evolution of the unit magnetization in an idealized isotropic ferromagnet under the exchange interaction. in two space dimensions, the equation is energy critical. beyond global well-posedness and scattering in the energy topology, a basic physical question is how rapidly the amplitude of a localized spin excitation decays and what waveform describes it as it spreads. for small, spatially localized initial perturbations of a constant state $q$, we prove that both $ϕ-q$ and $\\nablaϕ$ decay at the sharp rate $t^{-1}$ in $l_x^\\infty$, assuming only $h^{0^+}$ regularity for $\\nablaϕ_0$. we further show that a free schrödinger evolution in the tangent plane at $q$ gives the leading magnetization waveform with an error that is $o(t^{-1})$ uniformly in space. the proof combines the caloric gauge with the method of spacetime resonance. on the one hand, we exploit the negative derivative structure of the caloric connection and the fourier bound of the profile, to propagate frequency envelopes associated with the $\\dot{h}^{-\\frac{1}{2}}$ norm and the galilean type field along the heat flow and obtain decay in physical time. on the other hand, in the spacetime resonance analysis, we use the structure of the connection to track interactions between symbols and derivatives of the phase, where the hidden null structures are discovered.",
+    "submitted": "2026-11-27",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2611.37064",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2611.37084",
+    "title": "asymptotically self-similar finite-time blowups of the generalized constantin--lax--majda model and the 1d hou--luo model",
+    "authors": [
+      "de huang",
+      "xiangyuan li"
+    ],
+    "abstract": "we establish asymptotically self-similar finite-time blowups of the $a$-parameterized family of the generalized constantin--lax--majda model from $c_c^{\\infty}$ initial data for all $a\\leq 1$. our approach is based on a finite-codimensional stability analysis of the dynamic rescaling equation around the exact self-similar blowup profiles constructed by huang, qin, wang, and wei (arch. ration. mech. anal. 248, 22, 2024). following the same framework, we also give a purely analytic proof of the asymptotically self-similar finite-time blowup of the 1d hou--luo model from $c_c^{\\infty}$ initial data based on the exact self-similar blowup profile constructed by huang, qin, wang, and wei (commun. math. phys. 406, 243, 2025).",
+    "submitted": "2026-11-27",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2611.37084",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2611.37285",
+    "title": "logarithmic energy--dissipation estimates for radial chemotaxis systems in critical dimensions",
+    "authors": [
+      "xuan mao",
+      "meng liu",
+      "yuxiang li"
+    ],
+    "abstract": "inspired by mizoguchi--winkler (2014), we improve their sublinear estimates to a logarithmic energy--dissipation functional inequality associated with the parabolic--parabolic keller--segel system, valid for suitable radial function pairs in a disk.   our main application concerns the fully parabolic indirect chemotaxis system   \\begin{equation*}   \\begin{cases}   u_t=δu-\\nabla\\cdot(u\\nabla v),   v_t=δv-v+w,   w_t=δw-w+u   \\end{cases}   \\end{equation*}   with homogeneous neumann boundary conditions in a ball $b_r\\subset\\mathbb r^4$. a closed logarithmic spacetime energy--dissipation inequality is valid along the radial solution trajectory. consequently, for every prescribed supercritical mass $m>64π^2$, there exist smooth positive radially symmetric initial data with cell mass $m$ such that the corresponding classical solution blows up in finite time.",
+    "submitted": "2026-11-27",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2611.37285",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2611.37585",
+    "title": "a gentle introduction to the vortex layer cascade method: finite-time blow-up for the forced de gregorio equation",
+    "authors": [
+      "diego córdoba",
+      "josé antonio fuentes-mesa",
+      "luis martínez-zoroa"
+    ],
+    "abstract": "this paper offers a detailed introduction to the vortex layer cascade method through a toy model, the forced de gregorio equation on the real line. we show that for every $δ\\in(0,1)$, there exist a forcing term $f$, supported in $[-1,1]$ and bounded in $c^{0,1-δ}$ uniformly up to and including the blow-up time $t=1$, and a corresponding solution $w$, smooth and supported in $[-1,1]$ for $t\\in[0,1)$, such that $\\limsup_{t\\nearrow1}\\|w(\\cdot,t)\\|_{l^\\infty}=\\infty$. the singularity is produced by an infinite cascade of highly oscillatory layers, each of which is stretched and amplified by the flow of the previous ones.",
+    "submitted": "2026-11-27",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2611.37585",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2611.37722",
+    "title": "source recovery and finite-time blow-up for a generalized time-fractional kuramoto-sivashinsky equation",
+    "authors": [
+      "z. a. sobirov",
+      "r. b. norkulova"
+    ],
+    "abstract": "we study the recovery of an unknown time-dependent factor $f(t)$ in the source term $f(t)g(x,t)$ of a generalized kuramoto--sivashinsky equation with a caputo time-fractional derivative of order $β\\in(0,1)$. the problem is posed on $\\mathbb{r}$ and is supplemented with an integral overdetermination condition. for the linear equation, the inverse problem is reduced to a second-kind operator equation, and the quasinilpotency of the corresponding operator is used to establish existence, uniqueness, and stability. for the nonlinear equation, a successive approximation scheme combined with a priori estimates yields local existence and uniqueness in the schwartz space. stability estimates with respect to perturbations of the initial data and the integral observation are also obtained. finally, an explicit solution exhibiting finite-time blow-up is constructed, showing that the nondegeneracy condition on the integral observation alone does not guarantee global solvability.",
+    "submitted": "2026-11-27",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2611.37722",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2611.37745",
+    "title": "spacelike graphs with prescribed mean curvature and capillary boundary datum",
+    "authors": [
+      "lorenzo maniscalco"
+    ],
+    "abstract": "we study space-like graphs in minkowski space over bounded domains in $\\mathbb{r}^m$, with prescribed mean curvature $ρ$ and capillary boundary datum $ψ$. the corresponding equation is the euler--lagrange equation of a convex, nonsmooth functional. on any bounded convex domain $ω$, we prove that the graph of the minimiser contains no interior light segments whenever $ρ\\in l^{m-1}(ω)$ and $ψ\\in l^{m-1}(\\partialω)$ satisfy the compatibility condition. on a ball $b$, we also consider measures $ρ$ whose singular part is supported on a compact set $σ$ with $\\mathscr{h}^1(σ)=0$ and whose absolutely continuous part has a locally square-integrable density away from $σ$. for compatible data with $ψ\\in l^q(\\partial b)$ for some $q>1$, the minimiser solves the capillary problem weakly up to the boundary away from the closure of the union of its light segments.",
+    "submitted": "2026-11-27",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2611.37745",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2611.37818",
+    "title": "a closed speed--position sde for kdv solitons under multiplicative noise",
+    "authors": [
+      "justin holmer",
+      "katherine zhiyuan zhang"
+    ],
+    "abstract": "we study a korteweg--de vries soliton under small, spatially homogeneous multiplicative ito noise. building on the first-order speed and position model of de bouard and debussche and the closed amplitude equation of westdorp and hupkes, we prove a joint approximation for speed and position. we use a one-sided phase and measure speed by $c=-4λ$, where $λ$ is the isolated schrödinger eigenvalue in the kdv lax pair. isospectrality makes the deterministic kdv drift of $c$ vanish. for $t\\ge1$ and $s=ε^2t$ small, a closed two-dimensional sde approximates the spectral speed and $ε^2$ times the position with stopped maximal $l^2$ errors $o(ε\\sqrt s)$ and $o(εs^{3/2})$. the fixed tube survives with probability tending to one for every $1\\le t=o(ε^{-2})$. at $t=ε^{-2}/\\log^2(1/ε)$ these errors resolve the positive spectral ito drift and its accumulated contribution to position. we obtain second-order fluctuations, stopped and survival-conditioned means, and an $o(ε)$ bounded-lipschitz comparison for the normalized paths. the estimates transfer to geometric soliton coordinates.",
+    "submitted": "2026-11-27",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2611.37818",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2411.02490",
+    "title": "model-independent cosmology with joint observations of gravitational waves and $γ$-ray bursts",
+    "authors": [
+      "andrea cozzumbo",
+      "ulyana dupletsa",
+      "rodrigo calderón",
+      "riccardo murgia",
+      "gor oganesyan",
+      "marica branchesi"
+    ],
+    "abstract": "multi-messenger (mm) observations of binary neutron star (bns) mergers provide a promising approach to trace the distance-redshift relation, crucial for understanding the expansion history of the universe and, consequently, testing the nature of dark energy (de). while the gravitational wave (gw) signal offers a direct measure of the distance to the source, high-energy observatories can detect the electromagnetic counterpart and drive the optical follow-up providing the redshift of the host galaxy. in this work, we exploit up-to-date catalogs of $γ$-ray bursts (grbs) supposedly coming from bns mergers observed by the fermi $γ$-ray space telescope and the neil gehrels swift observatory, to construct a large set of mock mm data. we explore how combinations of current and future generations of gw observatories operating under various underlying cosmological models would be able to detect gw signals from these grbs. we achieve the reconstruction of the gw parameters by means of a novel prior-informed fisher matrix approach. we then use these mock data to perform an agnostic reconstruction of the de phenomenology, thanks to a machine learning method based on forward modeling and gaussian processes (gp). our study highlights the paramount importance of observatories capable of detecting grbs and identifying their redshift. in the best-case scenario, the gp constraints are 1.5 times more precise than those produced by classical parametrizations of the de evolution. we show that, in combination with forthcoming cosmological surveys, fewer than 40 gw-grb detections will enable unprecedented precision on $h_\\mathrm{0}$ and $ω_\\mathrm{m}$, and accurately reconstruct the de density evolution.",
+    "submitted": "2026-11-27",
+    "categories": [
+      "astro-ph.co",
+      "astro-ph.he",
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2411.02490",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2504.20144",
+    "title": "how black hole mimickers and shapiro-free lenses signal effective dark matter",
+    "authors": [
+      "lirui yang",
+      "will barker",
+      "tobias mistele",
+      "amel durakovic"
+    ],
+    "abstract": "we report the existence of two exotic compact objects in the leading relativistic model of modified newtonian dynamics, namely aether-scalar-tensor theory. this model is consistent with precision cosmology and gravitational wave constraints on tensor speed. black hole mimickers could subtly change observations: gravitational waves from their mergers might show unusual echoes or altered ringdown patterns, and images of their horizon-scale shadows might be slightly different from those of a true black hole. shapiro-free lenses are massless objects that deflect light without any gravitational time delay, producing distinctive lensing events. these predictions connect to ongoing and future gravitational-wave searches, horizon-scale imaging, and time-domain lensing surveys.",
+    "submitted": "2026-11-27",
+    "categories": [
+      "gr-qc",
+      "astro-ph.co",
+      "astro-ph.ga",
+      "astro-ph.he"
+    ],
+    "link": "https://arxiv.org/abs/2504.20144",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2601.18708",
+    "title": "on primordial black hole mass growth through radiative absorption",
+    "authors": [
+      "dimitris s. kallifatides",
+      "theodoros papanikolaou",
+      "emmanuel n. saridakis"
+    ],
+    "abstract": "whether primordial black holes (pbhs) can grow substantially through radiative absorption in the early universe remains an important question, particularly in connection with the origin of supermassive black holes. if the primordial plasma is treated as an unperturbed thermal bath, pbhs formed with a horizon-mass fraction $f_h\\gtrsim0.2$ are predicted to grow without bound. we revisit this problem, distinguishing the tightly coupled plasma, which is accreted hydrodynamically, from free-streaming neutrinos, which are captured kinetically, accounting also for the misner-sharp energy balance to formulate local radiation depletion. interestingly, the ingoing neutrino flux is found to be not locally depleted, whereas the energy deficit created by fluid accretion can only be redistributed within the sound horizon. with this causal depletion, we show that no self-similar growth is possible if the accessible reservoir is smaller than $1.4$ sound horizons, while the runaway pole at $f_h\\gtrsim0.2$ is replaced by a finite amplification. in particular, in the regime of validity of quasi-stationary capture, namely for $f_h\\lesssim0.25$, radiative absorption increases the pbh mass by at most a factor of $8$. these results reveal the crucial role of local energy availability in regulating pbh evolution and show that substantial pbh mass growth cannot be inferred from radiative absorption alone.",
+    "submitted": "2026-11-27",
+    "categories": [
+      "astro-ph.co",
+      "gr-qc",
+      "hep-ph"
+    ],
+    "link": "https://arxiv.org/abs/2601.18708",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2606.28151",
+    "title": "the effect of dark energy on the void-halo perpendicular alignments",
+    "authors": [
+      "geonwoo kang",
+      "jounghun lee"
+    ],
+    "abstract": "we report a numerical discovery that in a more rapidly accelerating spacetime, the galactic halos on void surfaces develop stronger perpendicular alignments with the directions toward the void centers. we utilize the halo catalogs from the abacussummit suite of simulations for $10$ different cosmologies that include one planck $λ$cdm, four $w$cdm and five $w_{0}w_{a}$cdm, which share the identical initial conditions except for the dark energy equation of state. for each cosmology, we identify the voids via the void-finder algorithm at $z=0.1$ and look for the void-surface galactic halos in the mass range of $11.5\\le \\log m/(h^{-1}\\,m_{\\odot})< 13$. then, we determine the probability density functions of the cosines of the angles, $p(\\cosθ)$, between the shape axes of void-surface galactic halos and the directions toward the void centers. the numerically obtained $p(\\cosθ)$ is fitted to an analytic single-parameter formula derived through an empirical modification of the linear perturbation theory. eliminating spurious signals caused by the differences in the mass and sphericity distributions of void-surface galactic halos among different cosmologies, we detect a clear net effect of dark energy on the strengths of the perpendicular alignments of void-surface galactic halos, quantified by the single parameter, $d_{t}$. noting that $d_{t}$ has higher values in the cosmologies where dark energy has more negative pressure and evolves more rapidly, we put forth a bilinear model for the difference in $d_{t}$ between the two cases of $w=-1$ and $w\\ne -1$: $δd_{t}(w_{0},w_{a}) = α(1+\\,w_{0})+β\\,w_{a}$, with two universal coefficients, $α$ and $β$. it is concluded that the perpendicular alignments of void-surface galactic halos should in principle be a powerful independent indicator of the dynamic nature of dark energy.",
+    "submitted": "2026-11-27",
+    "categories": [
+      "astro-ph.co",
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2606.28151",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2609.09192",
+    "title": "one gravity, many g's: generalized horizon entropy and gravitational susceptibility",
+    "authors": [
+      "yen chin ong"
+    ],
+    "abstract": "effective and thermodynamic derivations of gravity theory in the context of generalized entropy can give rise to multiple, and potentially varying, gravitational couplings, raising the question of which quantity should be identified with the physically measured newton constant. motivated by this ambiguity, we formulate the notion of gravitational susceptibility of the horizon. in spacetimes containing multiple horizons, if the entropy is a function on a multi-horizon state space, $s=s(a_1,a_2,\\cdots,a_n)$, then the derivatives of the entropy with respect to individual horizon areas define the horizon gravitational response coefficients. different horizons may possess distinct gravitational responses without requiring multiple fundamental gravitational couplings, analogous to direction-dependent response coefficients in macroscopic media. this framework naturally suggests the possibility that horizon entropies (such as the cosmological apparent horizon and a black hole horizon) can influence one another, which could explain the black hole-cosmology coupled \"black hole mass growth\" previously discussed in the literature.",
+    "submitted": "2026-11-27",
+    "categories": [
+      "gr-qc",
+      "hep-th"
+    ],
+    "link": "https://arxiv.org/abs/2609.09192",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2611.24954",
+    "title": "damour--solodukhin wormholes: matter sources, observational constraints, and accretion dynamics",
+    "authors": [
+      "g. alencar",
+      "v. h. u. borralho",
+      "t. m. crispim",
+      "marcos v. de s. silva"
+    ],
+    "abstract": "we investigate the physical realization and observational properties of damour--solodukhin wormholes within general relativity. we first construct an explicit matter source supporting this geometry, consisting of a phantom scalar field coupled to nonlinear electrodynamics, and examine both electric and magnetic configurations. we then study the propagation of photons and derive constraints on the wormhole deformation parameter $λ$ using event horizon telescope observations of sgr a*. we show that, for $λ^2 \\leq 1/2$, the shadow radius coincides exactly with the schwarzschild value, although the radial geometry continues to affect gravitational lensing and the structure of photon rings. using a thin accretion disk with a johnson su emissivity profile, we investigate the resulting optical images and examine the effects of the wormhole throat on their structure. finally, we analyze stationary relativistic accretion and demonstrate that, for identical boundary conditions, the energy density and particle number density are independent of $λ$ throughout the common exterior region, while the radial velocity retains an explicit dependence on the deformation parameter. we also derive the condition $0 < w < (1+4λ^2)^{-1}$ for the existence of an exterior sonic point. these results highlight the observational degeneracy between damour--solodukhin wormholes and schwarzschild black holes in the small-deformation regime, while identifying the geometric and dynamical effects through which this degeneracy may be investigated.",
+    "submitted": "2026-11-27",
+    "categories": [
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2611.24954",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2611.36795",
+    "title": "searching for continuous gravitational waves with gaia astrometric accelerations",
+    "authors": [
+      "song li",
+      "jinglong liu",
+      "hiromichi tagawa",
+      "shu-cheng yangl",
+      "fabo feng"
+    ],
+    "abstract": "gravitational waves (gws) induce coherent, time-dependent deflections in the apparent positions of distant sources. previous astrometric searches have used quasars to constrain the resulting proper-motion patterns. in this letter, we present the first search for continuous gws from individual supermassive black hole binaries using angular-acceleration estimates derived from stellar proper-motion differences between gaia dr2 and dr3. for gw periods long compared with gaia observing windows, the angular-acceleration response increases more rapidly toward shorter periods than the proper-motion response. we derive 95\\% credible upper limits on the strain amplitude under several astrometric-systematics treatments. the model including magnitude- and color-dependent frame rotation and a global glide yields the tightest observed limit among those tested, approximately $4\\times10^{-11}$ near $f_{\\mathrm{gw}}=10\\,\\mathrm{nhz}$. these results highlight the importance of modeling differential astrometric systematics in future astrometric gw searches.",
+    "submitted": "2026-11-27",
+    "categories": [
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2611.36795",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2611.37154",
+    "title": "gw231123: lensed, or just flexible?",
+    "authors": [
+      "iuliu cuceu",
+      "marie anne bizouard",
+      "nelson christensen"
+    ],
+    "abstract": "gw231123 is the most massive binary black hole merger observed, exhibiting strong waveform-model degeneracies and bayes factors up to $10^5$ favoring gravitational lensing. comparing four precessing waveform models with and without overlapping lensed images, we find that lensing collapses the evidence range between models from $4.35$ to $0.27$ decades. simulated unlensed signals reproduce these bayes factors and lower inferred spins by absorbing waveform mismatch and occam penalties. due to waveform systematics, the data cannot establish that gw231123 is lensed.",
+    "submitted": "2026-11-27",
+    "categories": [
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2611.37154",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2611.37949",
+    "title": "forward-modeled cosmo-astrophysical inference from binary black hole number counts with the einstein telescope",
+    "authors": [
+      "giovanni antinozzi",
+      "michele bosi",
+      "andrea lapi",
+      "simone mastrogiovanni",
+      "arianna scarpa",
+      "mario spera"
+    ],
+    "abstract": "gravitational-wave population studies are now a central tool for astrophysics and cosmology, but treat the merger-rate normalization as a nuisance parameter, as they primarily target the binary parameters. however, the merger rate carries additional information. we thus ask what binary black hole (bbh) number counts alone can constrain in the einstein telescope (et) era. we forward-model the bbh merger rate by convolving a data-driven, metallicity-resolved cosmic star formation history with sevn population-synthesis simulations of isolated binaries, and run a mock inference on the hubble constant $h_0$ and the common-envelope efficiency $α_{\\rm ce}$ for the 10 km triangular et. we predict about $10^5$ detections per year, roughly 60% of all bbh mergers. number counts alone cannot constrain $h_0$, but confine $(h_0,α_{\\rm ce})$ to a narrow degeneracy curve. if the model describes the true bbh population, $α_{\\rm ce}$ is recovered to about 5% ($2σ$) for a fiducial $α_{\\rm ce}=3$ with a flat prior on $h_0$, or 40% for $α_{\\rm ce}=1$; with $h_0$ known at the percent level, precision improves to better than 1% and about 7%. calibration tests show well-calibrated posteriors for the correct model regardless of fiducial values, and reject misspecified models. accuracy, however, is model dependent: changing the metallicity relation or delay-time distribution shifts the posterior by 25-100 times its poisson width. number counts thus offer an inexpensive consistency test of population models before a full spectral-siren analysis. in line with recent studies, our models overpredict the gwtc-5.0 local merger rate by a factor 4-9. the excess stems not from the star formation history but mainly from binaries undergoing common-envelope evolution after stable mass transfer, making these prescriptions a prime target for revision.",
+    "submitted": "2026-11-27",
+    "categories": [
+      "astro-ph.co",
+      "astro-ph.ga",
+      "astro-ph.he",
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2611.37949",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  }
+]
