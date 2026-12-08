@@ -1,1 +1,1193 @@
-[]
+[
+  {
+    "id": "2612.09084",
+    "title": "nonlinear stability of self-gravitating massive dirac fields in the near-minkowski regime",
+    "authors": [
+      "philippe g. lefloch",
+      "yue ma",
+      "weidong zhang"
+    ],
+    "abstract": "we establish the nonlinear stability of four-dimensional minkowski spacetime for the einstein equations coupled to a massive dirac field. for sufficiently small perturbations of asymptotically euclidean reference data, all future timelike and null geodesics of the maximal development are complete. we give a uniform decay estimate for the metric perturbation in both the original and the generalized wave coordinates. our estimates are intrinsic to the spinor bundle. a euclidean--hyperboloidal foliation connects the flux of the dirac current near the light cone with pointwise decay of the spinor in the timelike interior.",
+    "submitted": "2026-12-05",
+    "categories": [
+      "gr-qc",
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.09084",
+    "filter_reason": "math.AP + gr-qc cross-listing",
+    "relevance_score": 3
+  },
+  {
+    "id": "2612.09801",
+    "title": "linear perturbations of anti-de sitter with dissipative boundary conditions",
+    "authors": [
+      "andrea nützi"
+    ],
+    "abstract": "we show that linear perturbations of anti-de sitter spacetime in general relativity, that satisfy dissipative boundary conditions, decay inverse polynomially in time. the order of decay increases linearly with the regularity of the initial data. this extends previous work by holzegel-luk-smulevici-warnick on the linearized bianchi equations. our main tool is a new equivalent reformulation of the einstein equations with negative cosmological constant in terms of a maurer-cartan equation, similar to previous work about perturbations of minkowski spacetime. the formulation is for the full nonlinear einstein equations, in this paper we however only use it to study the linearized equations. we introduce gauge fixing conditions under which the linearized einstein equations about anti-de sitter spacetime are a symmetric hyperbolic system that is regular up to and including the conformal boundary. in this gauge, the global decay estimates for the weyl curvature are consequences of the symmetric hyperbolic system, the constraints propagate but are not needed to prove the estimates. the orthonormal frame and connection perturbations satisfy exponentially damped transport equations with inhomogeneity given by the weyl curvature, thus they decay as fast as the weyl curvature.",
+    "submitted": "2026-12-06",
+    "categories": [
+      "gr-qc",
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.09801",
+    "filter_reason": "math.AP + gr-qc cross-listing",
+    "relevance_score": 3
+  },
+  {
+    "id": "2612.09826",
+    "title": "on the late-time behavior of the non-tilted massless einstein--vlasov system in bianchi type vi$_0$ cosmologies",
+    "authors": [
+      "hamed barzegar",
+      "quentin vigneron"
+    ],
+    "abstract": "we study the late-time behavior of spatially homogeneous cosmological models of bianchi type vi$_0$ that contain massless collisionless particles with a reflection-symmetric distribution, i.e., non-tilted solutions of the massless einstein--vlasov system. for a radiation fluid, such models approach the collins solution. we show that this is not the case for collisionless radiation with a smooth distribution of particles. instead, we find a one-parameter family of self-similar solutions, which we call the generalized collins solutions, in which the particles move along the two slowly expanding directions, in both orientations. we prove that this family is future stable: every solution that starts close to it converges to one of its members, the geometry at a rate that we show to be sharp and the matter at a faster rate. the proof combines an energy method with a quantity that is conserved along the motion of every particle and divides the particles into classes that never mix. the particles that are not aligned with the slowly expanding directions either turn toward them, or lose their energy faster than the others.",
+    "submitted": "2026-12-06",
+    "categories": [
+      "gr-qc",
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.09826",
+    "filter_reason": "math.AP + gr-qc cross-listing",
+    "relevance_score": 3
+  },
+  {
+    "id": "2608.15988",
+    "title": "perturbative solutions for the bumblebee field in a schwarzschild background",
+    "authors": [
+      "demetre seturidze",
+      "don colladay"
+    ],
+    "abstract": "in this paper, we investigate the behavior of a vector field subject to a lorentz-violating quartic potential on a fixed schwarzschild background. we analyze the equilibrium configuration of the field and its linear perturbations. we show that the equilibrium solution and spherically symmetric perturbations are governed by a quadratic function whose properties determine their qualitative behavior. by requiring the background field to be real and finite, we derive bounds on the allowed parameters and identify critical cases in which the monopole perturbations become enhanced. we further derive asymptotic expressions for multipole perturbations near the event horizon and at spatial infinity.",
+    "submitted": "2026-12-07",
+    "categories": [
+      "gr-qc",
+      "hep-ph",
+      "math-ph",
+      "math.mp"
+    ],
+    "link": "https://arxiv.org/abs/2608.15988",
+    "relevance_score": 2,
+    "filter_reason": "mathematical cross-listing + keyword match"
+  },
+  {
+    "id": "2608.21193",
+    "title": "resonance crossings as entire functions of the koopman operator",
+    "authors": [
+      "priscilla canizares"
+    ],
+    "abstract": "astrophysical binaries formed by a stellar-mass compact object and a massive black hole are among the most promising sources for future space-based gravitational-wave detectors. these extreme mass-ratio inspiral (emri) systems are tracked coherently over more than 10^5 orbits, mapping detailed information about strong-field gravity. translating a detection into physical parameters requires models of comparable precision. one outstanding difficulty is the treatment of transient orbital resonances. in this work we address the problem through the spectrum of the time-evolution operator of classical mechanics, which acts linearly on phase-space functions and is known in dynamical-systems theory as the koopman operator. the eigenvalues of this operator over one radial cycle reach unity at a resonance, and the oscillations on the fast timescale are removed without a singularity at a crossing by choosing which function of the operator is applied. we demonstrate the approach on a kerr geodesic driven through the 3:2 crossing by a modelled forcing term. there the coefficient of the standard near-identity transformation diverges, while the finite-window generator attains its analytic bound to better than one part in 10^6. averaging over two crossing durations on each side of the crossing recovers the resonant jump with its predicted magnitude and phase dependence. we estimate from published flux variations on resonant geodesics that the resonant amplitude of the gravitational self-force reaches about a third of a percent of the adiabatic rate. finally, we integrate through a sequence of five low-order resonances with a single window that spans the whole sweep, and find that the crossings remain isolated and that their jumps accumulate as a sum with phases, with no separate treatment of each crossing.",
+    "submitted": "2026-12-06",
+    "categories": [
+      "gr-qc",
+      "astro-ph.sr",
+      "math.ds"
+    ],
+    "link": "https://arxiv.org/abs/2608.21193",
+    "relevance_score": 2,
+    "filter_reason": "mathematical cross-listing + keyword match"
+  },
+  {
+    "id": "2612.08523",
+    "title": "global $c^0$-inextendibility of charged kerr-newman deformations",
+    "authors": [
+      "bobby eka gunara"
+    ],
+    "abstract": "we prove global $c^0$-inextendibility for three classes of deformations of full charged rotating kerr-newman spacetimes and for their pullbacks to every connected cover. along a timelike curve converging to a continuous extension endpoint, the four-volume swept out by fixed-endpoint timelike homotopies of late segments tends to zero. at a ring with expanding axial circles, arbitrarily late segments on a timelike path sweep infinite four-volume although the supremum of proper time in the same fixed-endpoint causal classes tends to zero. this separation and global inextendibility persist under a time-periodic change of the axial metric coefficient. we also characterize timelike completeness throughout a class of axially controlled deformations by the divergence of two time integrals.",
+    "submitted": "2026-12-05",
+    "categories": [
+      "gr-qc",
+      "math-ph",
+      "math.dg",
+      "math.mg",
+      "math.mp"
+    ],
+    "link": "https://arxiv.org/abs/2612.08523",
+    "relevance_score": 2,
+    "filter_reason": "mathematical cross-listing + keyword match"
+  },
+  {
+    "id": "2612.10036",
+    "title": "reduction and superselection of general relativity on a null surface with boundary",
+    "authors": [
+      "oleksandra hrytseniak",
+      "luca mrini",
+      "aldo riello",
+      "michele schiavina"
+    ],
+    "abstract": "we compute the fully reduced phase space of general relativity on null hypersurfaces with boundary using the kijowski--tulczyjew (kt) procedure and hamiltonian reduction by stages. we find that, for the main choices of corner terms for the codimension $1$ presymplectic form considered in the literature (dirichlet, iyer--wald and adm-compatible) the resulting kt symplectic spaces of kinematical codimension $1$ configurations are equivariantly symplectomorphic up to an identification of the respective flux groups. the resulting symplectic space admits a hamiltonian action, setting up hamiltonian reduction by stages of the raychaudhuri and the damour constraints, including reduction by the action of residual corner carrollian boosts. the first-stage reduced space is weakly symplectic. under regularity assumptions, the fully reduced phase space is given the structure of a partial poisson manifold, whose admissible leaves are weakly symplectic and are labelled, at each of the two corners, by coadjoint orbits of the flux group $\\mathrm{diff}(s^2)\\ltimes c^\\infty(s^2)$ of corner diffeomorphisms and carrollian boosts. finally, we provide a description of reduction in terms of hamiltonian lie algebroids.",
+    "submitted": "2026-12-06",
+    "categories": [
+      "math-ph",
+      "gr-qc",
+      "hep-th",
+      "math.mp",
+      "math.sg"
+    ],
+    "link": "https://arxiv.org/abs/2612.10036",
+    "relevance_score": 2,
+    "filter_reason": "mathematical cross-listing + keyword match"
+  },
+  {
+    "id": "2612.11708",
+    "title": "operator-graph theory of bayesian networks: applications to binary black hole population inference and model classification",
+    "authors": [
+      "nathan steinle",
+      "aaron rossi",
+      "pablo misael contreras barron",
+      "margherita maria ferrari",
+      "samar safi-harb"
+    ],
+    "abstract": "bayesian networks are probabilistic graphical models built from conditional probability distributions (cpds) and are widely used in science. we present a formalism that combines operator theory and graph theory by representing each cpd of a bayesian network as the transition kernel of a bounded markov operator. this formalism is motivated by gravitational-wave astronomy, where growing catalogs of binary black hole (bbh) mergers are analyzed with hierarchical bayesian inference whose structure and computational cost remain open problems for future detectors, and by the observation that a bbh population model defines a bayesian network on a directed acyclic graph (dag). we prove that, under regularity conditions, hierarchical bayesian inference of a bbh population with selection effects admits an exact spectral representation: the posterior factors through a spectral embedding, an explicit bijection maps it to a spectral posterior, hyperparameter values are indistinguishable by the data exactly when their spectral coordinates coincide, and the singular values measure the information carried by the data. this opens a new direction in the mathematics of bayesian networks and provides a new way to do bbh population inference. population models differ either by their cpds on a fixed dag (level a) or by the dag itself (level b), and eliminating the per-event microphysics of population-synthesis models yields a subalgebra of their operator algebra. we present, to our knowledge, the first comprehensive classification of bbh population models, from parametric to population-synthesis models, and we show that formation-channel fractions are spectral coordinates whose identifiability and information content are set by the singular values of the forward operator, including when such fractions cannot be distinguished by the data. numerical applications to bbh catalogs are deferred to a companion paper.",
+    "submitted": "2026-12-07",
+    "categories": [
+      "astro-ph.he",
+      "astro-ph.co",
+      "gr-qc",
+      "math-ph",
+      "math.fa",
+      "math.mp",
+      "math.oa"
+    ],
+    "link": "https://arxiv.org/abs/2612.11708",
+    "relevance_score": 2,
+    "filter_reason": "mathematical cross-listing + keyword match"
+  },
+  {
+    "id": "2204.12754",
+    "title": "instability of multi-solitons for derivative nonlinear schr{ö}dinger equations",
+    "authors": [
+      "phan van tin"
+    ],
+    "abstract": "in \\cite{tin_paper3,tin_paper4}, the author proved the existence of multi-solitons for derivative nonlinear schrödinger equations, whereas similar results were shown for classical nonlinear schrödinger equations in \\cite{cots14,colits15}. the approach of \\cite{cots14,colits15} cannot be directly applied to derivative nonlinearities. to overcome this difficulty, we adopt the approach in \\cite{haoz94}, where a gauge transformation was used to handle derivative nonlinearities. subsequently, the stability of multi-solitons was established in \\cite{cowu18} and \\cite{taxu18}, while the instability of multi-soliton solutions was first proved in \\cite{cole11} for classical nonlinear schrödinger equations. in this paper, we adapt the approach of \\cite{cole11} and establish the instability of multi-solitons for derivative nonlinear schrödinger equations.",
+    "submitted": "2026-12-05",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2204.12754",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2207.09043",
+    "title": "invariance of symplectic capacity for hamiltonian pdes with non-compact nonlinear flows",
+    "authors": [
+      "sunghyun hong"
+    ],
+    "abstract": "kuksin extended the hofer-zehnder capacity to hilbert spaces and proved that it is preserved by hamiltonian flows which are compact perturbations of a linear flow. we extend the result to flows which are not. the capacity is defined by an increasing sequence of finite dimensional subspaces, and it is preserved by symplectic diffeomorphisms which are uniformly continuous on bounded sets, together with their inverses, and which map all but finitely many of these subspaces onto themselves. to approximate the flow by such maps, we truncate the part of the nonlinearity which has a smoothing effect and keep the part which has none. the flow of the kept part has to preserve these subspaces. under multilinear estimates of the type used in the local well-posedness theory of dispersive equations, the capacity of every bounded open set is preserved for short times, and for all times provided that the flow is global and bounded on bounded sets. this implies the nonsqueezing property. we give two applications on the one dimensional torus. for cubic schrödinger equations with dispersion $|d|^σ$, $σ>2$, the kept part consists of the resonant terms, and the capacity is preserved for all times. for the zakharov system under a non-resonance condition, the kept part is a quartic hamiltonian which depends only on the absolute values of the fourier coefficients and is obtained from the quadratic nonlinearity by the method of normal forms. here we obtain a local-in-time result, a result on time intervals whose length is inversely proportional to the mass of the schrödinger component, and a conditional global-in-time result. we also give a necessary condition for the method. the cubic schrödinger equation with second order dispersion violates it, although its flow has the nonsqueezing property.",
+    "submitted": "2026-12-05",
+    "categories": [
+      "math.ap",
+      "math.sg"
+    ],
+    "link": "https://arxiv.org/abs/2207.09043",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2604.21185",
+    "title": "analysis of the sine-gordon equation with a nonlinear $δ$-potential",
+    "authors": [
+      "sergio moroni",
+      "ramón g. plaza"
+    ],
+    "abstract": "this paper is devoted to the analysis of the following nonlinear wave equation \\[ u_{tt} - u_{xx} + (1 + qδ_0(x)) \\sin u = 0, \\] where $δ_0 = δ_0(x)$ is the dirac delta distribution centered at the origin and $q \\in \\mathbb{r}$ is a constant. equations of this form arise in the study of propagating solitons in the presence of a localized inhomogeneity. it is well-known that the cauchy problem for this equation is globally well-posed in an appropriate energy space. hence, in this paper we provide a description of stationary waves in the energy space, based on the parameter $q$. moreover, a criterion to determine the stability or instability of the stationary waves, which depends upon the sign of the parameter $q$, is established.",
+    "submitted": "2026-12-06",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2604.21185",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.08503",
+    "title": "finite-time blow-up of radial negative-energy solutions for the mass-critical biharmonic nonlinear schrödinger equation",
+    "authors": [
+      "leonard dinh"
+    ],
+    "abstract": "we resolve an open question of boulenger--lenzmann for the focusing mass-critical biharmonic nonlinear schrödinger equation \\[ i\\partial_tu=δ^2u-|u|^{8/n}u,\\qquad (t,x)\\in i\\times \\mathbb r^n, \\qquad n\\ge2. \\] we prove that every radial solution with negative energy and initial data in $h^2(\\mathbb r^n)$ blows up in finite time, both forward and backward. this removes the previously unresolved possibility of blow-up occurring only at infinite time. the proof uses a new exponentially localized virial argument, together with a radial interpolation estimate adapted to the fourth-order dispersion, and leads to a quartic riccati inequality forcing finite-time blow-up. we remark on the use of ai in this research, see statement of ai use.",
+    "submitted": "2026-12-05",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.08503",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.08549",
+    "title": "stability estimates for the magnetic schrödinger equation with partial data",
+    "authors": [
+      "xiaomeng zhao",
+      "ganghua yuan"
+    ],
+    "abstract": "in this paper, we study the inverse boundary value problem of stably determining themagnetic field and the electric potential of the magnetic schrödinger equation from the dirichlet-to-neumann map when all input dirichlet data supported on an open subset that is slightly larger than half of the boundary and all the corresponding neumann data measured on arbitrary open subset of the boundary. we obtain log-log-type estimate for the electric potential in a bounded domain with smooth boundary in $\\r^3$. if the domain is a ball, we obtain log-log-type estimate for the magnetic field and log-log-log-type estimate for the electric potential.",
+    "submitted": "2026-12-05",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.08549",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.08587",
+    "title": "space-like strong unique continuation for fully nonlinear parabolic equations",
+    "authors": [
+      "agnid banerjee",
+      "nicola garofalo"
+    ],
+    "abstract": "we establish space-like strong unique continuation for viscosity solutions of \\[ u_t = f(d^2u,du,u), \\] where $f$ is uniformly elliptic and globally lipschitz, is $c^{1,1}$ near $(m,p,z)=(0,0,0)$, and satisfies $f(0,0,0)=0$. if $u(\\cdot,0)$ vanishes to infinite order at one point, then $u(\\cdot,0)$ vanishes throughout the connected spatial domain. we do not assume convexity or concavity of $f$. the proof combines time regularity, elliptic boundary expansions on the final time slice, small-perturbation regularity, and linear parabolic unique continuation. a quadratic blow-up at the point of tangency allows us to use only the assumed $c^{1,1}$ regularity of $f$ in a neighborhood of $(m,p,z)=(0,0,0)$.",
+    "submitted": "2026-12-05",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.08587",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.08736",
+    "title": "existence and sharp asymptotics of positive radial solutions to an indefinite minkowski-curvature neumann problem",
+    "authors": [
+      "ao xiao"
+    ],
+    "abstract": "for a sign-changing weight with $\\int_{b_r}a(|x|)\\,dx<0$, we consider $-\\operatorname{div}\\left(\\frac{\\nabla u}{\\sqrt{1-|\\nabla u|^2}}\\right)=λa(|x|)g(u)$ in $b_r$, with $\\partial_νu=0$ on $\\partial b_r$. we prove existence of a positive radial solution for every $λ>0$ under sign and mass conditions on $a$, assumptions on $g$ near zero, and a weight-dependent lower bound on $g(s)/\\int_0^s g(t)\\,dt$ at infinity. for $g(s)=e^{s^p}-1$, $p>1$, an additional local positivity condition on the weight yields the asymptotic formula $(\\log(1/λ))^{1/p}+o(1)$ for the solution maximum as $λ\\to0^+$, uniformly over all positive radial solutions.",
+    "submitted": "2026-12-05",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.08736",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.08928",
+    "title": "sharp fujita criteria for semilinear heat equations on metric graphs",
+    "authors": [
+      "michael ruzhansky",
+      "berikbol t. torebek",
+      "zhipeng yang"
+    ],
+    "abstract": "we study the semilinear heat equation $u_t=δ_γu+φ(t)f(u)$ on metric graphs with polynomial or exponential heat decay. in the polynomial case, we obtain a sharp integral criterion for blow-up from every nonzero nonnegative datum in $l^1(γ)\\cap l^\\infty(γ)$. in the exponential case, an integrability condition gives global solutions for a nontrivial order interval of initial data.",
+    "submitted": "2026-12-05",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.08928",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.09056",
+    "title": "r-functions, darboux transformations, and the universality of spectral surgey",
+    "authors": [
+      "ahmed sebbar"
+    ],
+    "abstract": "one of the principal goals of this paper is to view nevanlinna--\\(r\\)-functions from both analytic and geometric perspectives. we study the topology of their space, the invariants that organize it, and analytic and spectral surgeries that produce new \\(r\\)-functions while revealing the underlying structure of the theory.   four constructions play a central role: the bargmann--schiffer lemma, which removes a real pole while preserving the nevanlinna class; the darboux transformation for one-dimensional schrödinger operators, which modifies discrete spectral data; crum's theorem, which packages iterated darboux transformations into a single wronskian formula; and mckean's addition law, which turns the same factorization mechanism into an isospectral and invertible operation. we relate these constructions through spectral measures, weyl--titchmarsh functions, green functions, and resolvent identities, emphasizing the distinction between direct transformations of weyl functions and additive modifications of herglotz representations.   more broadly, these examples illustrate a recurring principle: elementary singularities may be identified, extracted, inserted, or displaced while remaining within a distinguished analytic class. the same viewpoint appears in continued fractions, schur's algorithm, and the work of dufresnoy--pisot and chamfy. we also discuss carathéodory--toeplitz positivity and the construction of \\(r\\)-functions from negative logarithmic derivatives of real entire functions with only real zeros, including the laguerre--pólya class.",
+    "submitted": "2026-12-05",
+    "categories": [
+      "math.sp",
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.09056",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.09662",
+    "title": "blow-up criteria in anisotropic lebesgue spaces for the three-dimensional incompressible navier--stokes--landau--lifshitz system with dzyaloshinskii--moriya interaction and $v$-flow",
+    "authors": [
+      "hongyu lu",
+      "jihong zhao"
+    ],
+    "abstract": "in this paper, we establish three pressure-dependent blow-up criteria for local strong solutions to the three-dimensional incompressible navier--stokes--landau--lifshitz system with dzyaloshinskii--moriya interaction and $v$-flow. these criteria are formulated in terms of the pressure, its gradient, or a single directional derivative of the pressure in anisotropic lebesgue spaces, together with appropriate norms of the magnetization gradient. let $t_{*}$ be the maximal existence time of a local strong solution $(u,d)$. we prove that if $t_{*}<+\\infty$, then the following blow-up criteria hold: \\begin{equation*} \\int_{0}^{t_{*}}\\left( \\bigl\\|\\bigl\\|\\|p(\\cdot,t)\\|_{l^{p}_{x_1}}\\bigr\\|_{l^{q}_{x_2}}\\bigr\\|_{l^{r}_{x_3}}^κ +\\|\\nabla d(\\cdot,t)\\|_{\\dot {b}^0_{\\infty,\\infty}}^2 \\right)\\,dt=\\infty, \\end{equation*} with $\\frac{2}κ+\\frac{1}{p}+\\frac{1}{q}+\\frac{1}{r}=2$, $2\\leq p,q,r\\leq\\infty$, $1-\\bigl(\\frac{1}{p}+\\frac{1}{q}+\\frac{1}{r}\\bigr)\\ge0$; or \\begin{equation*} \\int_{0}^{t_{*}}\\left( \\bigl\\|\\bigl\\|\\|\\nabla p(\\cdot,t)\\|_{l^{p}_{x_1}}\\bigr\\|_{l^{q}_{x_2}}\\bigr\\|_{l^{r}_{x_3}}^κ +\\|\\nabla d(\\cdot,t)\\|_{\\dot {b}^0_{\\infty,\\infty}}^2 \\right)\\,dt=\\infty, \\end{equation*} with $\\frac{2}κ+\\frac{1}{p}+\\frac{1}{q}+\\frac{1}{r}=3$, $1\\leq p,q,r\\leq\\infty$, $1-\\bigl(\\frac{1}{2p}+\\frac{1}{2q}+\\frac{1}{2r}\\bigr)\\ge0$; or \\begin{equation*} \\int_{0}^{t_{*}} \\left( \\bigl\\|\\bigl\\|\\partial_3p(\\cdot,t)\\bigr\\|_{l^γ_{x_3}}\\bigr\\|_{l^α_{x_1x_2}}^κ + \\|\\nabla d(\\cdot,t)\\|_{\\dot {b}^0_{\\infty,\\infty}}^2 + \\|\\nabla d(\\cdot,t)\\|_{l^4}^4 \\right)\\,dt=\\infty, \\end{equation*} with $\\frac{2}κ+\\frac{1}γ+\\frac{2}α=k\\in[2,3)$, $\\frac{3}{k}\\leqγ\\leqα<\\frac{1}{k-2}$.",
+    "submitted": "2026-12-06",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.09662",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.10248",
+    "title": "linear hadamard ill-posedness of the 3d free-boundary incompressible ideal mhd at a rotating equilibrium",
+    "authors": [
+      "chengchun hao"
+    ],
+    "abstract": "we prove that the linearized free-boundary problem for the incompressible ideal magnetohydrodynamic (mhd) equations is hadamard ill-posed in three dimensions at the rotating equilibrium $u_0=x^\\perp$, $h_0=b x^\\perp$ ($0<b<1$) on the flat periodic cylinder $\\mathbb d\\times s^1_l$; the taylor sign condition fails nondegenerately. for each fixed angular index $m\\ge0$ and all large axial wavenumbers $k$ there is an eigenvalue $λ_k$ with $\\operatorname{re}λ_k=\\sqrt{(1-β)k}\\,(1+o(k^{-1}))$, $β=b^2$, admitting at fixed $m$ a sharp expansion in powers of $k^{-1/2}$ whose remainder is not uniform in $m$; on the cone $m\\leν_0\\sqrt k$ with $ν_0<μ_\\ast:=\\sqrt{(1-β)/β}$ the leading term $\\sqrt{(1-β)k-βm^2}$ is uniform in $m$. for every sobolev exponent $μ_0\\ge0$ and time $t_0>0$ there are data tending to zero in $h^{μ_0}$, with elevation in $h^{μ_0+1/2}$, whose velocity at $t_0$ is unbounded in $h^{μ_0}$; hadamard well-posedness fails. the magnetic tension $b^2m^2$ does not grow with $k$ while the rayleigh--taylor drive does, and at $k=0$ the two-dimensional dispersion relation is recovered. the growing branch is classified across the kruskal--schwarzschild transition, with degenerate roots on the imaginary axis. for the axial field $h_0=be_3$ with $m=0$ every root lies on the real or imaginary axis and $\\operatorname{re}λ\\le(2|b|)^{-1}$; for $m\\ne0$ at $k=0$ the field drops out and the euler rate $\\sqrt{m-1}$ returns.",
+    "submitted": "2026-12-07",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.10248",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.10322",
+    "title": "finite-time blow-up for axisymmetric euler equations with swirl",
+    "authors": [
+      "feng shao",
+      "dongyi wei",
+      "zhifei zhang"
+    ],
+    "abstract": "we consider the (unforced) 3-d incompressible euler equations on $\\mathbb r^3$. for any smooth divergence-free axisymmetric velocity $u_b\\in h^\\infty(\\mathbb r^3)$ without swirl, we construct a circulation $γ_0\\in c_c^\\infty(\\mathbb r^3)$ supported away from the symmetry axis, such that the euler solution with initial velocity $u_0:=u_b+(γ_0/r)e_θ$ blows up in finite time. we can choose $γ_0$ such that $\\|γ_0/r\\|_{l^\\infty}$ is arbitrarily small and the blow-up time is arbitrarily short. the proof follows a multi-scale cascade scheme.",
+    "submitted": "2026-12-07",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.10322",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.10423",
+    "title": "resonance, energy transfer and radiation damping for cubic klein-gordon equations in 2d",
+    "authors": [
+      "kai fan"
+    ],
+    "abstract": "in this paper, we study the two dimensional cubic klein-gordon equations with a potential $v$. we assume that the linear operator $b=\\sqrt{-δ+v+m^2}$ has a unique positive eigenvalue $ω$ satisfying either $\\frac{m}{3}<ω<m$ or $\\frac{m}{5}<ω<\\frac{m}{3}$. we establish the precise decay rate of the discrete mode due to energy transfer to the continuous spectrum, thereby extending the classical results of soffer and weinstein (1999) to two dimensions. our approach is based on a refined birkhoff normal form developed by lei, liu, yang in \\cite{lly1}, together with dispersive and weighted estimates.",
+    "submitted": "2026-12-07",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.10423",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.10614",
+    "title": "optimal logarithmic stabilization for a weakly degenerate wave equation with boundary feedback",
+    "authors": [
+      "dong-hui yang",
+      "mengze gu",
+      "ghadir shokor",
+      "yuanzhi zhou"
+    ],
+    "abstract": "this paper studies the boundary feedback stabilization of a degenerate wave equation on the unit square with velocity damping on the top boundary. using weighted sobolev spaces and the lumer--phillips theorem, we establish the generation of a contraction $c_0$-semigroup and obtain a modal decomposition. through resolvent analysis and the batty--duyckaerts theorem, we prove strong stability and establish a logarithmic energy decay estimate of order $[\\log(2+t)]^{-(2-α)}$ for initial data in the domain of the generator. we construct quasimodes to show that this rate is optimal.",
+    "submitted": "2026-12-07",
+    "categories": [
+      "math.ap",
+      "math.oc"
+    ],
+    "link": "https://arxiv.org/abs/2612.10614",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.10850",
+    "title": "finite-time blow-up for a dissipative $p$-biharmonic wave equation with logarithmic nonlinearity at arbitrary positive initial energy",
+    "authors": [
+      "guangyang fu",
+      "yichun zhao",
+      "jiang zhou"
+    ],
+    "abstract": "this paper investigates the initial-boundary value problem for a fourth-order strongly damped $p$-biharmonic wave equation with logarithmic nonlinearity in a bounded smooth domain. we first establish the local existence of weak solutions via the galerkin method. by constructing an auxiliary functional and an invariant unstable set combined with a modified concavity argument, we prove finite-time blow-up of weak solutions at arbitrarily positive initial energy, and derive an explicit upper bound for the maximal existence time.",
+    "submitted": "2026-12-07",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.10850",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.10876",
+    "title": "ground state solutions of nonlinear schrödinger equations with point interaction under the effect of general nonlinearities",
+    "authors": [
+      "alessio pomponio",
+      "tatsuya watanabe"
+    ],
+    "abstract": "this paper is devoted to the study of the nonlinear schrödinger equation with a repulsive point interaction at the origin in 3d. we are interested in the existence of ground state solutions for nonlinearities of berestycki-lions type. by considering the minimization on the pohozaev type set and by establishing a new energy inequality, we are able to obtain the existence of a ground state solution. some qualitative properties of ground state solutions are also investigated.",
+    "submitted": "2026-12-07",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.10876",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.11685",
+    "title": "conformal soliton resolution for the 3d energy-critical wave equation: elliptic and geometric equivalences",
+    "authors": [
+      "xuwen chen",
+      "justin holmer",
+      "shunlin shen"
+    ],
+    "abstract": "soliton resolution predicts that a nonlinear wave eventually separates into free radiation and finitely many traveling waves whose shapes are fixed up to translation and rescaling. we study this problem for forward-global solutions of the three-dimensional focusing energy-critical wave equation that remain bounded in the energy space. our earlier counterexamples exhibit a localized core whose shape continues to change through conformal transformations. we establish that allowing each core to vary within a fixed conformal orbit, while retaining a fixed velocity, makes soliton resolution equivalent to an isolation question for stationary solutions of the yamabe equation on the three-sphere. for each finite bound \\(b>0\\) on the total rest mass at any one velocity, the reformulated conjecture holds exactly when every nonzero stationary conformal orbit of mass at most \\(b\\) is isolated in the strong \\(h^1(\\mathbb s^3)\\) quotient topology on that mass range. equivalently, the associated length spaces are isolated in the gromov-hausdorff topology. in proving this equivalence, we settle the three-dimensional duyckaerts-kenig-merle rigidity conjecture for solutions with the compactness property, without a nondegeneracy assumption. combining this equivalence with the one-sign classification, the nodal energy gap, and our counterexamples, we obtain a finite threshold \\(b_0\\), strictly greater than twice the ground-state rest mass, such that the original fixed-profile conjecture holds for \\(0<b<b_0\\), including the nonradial case, and fails for every \\(b>b_0\\).",
+    "submitted": "2026-12-07",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.11685",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2510.07103",
+    "title": "unified dark matter and dark energy in a model of non-canonical scalar-tensor theory",
+    "authors": [
+      "nihal jalal pullisseri",
+      "sanil unnikrishnan"
+    ],
+    "abstract": "we consider a model of non-canonical scalar-tensor theory in which the kinetic term in the brans--dicke action is replaced by a non-canonical scalar field with lagrangian $\\mathcal{l}(x, ϕ) = λx^αϕ^β- v(ϕ)$, where $x = (1/2)\\,\\partial_μ ϕ\\partial^μ ϕ$, and $α$, $β$, and $λ$ are model parameters. this can be regarded as a simple non-canonical generalization of brans--dicke theory with a potential term, corresponding to the special case $α= 1$, $β= -1$, and $λ= 2ω_{bd}$, where $ω_{bd}$ is the brans--dicke parameter. considering a spatially flat friedmann--robertson--walker universe with scale factor $a(t)$, we show that in a matter-free universe, the kinetic term $λx^αϕ^β$ can yield a power-law solution $a(t) \\propto t^{n}$, with a maximum possible value of $n = (1+\\sqrt{3})/4 \\approx 0.683$. when $α\\geq 18$, this model can admit a solution $a(t) \\propto t^{2/3}$, thereby mimicking scale-factor evolution in a cold-dark-matter (cdm) dominated epoch in einstein's general relativity (gr). with the addition of a linear potential term $v(ϕ) = v_{0}ϕ$, we show that the model mimics the standard $λ$cdm-like evolution of the universe; the larger the value of $α$, the closer the evolution of $a(t)$ is to that in the $λ$cdm model based on einstein's gr. furthermore, with a power-law potential of the form $v(ϕ) = v_{0}ϕ^{r}$, the model yields the same scale-factor evolution $a(t)$ as that obtained in einstein's gr for a universe containing dark matter and dark energy with the dark energy part behaving as (i) quintessence dark energy ($w_{\\mathrm{de}} > -1$) when $r > 1$, (ii) phantom dark energy ($w_{\\mathrm{de}} < -1$) when $r < 1$, and (iii) a cosmological constant when $r = 1$.",
+    "submitted": "2026-12-06",
+    "categories": [
+      "gr-qc",
+      "astro-ph.co"
+    ],
+    "link": "https://arxiv.org/abs/2510.07103",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2602.12011",
+    "title": "pespace: a new tool for gpu-accelerated and auto-differentiable response generation and likelihood evaluation for space-borne gravitational wave detectors",
+    "authors": [
+      "rui niu",
+      "jianuo su",
+      "chang feng",
+      "wen zhao"
+    ],
+    "abstract": "we introduce a new tool to compute the response and likelihood functions for detectors including lisa, taiji, and tianqin, featuring gpu acceleration and automatic differentiation. parallel computation on gpu can significantly accelerate individual likelihood evaluation, and the gradient information provided by automatic differentiation may reduce the required number of likelihood evaluations, which together facilitate more efficient parameter estimation and offer more options for addressing new challenges in data analysis of space gw missions. we demonstrate gradient-based parameter estimation using the adaptive tempered sequential monte carlo, where automatic differentiation is essential in the inner rejuvenation kernel and the sampling parameter adaptation based on local curvature of posterior. this framework uses less runtime than two nested sampling methods in our tests. however, the gain may benefit from both the gradient-based sampling algorithm and batched likelihood evaluation, and is restricted to our sampler settings which are commonly used but not optimized. additionally, automatic differentiation offers accurate fisher matrices without tuning finite-difference steps. for the source configuration considered here, we find that the fisher matrix approximation agrees well with the bayesian posterior estimates when higher modes are included and the posteriors are locally approximately gaussian. finally, considering a typical massive black hole binary signal, we perform the full bayesian parameter estimation with the complete likelihood, illustrating that higher modes and the detector network can break parameter degeneracies and significantly improve the precision of parameter estimation.",
+    "submitted": "2026-12-05",
+    "categories": [
+      "gr-qc",
+      "astro-ph.im"
+    ],
+    "link": "https://arxiv.org/abs/2602.12011",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2603.17728",
+    "title": "electromagnetic radiation-reaction near black holes: orbital widening and the role of the tail",
+    "authors": [
+      "bakhtinur juraev",
+      "arman tursunov",
+      "zdeněk stuchlík",
+      "martin kološ",
+      "dmitri v. gal'tsov"
+    ],
+    "abstract": "we investigate the orbital evolution of a classical charged particle around a schwarzschild black hole immersed in an external, uniform magnetic field, taking into full account both local radiation-reaction and the nonlocal tail self-force arising in curved spacetime. starting from the dewitt-brehme equation and its landau-lifshitz reduction, we derive analytic expressions for the conservative and dissipative components of the electromagnetic self-force in both the weak-field (newtonian) and strong-field regimes. by implementing backward-in-time integration of the third-order dewitt-brehme equation alongside the second-order landau-lifshitz equation, we demonstrate that the so-called orbital widening effect persists even when the tail term is included, and that for astrophysically realistic charge-to-mass ratios the tail contribution to the trajectory is negligible. we further show that this widening is directly controlled by the product of the magnetic field and radiation-reaction parameters and can be captured in the newtonian limit. finally, we identify a scaling symmetry showing that simulations with moderate parameter values can accurately represent the dynamics in realistic astrophysical conditions, confirming that orbital widening is a robust phenomenon that can persist even in astrophysical black hole environments.",
+    "submitted": "2026-12-07",
+    "categories": [
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2603.17728",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2603.18129",
+    "title": "probing kerr black hole in a uniform bertotti-robinson magnetic field through astrophysical quasi-periodic oscillations",
+    "authors": [
+      "hamza rehman",
+      "sanjar shaymatov",
+      "saddam hussain",
+      "tao zhu"
+    ],
+    "abstract": "we investigate high-frequency quasi-periodic oscillations (qpos) around a kerr black hole immersed in a uniform bertotti-robinson magnetic field. the geodesic motion of test particles is analyzed by deriving the orbital, radial, and vertical epicyclic frequencies, which are subsequently employed to construct the parametric resonance (pr) and forced resonance (fr) models of twin-peak qpos. using observational data from the black hole x-ray binaries gro j1655-40, xte j1550-564, xte j1859+226, grs 1915+105, h1743-322, m82~x-1, and sgr~a$^{*}$, we constrain the black hole mass, spin, resonance radius, and dimensionless magnetic parameter $b=bm$ through a bayesian analysis based on dynamic nested sampling. the black hole mass, spin, and resonance radius are constrained by the observed qpo frequencies, whereas the magnetic parameter is constrained only through one-sided upper limits at the $90\\%$ credible level in both resonance models. the pr model generally favors relatively high spins, whereas the fr model prefers lower spin values for most sources. our results agree with expectation that qpo frequencies are considerably more sensitive to the black hole mass and spin than to the magnetic parameter. we further investigate the implications of the inferred parameter range by analyzing the properties of the innermost stable circular orbit together with the energy-flux and temperature profiles of geometrically thin accretion disks. we find that, for the posterior upper-limit values, the computed orbital and accretion-disk properties exhibit only very small departures from those of the kerr spacetime.",
+    "submitted": "2026-12-06",
+    "categories": [
+      "astro-ph.he",
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2603.18129",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2603.26442",
+    "title": "relativistic tidal disruption in black hole and wormhole backgrounds",
+    "authors": [
+      "pritam banerjee",
+      "kowsona chakraborty",
+      "niles mondal",
+      "tapobrata sarkar"
+    ],
+    "abstract": "black holes (bhs) and wormholes (whs) are characterized by distinct spacetime geometries, whose differences become pronounced close to the central objects. a useful way to probe such differences is via the dynamics of stellar tidal disruption events in the regime of strong gravity. here, using a general relativistic smoothed particle hydrodynamics code inspired from an algorithm developed by liptai and price, we perform a suite of numerical simulations of solar mass polytropic stars in the background of supermassive schwarzschild bhs and similar mass exponential whs. important differences between the two geometries near the bh event horizon or the wh throat are revealed by the distinct outcomes of such events. for a given impact parameter, bh backgrounds lead to greater tidal stripping compared to wh ones and further, the critical impact parameter, beyond which the star undergoes full tidal disruption, is consistently higher for wh backgrounds compared to bhs. we further compare the fallback rates and the gravitational wave signals in the two backgrounds, and discuss how such differences, together with their degeneracy with the encounter parameters, could be used to tell the two backgrounds apart.",
+    "submitted": "2026-12-07",
+    "categories": [
+      "astro-ph.he",
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2603.26442",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2603.29704",
+    "title": "on the mapping between bound states and black hole quasinormal modes via analytic continuation: a spectral instability perspective",
+    "authors": [
+      "guan-ru li",
+      "wei-liang qian",
+      "xiao-mei kuang",
+      "ramin g. daghigh",
+      "jodin c. morey",
+      "michael d. green",
+      "peng xu",
+      "rui-hong yue"
+    ],
+    "abstract": "in this work, we investigate the relation between bound states and quasinormal modes within black hole perturbation theory in the context of spectral instability. our analysis indicates that the reliability of such spectral mapping stretches beyond the domain of validity of the analytic continuation employed to connect the perturbative bound-state problem to the corresponding open-system dynamics. however, for the numerical scheme proposed by völkel to work, the transformations of the metric parameters must be carried out in a region where the underlying taylor expansion is convergent. as analytically accessible explicit examples, we explore the perturbed delta-function and pöschl-teller potential barriers. for the latter, we construct two distinct perturbative setups for which the convergence of the series expansion involved in the perturbation theory can be rigorously controlled. when the deformation is placed near the potential's extremum, the resulting corrections to the bound-state energies can be analytically continued to yield perturbed quasinormal frequencies, in agreement with known semi-analytic results. in contrast, when the perturbation is localized asymptotically far from the compact object, the bound states are only mildly modified and are accurately described by a perturbative expansion to the first order. however, the associated analytic continuation yields a strongly deformed spectrum that shows no clear connection to the quasinormal modes. these findings contribute to the effort to scrutinize the conditions under which bound states faithfully encode quasinormal spectra and to shed light on the underlying physics of black hole spectral instability.",
+    "submitted": "2026-12-07",
+    "categories": [
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2603.29704",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2604.11894",
+    "title": "thermodynamics of chern-simons ads$_5$ black holes coupled to $\\mathrm{su}(2)$ solitons",
+    "authors": [
+      "laura andrianopoli",
+      "dušan đorđević",
+      "olivera miskovic"
+    ],
+    "abstract": "we investigate properties of the five-dimensional chern--simons ads black hole coupled to $\\mathrm{su}(2)$ solitons by means of a minisuperspace approximation adapted to static, spherically symmetric configurations. the reduced action reproduces the known branch of solutions and provides a variational framework in which the boundary terms determine the conserved quantities and their conjugate variables. in particular, we recover the energy and the $\\mathrm{u}(1)$ charge previously obtained by hamiltonian methods. the euclidean action yields an entropy satisfying the first law of black hole thermodynamics. in contrast to many other torsional black hole models, the axial torsion parameter, describing the secondary black hole hair, contributes nontrivially to the entropy. the expression for the entropy obtained in this way is further confirmed by the other two methods found in the literature.",
+    "submitted": "2026-12-05",
+    "categories": [
+      "hep-th",
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2604.11894",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2605.15160",
+    "title": "n-body next-to-leading order gravitational spin-orbit interaction via effective field theory",
+    "authors": [
+      "leonardo wimmer",
+      "hideyuki tagoshi"
+    ],
+    "abstract": "using the post-newtonian effective field theory (pn-eft, also called nrgr) formalism for spinning gravitating bodies, we derive the next-to-leading-order (nlo) spin-orbit potential and hamiltonian for a system of $n$ spinning bodies in general relativity. this extends the eft treatment of the binary case to arbitrary $n$. we present two derivations: one in the generalized canonical gauge, and one based on the covariant spin supplementary condition (ssc), followed by a noncanonical transformation to canonical variables. in both approaches, the contributions beyond the binary case come from three-body diagrams and from acceleration-dependent terms. in the covariant-ssc derivation, the noncanonical transformation also requires a term that was not included in the earlier binary eft derivation and affects only systems with $n\\ge3$. the canonical hamiltonians obtained from the two eft routes agree with the known adm $n$-body hamiltonian of hartung and steinhoff up to a canonical transformation.",
+    "submitted": "2026-12-07",
+    "categories": [
+      "gr-qc",
+      "hep-th"
+    ],
+    "link": "https://arxiv.org/abs/2605.15160",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2605.26124",
+    "title": "astrophysical environment around a black hole in the braneworld and its optical signatures",
+    "authors": [
+      "m. f. fauzi",
+      "a. o. latief",
+      "a. sulaksono"
+    ],
+    "abstract": "we investigate the impact of braneworld theory on the astrophysical environment surrounding a black hole. the black hole is sourced by localized matter from the bulk, which could describe both regular and singular (schwarzschild) black hole. in this work, we particularly focus on the singular case. employing an einstein cluster description for the environment, we find that the anisotropic nature of the cluster, coupled with finite brane tension, leads to a weakening of gravity due to the quadratic and nonlocal corrections to the effective four-dimensional field equations. consequently, this effect can prevent horizon formation within the environment. applying current constraints on the brane tension derived from neutron star observations, we demonstrate that this effect is particularly relevant for sub-stellar mass black holes embedded in compact environments. furthermore, we investigate the optical signatures of finite brane tension in this scenario, specifically focusing on the black hole shadow and einstein ring radii. we show that the einstein ring radius decreases with a smaller brane tension, whereas the black hole shadow radius increases, which somewhat contradicts the weakening of gravity. ultimately, these two observables may jointly serve to constrain the value of the brane tension in very specific astrophysical scenarios.",
+    "submitted": "2026-12-07",
+    "categories": [
+      "hep-th",
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2605.26124",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2606.07243",
+    "title": "wick-connected theories and lorentz violation",
+    "authors": [
+      "niklas götzberger",
+      "anamaria hell"
+    ],
+    "abstract": "we consider double wick rotation in field theories, which analytically continues the time coordinate and then reinterprets one of the spatial directions as the new lorentzian time. we show that if lorentz invariance is absent, wick-connected theories are no longer necessarily equivalent. we study the propagating modes, unitarity and renormalizability of such wick-connected theories, discussing the cases when the lorentz-invariance is explicitly or spontaneously broken. finally, we provide concrete criteria for when properties of the theories fail to translate between these theories.",
+    "submitted": "2026-12-07",
+    "categories": [
+      "hep-th",
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2606.07243",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2607.08619",
+    "title": "beyond black hole spectroscopy: quasinormal mode contamination by massless scalars",
+    "authors": [
+      "miguel yulo asuncion",
+      "giovanni d'addario",
+      "thomas p. sotiriou"
+    ],
+    "abstract": "testing general relativity (gr) with black hole ringdowns has conventionally focused on attempting to detect shifts away from the quasinormal mode (qnm) frequencies of the kerr metric. it has recently been argued, however, that the ringdown signal will also be contaminated with the qnm frequencies of any new fields that are present in a beyond-gr scenario, provided that they couple nonminimally to gravity. we study black hole perturbations for the shift-symmetric horndeski action, which includes all interactions between a massless scalar and gravity that lead to second order equations upon variation. we perturb linearly in the field and also employ a perturbative expansion in the scalar charge per unit black hole mass, $q$. assuming that the scalar amplitude is suppressed by $q$, we demonstrate that, to order $q^2$, the coupling between the scalar and the gauss-bonnet invariant is the only term that contributes to both frequency shifts and contamination, and that the two effects appear at the same perturbative order. if the assumption about the suppression of the scalar amplitude is relaxed, contamination can appear at leading order in $q$, and hence dominate over frequency shifts. in this case, contamination also receives subleading corrections from an additional coupling",
+    "submitted": "2026-12-07",
+    "categories": [
+      "gr-qc",
+      "astro-ph.he",
+      "hep-th"
+    ],
+    "link": "https://arxiv.org/abs/2607.08619",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2607.14173",
+    "title": "novel topological subclass in bardeen ads black holes",
+    "authors": [
+      "yu-die wan",
+      "peng zhao",
+      "zheng-wen long"
+    ],
+    "abstract": "based on the phi-mapping topological current theory, we investigate thermodynamic topology of genuine regular bardeen ads black holes, which reside on a constrained sub-parameter manifold of the generalized bardeen-ads-class solution family from nonlinear electrodynamics. using numerical computations at representative ads radii l=1 and l=15, we identify a novel secondary subclass w-tilde(0-) nested inside the fundamental w(0-) topological family, refining its internal-branch structure within the established five-class-four-subclass framework for black-hole thermodynamics. this new subclass yields zero global topological charge w=0 with inner-outer horizon winding-number signature [-,+]. a key difference from canonical w(0-) appears in the low-temperature limit beta -> infinity: w-tilde(0-) admits coexisting stable and unstable small-black-hole solutions, while standard w(0-) has no valid black-hole states here. unlike canonical w(0-), which extends topology via embedded [+,-] conjugate winding-number pairs, w-tilde(0-) forms by appending one stable branch to the end of the base solution sequence. two critical couplings m-hat_01 and m-hat_02 partition the parameter space: type-i black holes (m_0 >= m-hat_01) and type-ii configurations (m-hat_02 < m_0 < m-hat_01) belong to w-tilde(0-), whereas 0 < m_0 <= m-hat_02 recovers conventional w(0-) topology. our numerics confirm the self-consistency of thermodynamic-topological formalism for singularity-free regular black holes, improve tailored topological criteria for nonlinear-electrodynamics regular black holes, and provide theoretical references for future topological studies of higher-dimensional rotating regular black holes.",
+    "submitted": "2026-12-06",
+    "categories": [
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2607.14173",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2607.22787",
+    "title": "probing dark matter substructure with wave-optics distortions of strongly lensed lisa gravitational waves",
+    "authors": [
+      "tonghua liu",
+      "kai liao",
+      "marek biesiada",
+      "jieci wang"
+    ],
+    "abstract": "a foreground galaxy can produce several delayed copies of the gravitational-wave chirp from a merging black-hole binary. a close passage by a dark matter subhalo can distort a copy through diffraction. if the density also fluctuates between subhalos, even a wave passing far from their centres can acquire a distortion. how often does a measurable imprint remain once the masses and spins are fitted from the same chirp? we simulate the same 132 lens systems for the laser interferometer space antenna (lisa), fit each noisy image, and combine the residual power across images of the same system. at a nominal 5\\% false-alarm probability, 9.2\\% of system trials exceed the threshold for cold dark matter and 8.2\\% when self-interactions redistribute mass inside the same subhalos. adding correlated host fluctuations at an illustrative fuzzy-dark-matter particle mass of $10^{-21}\\,\\mathrm{ev}$ raises the fraction to 24.1\\%. this fraction remains highest under the least favourable assignment of uncertain fits. thus the number of systems with excess residual power is sensitive to the spatial distribution of matter even when a single distortion has more than one possible origin.",
+    "submitted": "2026-12-07",
+    "categories": [
+      "astro-ph.co",
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2607.22787",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2608.08660",
+    "title": "thermodynamic stability and geometric thermodynamics of charged black holes in rastall-massive gravity under quintessence",
+    "authors": [
+      "mohamed chabab",
+      "samir iraoui",
+      "hicham sriba"
+    ],
+    "abstract": "in the present paper, we derive a new charged black hole solution embedded in a quintessence field within a framework combining the rastall and massive gravity, {in a spacetime without an explicit cosmological constant}. we interpret the integration constant associated with the structural properties of the quintessence field as a thermodynamical variable. in this context, several limiting cases have been explored with the aim to shed light on the role of the model parameters. then, we analyze the thermodynamic properties and stability of the charged black holes {in the absence of an explicit cosmological constant}, where the quintessence field is characterized by the state parameter \\( ω_q = -2/3 \\). detailed studies are performed to see how the various parameters affect phase transitions between small and large black holes. in particular, we establish a connection between the impact parameter and unstable circular photon orbits with the thermodynamic phase transitions. our analysis suggests that the photon sphere observables could provide an indirect observational signature of black hole thermodynamic critical transitions. generally, thanks to the effective contribution of the quintessence parameter, we found that the overall thermodynamic behavior basically resembles that of the charged anti-de sitter black hole with thermal features analogous to those of a van der waals fluid. finally, we have checked these findings using thermodynamic geometry with the quevedo metric. our results show that the critical behavior derived from the standard thermodynamics is consistent with geothermodynamic description, where the phase structure and divergence points coincide with those identified from heat capacity and gibbs free energy analysis.",
+    "submitted": "2026-12-06",
+    "categories": [
+      "hep-th",
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2608.08660",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2609.01331",
+    "title": "gravitational-wave signatures of primordial black hole clusters and the imprint of an early dense-core collapse",
+    "authors": [
+      "marc barceló-sastre",
+      "juan garcía-bellido"
+    ],
+    "abstract": "primordial black holes (pbhs) are expected to be born essentially non-spinning, so any spin measured in a pbh population must be dynamically generated. using direct $n$-body simulations with nbody6++gpu, modified to treat nearly parabolic dynamical-capture mergers, we explore under which conditions an initially non-spinning pbh cluster can develop the spin, mass and stochastic-background signatures that gravitational-wave observations are sensitive to. this work is a proof of concept and a study of mechanisms, not a claim of a direct connection with a specific cosmological model. we assume that pbhs are born in bound clusters, as can happen in some models with non-gaussian primordial fluctuations, with a mass spectrum motivated by the thermal history of the universe and truncated near $50-80\\,m_\\odot$. we simulate two independent blocks: parsec-scale clusters followed over a hubble time, and a compact, short-lived core of massive pbhs, an additional assumption beyond clustering that is a prediction of some cosmological models. we find that parsec-scale clusters alone do not generate a spinning subpopulation, and that their observable output is a population of ejected binaries whose masses follow the high-mass end of the initial spectrum. the collapse of a compact core, instead, can generate spin through a burst of nearly parabolic mergers and leaves a distinct imprint in the stochastic background in the lisa band. if no spinning subpopulation is needed to explain the data, the core is not needed; if it is, an early compact phase has to be included, and a mass function truncated near $50\\,m_\\odot$ is more consistent with the spin data. our approach connects observations with simulations, so that future work can ask which cosmological models could provide the required initial conditions.",
+    "submitted": "2026-12-06",
+    "categories": [
+      "gr-qc",
+      "astro-ph.co"
+    ],
+    "link": "https://arxiv.org/abs/2609.01331",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.08514",
+    "title": "gravitational wave detection of ultra-compact binary sources using the ida and usgs seismic arrays",
+    "authors": [
+      "ray abma"
+    ],
+    "abstract": "four sources of gravitational waves have been detected using low frequency seismic arrays. three of these sources, j0806.3+1527, j153932.16+502738.8, and ztf j2243+5242, are ultra-compact binary white dwarf star systems. another source is m31 ucxb-1, a recently discovered white dwarf star orbiting a black hole in the bulge of m31, the andromeda galaxy. these sources have been detected using seismic data from the ida (international deployment of accelerometers) and a similar seismic array maintained by the usgs (united states geological survey). the signals from binary sources of gravitational waves are weak, but these long continuous seismic recordings allow gravitational wave signals to be detected. the orbital periods of these sources accurately match those of x-ray and optical telescopes, except for those of j0806.3+1527, which are off by almost a perfect factor of two, as might be expected for the difference between the signal period and the orbital period. the ability to detect the very weak signals of these sources can be explained by stochastic resonance, where a long weak signal perturbs a stronger signal. this method might be used to detect other short period binary star systems and may be useful in increasing the sensitivity of proposed gravitational wave detectors such as lisa for targets with approximately constant signal frequencies and long time extents.",
+    "submitted": "2026-12-05",
+    "categories": [
+      "astro-ph.im",
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2612.08514",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.08534",
+    "title": "generalized fermi coordinates for an earth-attached rotating observer in a weakly curved spacetime",
+    "authors": [
+      "h. ramezani-aval"
+    ],
+    "abstract": "we apply the established generalized fermi-coordinate framework to construct an explicit local spacetime metric for an observer fixed to the earth's rotating surface in a weakly curved terrestrial background. the construction incorporates the observer's proper acceleration and the rotation of its spatial tetrad relative to fermi--walker transport, together with the curvature generated by the earth's mass and angular momentum. the terrestrial gravitational model retains the mass monopole, an independent \\(j_2\\) mass quadrupole, and the leading gravitomagnetic spin-dipole contribution. the monopole and spin-dipole sectors are consistent with the weak-field, slow-rotation limit of the kerr metric, while the quadrupole independently accounts for the earth's nonspherical mass distribution. we determine the observer's proper acceleration and tetrad angular velocity, calculate the relevant curvature components, and project them onto the comoving orthonormal frame. these quantities yield an explicit local metric for an earth-attached observer at an equatorial reference event. its consistency is examined through appropriate limiting cases, and the characteristic magnitudes of the terrestrial contributions are estimated. possible applications to local light propagation, freely falling particle dynamics, and field propagation are also discussed. the resulting metric provides a systematic description of the leading kinematic and gravitational contributions to the local spacetime geometry experienced by an earth-attached observer within the adopted weak-field approximation.",
+    "submitted": "2026-12-05",
+    "categories": [
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2612.08534",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.08569",
+    "title": "geometrothermodynamics and thermodynamic topology of the kerr-bertotti-robinson black hole",
+    "authors": [
+      "anuar idrissov",
+      "hernando quevedo"
+    ],
+    "abstract": "we study the thermodynamics of the kerr-bertotti-robinson (kbr) black hole, which describes a rotating black hole immersed in a uniform magnetic field, by means of geometrothermodynamics (gtd) and thermodynamic topology. the fundamental equation of the kbr black hole has the same form as that of the kerr-newman black hole. however, the electric charge is not a free parameter, since it is induced by the rotation of the black hole in the external field, and this restricts the physical domain of the equilibrium space. we show that the curvature singularities obtained in gtd reproduce the physically accessible segment of the davies curve, in agreement with the thermodynamic properties of the kbr black hole. we then show that the existence of an upper bound on the entropy, which holds for the configurations whose outer horizon lies at a finite positive radius, modifies the thermodynamic topology, leading to a different topological number at low temperatures in the canonical ensemble. we also show how the signature of a gtd metric is related to the winding numbers of black hole states, and how its curvature singularities are related to the generation and annihilation of topological defects. interestingly, for sufficiently strong external fields the heat capacity at fixed angular momentum and magnetic field exhibits additional zeros, a new region of negative values and, in an intermediate range of field strengths, an additional divergence. our results show that thermodynamic systems described by identical fundamental equations can exhibit different phase transition structures and topological properties as a consequence of the restrictions on their physical equilibrium spaces.",
+    "submitted": "2026-12-05",
+    "categories": [
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2612.08569",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.09177",
+    "title": "rotational regimes of magnetic field relaxation in newborn neutron stars and their gravitational-wave signatures",
+    "authors": [
+      "raj kishor joshi",
+      "william cook",
+      "brynmor haskell",
+      "sebastiano bernuzzi"
+    ],
+    "abstract": "we investigate the evolution of unstable poloidal magnetic field configurations in rotating neutron stars using three-dimensional general relativistic magnetohydrodynamic simulations, focusing on how rotation modulates the growth and saturation of the tayler instability. we identify two distinct evolutionary regimes determined by the competition between the alfvén crossing timescale and the rotation period. in the magnetically dominated regime, where the alfvén timescale is shorter than the rotation period, the tayler instability drives rapid field decay. the surviving field is a weak, poloidal-dominated configuration. in the rotationally dominated regime, the coriolis force lengthens the instability timescale and differential winding amplifies the toroidal field to a level comparable to or exceeding the poloidal component, producing a long-lived, strongly axisymmetric configuration. the separation is also imprinted on the magnetic energy spectra, the harmonic content of the field, its helicity budget, and in stellar oscillation modes. the magnetically dominated regime is also the stronger gravitational wave emitter on dynamical timescales, with the instability exciting the stronger fundamental quasi-radial and quadrupole modes, their overtones, and rotationally supported inertial modes, and driving them into the nonlinear regime where phase-locked combination frequencies appear. these mode signatures make newly born magnetars promising targets for next-generation gravitational wave observatories.",
+    "submitted": "2026-12-05",
+    "categories": [
+      "astro-ph.he",
+      "astro-ph.sr",
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2612.09177",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.09307",
+    "title": "squashed black hole with scalar hair",
+    "authors": [
+      "shin'ichi nojiri",
+      "sergei d. odintsov"
+    ],
+    "abstract": "we propose models that generate a black hole geometry with a horizon that has a general shape but is topologically homeomorphic to the two-dimensional sphere. the black hole also has scalar hair. we use the formulation of reconstruction, where we systematically construct a model, one of whose solutions is a given or assumed geometry, and use einstein's gravity coupled with four scalar fields. the thermodynamics of the obtained black hole geometry is also investigated for the case that the spacetime is asymptotically minkowski and static, but the horizon has a general shape. we find that the temperature is obtained from the surface gravity as usual, and the entropy is proportional to the area of the black hole horizon as in the bekenstein-hawking entropy, but the area is different from that in spherically symmetric black holes. therefore, the relation between the temperature and the entropy is modified. if we identify the arnowitt-deser-misner (adm) mass with the thermodynamic energy, we find an apparent violation of the first law of thermodynamics. the violation may occur due to the contributions from the scalar hair, or the contribution of thermodynamic work by scalar fields. we also consider the geometry where the horizon, which is a null surface, has a curvature singularity. for the geometry, the temperature diverges although the entropy is finite.",
+    "submitted": "2026-12-06",
+    "categories": [
+      "gr-qc",
+      "astro-ph.co",
+      "hep-th"
+    ],
+    "link": "https://arxiv.org/abs/2612.09307",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.09326",
+    "title": "irreducible rank-two dual-rotation in stationary axisymmetric spacetimes",
+    "authors": [
+      "leonel bixano"
+    ],
+    "abstract": "we study stationary axisymmetric spacetimes through the independence of the gravitation and dual twist of their killing fields. using the ernst-like potentials, and the one-forms \\(a,b,c\\), we examine when their wedge product does not vanish identically in any fixed nonzero killing direction and the solution admits a curved \\((ξ,\\barξ)\\) construction with \\(σ\\ne0\\) and independent auxiliary differentials. we refer to this property as irreducible rank-two dual-rotation. we establish this property for the rotating kerr--newman--nut family, the lewis class of vacuum cylinders, and a semicylindrical einstein--maxwell solution. these three examples also follow from a common algebraic branch of ernst-like potentials with different auxiliary subspace \\((ξ,\\barξ)\\). in contrast, solutions constructed from one real harmonic \\(\\s\\) fail the wedge condition in the corresponding killing reduction. we apply this classification to several known einstein--modmax solutions and identify the killing directions that exclude irreducible rank-two dual-rotation.",
+    "submitted": "2026-12-06",
+    "categories": [
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2612.09326",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.09445",
+    "title": "algebraic states and width limits in abelian loop kinematics",
+    "authors": [
+      "alejandro corichi",
+      "juan josé martínez valladares"
+    ],
+    "abstract": "we compare the fock vacuum of the maxwell field with the ashtekar--lewandowski state on a common $c^*$-algebra generated by the holonomies of unsmeared loops. on this algebra we define a one-parameter family of states $ω_r$: the value $ω_r(h_α)$ is the average of the holonomy of a sharp loop $α$ over the fock vacuum coarse-grained at the scale $r$, a gaussian ensemble of smooth connections; equivalently, it is the fock vacuum expectation value of the holonomy of the gaussian-smeared loop. we show that $ω_r$ converges in the weak-* topology to the trivial evaluation state as $r\\to\\infty$ and to the ashtekar--lewandowski state as $r\\to0$. the latter is the expected outcome of removing the coarse-graining: the same limit gives back the fock vacuum on smooth smeared fields, whereas the phase fluctuations of sharp loops diverge. for currents on finite graphs, including tangential contacts at vertices and integer multiplicities, we prove that $-\\logω_r(h_j)$ grows as $\\mathcal{l}_2(j)/(16\\sqrtπ\\,r)$, with $\\mathcal{l}_2$ the multiplicity-weighted length. in the corresponding gns representations, distinct holonomy characters become orthonormal as $r\\to0$, while their differences become null as $r\\to\\infty$. these results concern states on the configuration algebra and do not imply a unitary equivalence of the representations.",
+    "submitted": "2026-12-06",
+    "categories": [
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2612.09445",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.09749",
+    "title": "periodic orbit waveforms and axial ringdown of a nonsingular hairy bardeen black hole",
+    "authors": [
+      "yi yang",
+      "ali övgün",
+      "gaetano lambiase",
+      "dong liu",
+      "zheng-wen long"
+    ],
+    "abstract": "we investigate conservative periodic motion, quadrupole gravitational-wave spectra, and axial quasinormal modes of the nonsingular hairy bardeen spacetime. the asymptotic mass is $\\mathcal m=m+βγ/2$. orbital and optical comparisons hold $\\mathcal m$ fixed, while the quasinormal-mode tables retain the seed-mass convention $m=1$ and are related by an explicit mass conversion. with $g=q/\\mathcal m$, $s=βγ/(2\\mathcal m)$, and $\\hatη=η/\\mathcal m^2$, the configuration $(g,s,\\hatη)=(0.45,0.25,29)$ supports two disconnected bands of radially stable circular motion and three bound periodic orbits sharing $e=0.05$ and $q=ω_ϕ/ω_r-1=6$. their distinct radial periods and coordinate-time quadrupole spectra resolve the orbital branches. the same geometry has shadow deviation $δ=-0.13818$, consistent with both selected calibrated sgr~a* intervals for an independent minimally coupled maxwell sector. axial modes are computed with a chebyshev pseudospectral method under a specified anisotropic-source response and complemented by characteristic time evolution. positivity of the axial potential establishes mode stability for radiative multipoles. in the sampled seed-mass scans, increasing charge raises the oscillation frequency and reduces the damping rate, whereas the hair produces nonmonotonic damping. we also establish the exact $βγ$ degeneracy, the leading screened combination $(1-s)g^2$, and the quadrupole repetition rule for even-leaf orbits. together these results relate the exterior matter distribution to orbital multiplicity, null capture, and axial ringing within a common geometric framework.",
+    "submitted": "2026-12-06",
+    "categories": [
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2612.09749",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.09824",
+    "title": "what can test $κ(r,t)$ gravity: degeneracy, exchange and saturation",
+    "authors": [
+      "ginés r. pérez teruel"
+    ],
+    "abstract": "in $κ(r,t)$ gravity the gravitational coupling becomes a function of the curvature scalar and of the trace of the energy--momentum tensor. we show that every perfect-fluid solution is locally, and branch by branch, a solution of general relativity with relabelled matter, so that compact stars, wormholes, gravastars and cosmologies built on a single regular branch do not distinguish the theory. unlike in rastall's theory the equivalence is not global: the map from physical to effective matter saturates, folds and vanishes on critical surfaces. these loci, the energy exchange between matter and the induced source, and matter whose equation of state is known independently of gravity are the three channels through which the theory is observable. for the natural closures of the exchange, cmb spectral distortions and the baryon-to-photon ratio force the logarithmic slope $d\\lnκ/d\\ln t$ to $\\lesssim10^{-5}$ at cosmological densities. in the linear model, with $λ>0$, two-solar-mass neutron stars require the fold density to exceed $(3.1$--$4.6)\\times10^{14}\\,\\mathrm{g\\,cm^{-3}}$ over equations of state and anisotropy, and tidal deformabilities $ρ_f\\gtrsim8\\times10^{14}\\,\\mathrm{g\\,cm^{-3}}$. saturation caps the gravitating density of vacuum-like matter at $ρ_f/8$, so regular black holes with matter cores have a minimum mass $m_*\\simeq21\\,m_\\odot(ρ_f/3.3\\times10^{14}\\,\\mathrm{g\\,cm^{-3}})^{-1/2}$ and, for hayward cores, a minimum ringdown deviation. the normalized trace anomaly is invariant, which makes the comparison with chiral effective field theory a direct test. if the coupling stays linear up to the plasma fold and $ρ_f$ lies in the window $(0.8$--$2)\\times10^{15}\\,\\mathrm{g\\,cm^{-3}}$ where neutron-star deviations are visible, the plasma phase connected to today began below $\\simeq0.23$~gev.",
+    "submitted": "2026-12-06",
+    "categories": [
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2612.09824",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.09828",
+    "title": "quasilocal restricted phase space thermodynamics for a radially moving observer",
+    "authors": [
+      "liu zhao"
+    ],
+    "abstract": "quasi-local restricted phase space (rps) thermodynamics of a reissner--nordström black hole is recently formulated by huang and zhao for a static observer at finite radius $r$. we extend it to a radially moving observer with velocity $v$ defined covariantly as the speed measured by static killing observers. using the booth--mann quasi-local energy of a boosted observer and the tolman momentum work term in the gibbs relation, we treat $e_{\\rm bm}(v,r)$ as a helmholtz-type potential at fixed $v$ and obtain $π=-\\partial_v e_{\\rm bm}$ in closed form; its legendre transform $e=e_{\\rm bm}+vπ$ restores the $v\\,\\ddπ$ term in the first law. a master formula yields analytic expressions for the temperature, surface pressure $\\hatp_*$, electric potential and chemical potential; the euler relation, gibbs--duhem relation, first-order homogeneity and legendre duality $(v,π)$ all hold. at fixed $r$ the temperature reduces to the tolman value at $v=0$, while at fixed $v$ it approaches $t_h/γ$ as $r\\to\\infty$; small-$v$ and ultrarelativistic expansions are given. the two isocharge ensembles show different critical behavior: at fixed $v$ the critical point shifts with the velocity, whereas at fixed $π$ the critical temperature is nearly constant and the critical charge decreases. the observer has proper acceleration $a=γa_{\\rm stat}$ and $1/γ\\leθ\\leγ$; the einstein--planck law is recovered at infinity, and at fixed $v$ the temperature approaches the local unruh temperature as $r\\to r_h$. $t$ is the thermodynamic conjugate of the horizon entropy, not an operationally defined detector temperature; no extra unruh term is added to the first law.",
+    "submitted": "2026-12-06",
+    "categories": [
+      "gr-qc",
+      "hep-th"
+    ],
+    "link": "https://arxiv.org/abs/2612.09828",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.09869",
+    "title": "charged-particle motion in the five-dimensional charged rotating ads black hole in closed form",
+    "authors": [
+      "özgür sarıoğlu",
+      "enes yılmaz"
+    ],
+    "abstract": "the hamilton--jacobi equation separates in boyer--lindquist coordinates for a charged test particle on the five-dimensional charged rotating ads black hole of minimal gauged supergravity, but its orbits have not been integrated. we give them in closed form, for unequal rotation parameters and for arbitrary charges of the black hole and of the particle. neither charge changes the degree of the orbital polynomials, which stay quartic in dimensionless variables, or cubic along null orbits, so a theorem of biermann and weierstrass yields the radial and the polar coordinate as one pair of manifestly real formulas, parametrized by an arbitrary point of the orbit rather than by a turning point. the time coordinate and the two azimuthal angles generically follow by elliptic integrals of the third kind whose residues carry the charged superradiance bracket. the affine parameter follows by integrals of the third kind along timelike orbits and of the second kind along null ones. five limits are taken, among them the supersymmetric black hole, whose degenerate horizon turns a simple pole of the time quadrature into a double one that costs no new transcendent. the charged klein--gordon equation separates the same way, and its indicial exponents at a horizon return that same bracket. that the degree stays quartic is special to five dimensions. in four, the same count gives six for a massive particle when the cosmological constant does not vanish, so there the charged orbits remain hyperelliptic.",
+    "submitted": "2026-12-06",
+    "categories": [
+      "gr-qc",
+      "hep-th"
+    ],
+    "link": "https://arxiv.org/abs/2612.09869",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.09955",
+    "title": "hyperboloidal evolution of binary black hole systems",
+    "authors": [
+      "hengrui zhu",
+      "jános östör"
+    ],
+    "abstract": "gravitational radiation is unambiguously defined only at future null infinity, yet numerical-relativity simulations of binary black hole mergers typically reach it by extrapolation or by a separate characteristic evolution. we report on successful free evolutions of the z4c system in athenak on three-dimensional compactified hyperboloidal slices where both the moving punctures and future null infinity are captured, and the latter is an evolved regular boundary surface on our grid. first, we demonstrate stable gauge evolution of a single black hole starting from wormhole data, and by reconstructing its penrose diagram we show that the evolving hyperboloidal slice remains horizon penetrating and settles toward a trumpet while remaining regular at null infinity. second, we present a nearly head-on evolution of an equal-mass black hole binary with aligned dimensionless spins $χ=0.5$, in three dimensions with no symmetry assumptions. the bondi news and the gravitational strain can be directly read off at null infinity and supertranslated to the superrest frame of the remnant. finally, we show that the waveform, the constraints, and the consistency conditions at future null infinity converge appropriately under refinement. hyperboloidal evolution is thus shown to be a practical route towards accurate binary black hole waveforms.",
+    "submitted": "2026-12-06",
+    "categories": [
+      "gr-qc",
+      "astro-ph.he"
+    ],
+    "link": "https://arxiv.org/abs/2612.09955",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.10168",
+    "title": "from stellar winds to pair instability: the metallicity-dependent maximum black-hole mass from gaia dr4 and dr5",
+    "authors": [
+      "sara gholamhoseinian",
+      "digvijay wadekar"
+    ],
+    "abstract": "gaia astrometry reveals dormant black holes (bhs) in binaries, and the spectra of their luminous companions give the metallicity of each system. gaia bhs can therefore measure how the maximum bh mass $m_{max}$ changes with metallicity, between the wind-dominated regime near solar metallicity and the pair-instability limit at low metallicity. we build a model of the bh mass distribution motivated by population-synthesis models, and fit it in a hierarchical bayesian analysis that accounts for the gaia selection. applied to the gaia dr4 bhs, the analysis favors a mass function that flattens toward low metallicity (bayes factor ${\\sim}14$ against a metallicity-independent power-law index) and places the onset of pair instability above $\\sim 36\\,m_\\odot$, without yet bounding it from above. the heaviest dr4 bhs already exceed $30\\, m_\\odot$, which disfavors wind prescriptions that keep bhs below this mass at all metallicities. using mock catalogs, we forecast that the ${\\sim}45$ bhs expected in dr5 will measure $m_{max}$ at solar metallicity to within $\\pm2\\, m_\\odot$ and its slope toward low metallicity to $20-30\\%$, a precision sufficient to discriminate between commonly used wind prescriptions. furthermore, an optimistic scenario with ${\\sim}100$ dr5 bhs can locate the onset of pair instability to within $\\pm4\\, m_\\odot$, comparable to leading constraints from gravitational-wave observations.",
+    "submitted": "2026-12-07",
+    "categories": [
+      "astro-ph.sr",
+      "astro-ph.co",
+      "astro-ph.ga",
+      "astro-ph.he",
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2612.10168",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.10179",
+    "title": "quasinormal modes of rotating black holes in astrophysical dark-matter halos",
+    "authors": [
+      "leif lui",
+      "adrian ka-wai chung"
+    ],
+    "abstract": "we compute the gravitational quasinormal modes of rotating black holes in dark-matter halos by perturbing both the metric and the halo's fluid about numerical solutions to the full einstein equations. we find that most of the halo-induced quasinormal-mode frequency shift can be reproduced by a kerr black hole with a larger inferred mass and a smaller dimensionless spin. relative to a redshifted kerr reference frequency constructed from the horizon properties, the residual fractional frequency shift scales approximately with a dimensionless measure of the halo density at the light ring. independent electromagnetic measurements of the black-hole mass or spin could help break this degeneracy.",
+    "submitted": "2026-12-07",
+    "categories": [
+      "gr-qc",
+      "astro-ph.he"
+    ],
+    "link": "https://arxiv.org/abs/2612.10179",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.10214",
+    "title": "complex saddles and near-extremal limits of kerr--newman--ads$_4$ black holes",
+    "authors": [
+      "bum-hoon lee",
+      "hocheol lee",
+      "somyadip thakur"
+    ],
+    "abstract": "we investigate whether the large four-dimensional kerr--newman--ads black hole still contributes to the canonical entropy integral as a complex saddle below the lower spinodal. we determine its coefficient in the contour decomposition using a flat entropy measure at fixed angular momentum and electric charge. along a cooling path at complex inverse temperature, the small saddle overtakes the large one in exponential weight above the spinodal. both still contribute below it until a descending flow connects them at a stokes wall and the large saddle leaves the contour decomposition. near coexistence, cancellation between the two saddle contributions gives fisher zeros, and the latent heat fixes their leading imaginary spacing. near extremality the minisuperspace action matches the static jackiw--teitelboim action off shell, fixing the local steepest-descent directions at the surviving small saddle. the extremal endpoint excludes zeros at sufficiently low temperature in each closed angular sector where the inverse temperature has positive real part. on this cooling path the near-extremal small black hole contributes even though its metric violates the kontsevich--segal--witten bound at the ads boundary. at slower rotation both exterior metrics remain allowable across a stokes wall.",
+    "submitted": "2026-12-07",
+    "categories": [
+      "hep-th",
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2612.10214",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.10236",
+    "title": "polar quasinormal modes and quasibound states of black holes in quadratic gravity",
+    "authors": [
+      "qi lai",
+      "yun-song piao",
+      "jun zhang"
+    ],
+    "abstract": "we derive coupled second-order master equations for polar spin-2 perturbations of schwarzschild and non-schwarzschild black holes in quadratic gravity and compute their quasinormal modes (qnms) and quasibound states (qbss) for $\\ell=1$ and $\\ell=2$. on the non-schwarzschild branch, the tensor and massless-led qnms exhibit an avoided crossing near the bifurcation. on this branch, the adm mass and the complex frequencies of both qnms and qbss approach finite, nonzero values as the horizon radius tends to zero at fixed spin-2 mass. although the six fundamental qnm families considered remain damped for $0.005\\leq p\\lesssim1.127$, where $p=μr_h$ is the dimensionless horizon radius, we find growing quadrupolar qbss on both sides of the bifurcation. in particular, we find a quadrupolar instability for $p>p_c$, where non-schwarzschild black holes are stable against monopole perturbations.",
+    "submitted": "2026-12-07",
+    "categories": [
+      "gr-qc",
+      "hep-th"
+    ],
+    "link": "https://arxiv.org/abs/2612.10236",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.10276",
+    "title": "geodesic focusing and signal delays in scalar-tensor effective field theory",
+    "authors": [
+      "bum-hoon lee",
+      "nils a. nilsson",
+      "somyadip thakur"
+    ],
+    "abstract": "we use the gravitational index theorem to derive a focusing test for a null geodesic from an emitter to a receiver. if the test gives a positive result, a signal from the same emission event can arrive earlier along another path. in scalar--tensor effective field theory, we calculate how an interaction changes this condition through its effect on the propagation metric and the signal path. in the slowly rotating van stockum cylinder, the first radar signal returns sooner than in flat spacetime for the same radial distance measured with rods, even though $r_{ab}k^ak^b>0$ on both legs. faster rotation allows closed timelike curves in the exterior. suppose the first scalar and light signals follow the same isolated path at zero coupling. gravitational backreaction and the motion of the apparatus then shift both arrival times equally at first order. these shifts cancel when the receiver compares the two clock readings. in a plane-symmetric solution of quadratic $k$-essence, a negative quartic coupling makes the scalar arrive before light even though both modes share a time function. for the scales we study, a bound on the quartic coupling from gravitational scattering limits the first-order advance to much less than one pulse width.",
+    "submitted": "2026-12-07",
+    "categories": [
+      "gr-qc",
+      "hep-th"
+    ],
+    "link": "https://arxiv.org/abs/2612.10276",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.10659",
+    "title": "survival of binary black hole minidisks during late inspiral: spiral wave driven accretion and tidal expulsion",
+    "authors": [
+      "marcus j. hatton",
+      "troy hesse",
+      "jonathan zrake"
+    ],
+    "abstract": "we present a systematic numerical study to determine under what conditions the circum-component accretion disks (``minidisks'') in a black hole binary survive the late stages of inspiral until merger. this study is motivated by two types of systems: massive black hole binaries that have viscously decoupled from a circumbinary gas disk, and stellar-mass binaries where one component has retained a fossil gas disk from an earlier phase of mass transfer. we perform high-resolution, grid-based hydrodynamics simulations of black hole binaries surrounded solely by their minidisks, focusing on the rate at which gas either drains into the component black holes or leaks across the outer lagrange points and enters circumbinary orbits. we find that spiral waves launched by the tidal field of the companion act as an $α$-viscosity in the disks and can dominate the accretion process, especially toward the end of the inspiral. the effective $α$-parameter associated with spiral waves increases radially outward in the minidisks, such that the accretion rate increases with the effective radius of the accretor (its innermost stable circular orbit), a dependence captured in an analytic model that we derive. the mass remaining in the minidisks at the time of the merger is thus sensitive to black hole spin, and may reach $\\sim 10^{-4} m_\\odot$ for maximally spinning black holes in a $10^7 m_\\odot$ binary. a significant fraction of this gas is tidally ejected by the merger, very similar to the tidal tails forming at the end of a binary neutron star inspiral. however, the tidally expelled material loses kinetic energy by internal shocks and ultimately remains in orbit around, and subsequently accretes onto, the black hole merger remnant. from these outcomes, we predict a number of potential electromagnetic signals relevant to both stellar-mass and supermassive binary coalescences.",
+    "submitted": "2026-12-07",
+    "categories": [
+      "astro-ph.he",
+      "astro-ph.ga",
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2612.10659",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.10855",
+    "title": "epicyclic dynamics and stability of particle motion in wormhole spacetime",
+    "authors": [
+      "vinod kumar bhardwaj",
+      "meenu prajapati",
+      "saibal ray",
+      "ashish rayal"
+    ],
+    "abstract": "we use the first-order epicyclic approximation to study the motion of a test particle in a wormhole spacetime. we examine the stability and periodic behavior of particle motion under tiny perturbations by breaking down the dynamics into radial and azimuthal components. according to the stability analysis, bounded motion is supported by the effective force configuration whereas equilibrium is maintained by the balance of attracting and repulsive contributions. the related characteristic of epicyclic dynamics is confirmed by the sinusoidal and phase-shifted oscillations in the radial and azimuthal velocity profiles respectively. the resulting rotation curve resembles typical astrophysical systems, characterized by a sharp increase and subsequent flattening at larger radii. moreover, the orbital paths under the $x$--$y$ plane show multi-lobed, symmetric, as well as closed structures exhibiting the complex dynamical feature that the wormhole shape supports. these outcomes demonstrate that the first-order epicyclic approximation shows a consistent and effective framework to demonstrate particle motion in wormhole spacetimes, and indicate that such geometries can mimic physically valid gravitational potentials with a potentially observable signatures.",
+    "submitted": "2026-12-07",
+    "categories": [
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2612.10855",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.10916",
+    "title": "testing the viability of rotating teo wormholes as a source of astrophysical flares under-various multi-source observations",
+    "authors": [
+      "abhinav jaguri",
+      "hemwati nandan",
+      "pankaj sheoran",
+      "raid m suleiman",
+      "shanshan rodriguez",
+      "leo rodriguez"
+    ],
+    "abstract": "in this work, we investigate whether rotating teo wormholes (twhs) can power astrophysical flares. we start by analyzing the underlying metric and show that the adm mass ($m_{\\text{adm}}$) and far-field mass ($m_\\infty$) are unequal for a rotating twh, differing by $λ\\equiv m_\\infty/m_{\\text{adm}}$. thus, the dimensionless spin normalized by $m_\\infty$ is suppressed by $1/λ^2$, critical for kerr comparisons. we show that in stable accretion, the magnetic reconnection (mr) efficiency and extracted power can exceed those of a rotating black hole for certain wh parameters. however, for plunging plasma the maximum efficiency and extracted power occur at different radii. we also examine the radiative properties of sgr a$^*$ and m87$^*$ using the relativistic thin-disk formalism. we further compare the near-throat extracted power using multi-source (sgr a$^*$, m87$^*$, cygnus x-1, pks 2155-304, 3c 279) benchmarks. to analyze the physical viability of the twh, we derive a finite spin ceiling depending on the background geometry. this ceiling follows from requiring that the integrated negative energy supporting the twh does not exceed $m_{\\rm adm}$. under this $m_{\\rm adm}$ energy condition, the calculated mr power can account for typical sgr a$^*$ flares across most parameter combinations. under adopted plasma conditions, mr power constitutes ($0.22\\%$-$1.35\\%$) of observed bolometric luminosity $l_{\\rm{bol}}$, while exceeding the max spectral luminosity $l_{\\rm{max}}$ by factor ($1.5$-$94$). in fact, $19$ out of $20$ parameter configurations we tested satisfy the energy limit when the magnetic field in the incoming plasma flow is $100\\; g$. in contrast, the remaining observational benchmarks require more energy than the mr can supply. for example, the m87$^*$ very high energy (vhe) flare would require exotic matter of about $5.6\\times 10^4\\; m_{\\rm{adm}}$ when $b_0=1g$.",
+    "submitted": "2026-12-07",
+    "categories": [
+      "gr-qc",
+      "astro-ph.he"
+    ],
+    "link": "https://arxiv.org/abs/2612.10916",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.10931",
+    "title": "a confluent heun connection formula for isolating scalar quasinormal frequencies in schwarzschild spacetime",
+    "authors": [
+      "davide batic",
+      "denys dutykh",
+      "alexandre g m schmidt"
+    ],
+    "abstract": "a quasinormal mode (qnm) of a massless scalar field in schwarzschild spacetime occurs when the solution that is ingoing at the horizon has no incoming wave at infinity. we derive a formula for the incoming amplitude as a connection coefficient of the confluent heun equation. to evaluate it, we approximate the outgoing solution by a finite inverse-power expansion. the residual obtained by substituting this expansion into the radial equation gives a correction to the amplitude and a bound on the remaining error. at the rational center nearest the fundamental monopole frequency, the first correction reduces the absolute error in the incoming amplitude by a factor greater than $41000$ at matching height $r=40$ and expansion order $n=22$. even at $(r,n)=(20,11)$ the reduction exceeds three orders of magnitude. combining the bound at infinity with rigorous propagation of the horizon data, we isolate nine simple qnms for $\\ell\\in\\{0,1,2\\}$. in the dimensionless variable $ω=2mω$, each frequency lies within $10^{-28}$ of its stated center. throughout the concentric disk of radius $10^{-4}$, we enclose the amplitude and its frequency derivative and prove that the disk contains no other zero. for the monopole, the two continuations to the negative imaginary axis give distinct incoming amplitudes at $ω=-i/4$. at $ω=-i/2$, the pole in the unit horizon normalization cancels from the monopole green function on both banks. we also exclude monopole resonances for $0<|ω|\\leq 2^{-10}$ in the closed lower half-plane, including both sides of the cut. for the five-parameter confluent heun equation, we enclose the connection coefficient at two complex parameter sets and show that, in one family, a simple zero in the initial slope at the origin, i.e. the resolved accessory parameter, extends analytically through an apparent singularity.",
+    "submitted": "2026-12-07",
+    "categories": [
+      "gr-qc",
+      "hep-th"
+    ],
+    "link": "https://arxiv.org/abs/2612.10931",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.10946",
+    "title": "the epistemic core of $λ$cdm",
+    "authors": [
+      "antonio ferreiro",
+      "alex fleuren"
+    ],
+    "abstract": "on a standard picture, $λ$cdm cosmology consists of general relativity and boltzmann theory supplemented by phenomenological models, such as dark matter, whose parameters are fixed by fitting the model to data. the picture is hypothetico-deductive, and it takes the meaning of theoretical terms to be supplied by theory alone, so that dark matter, which belongs to no theory of its own, is left a placeholder. we argue that this picture does not capture the epistemology of the program. drawing on curiel's account of newtonian abduction and norton's material theory of induction, we reconstruct two cases, the cosmological redshift and dark matter, in which data secure a theory model, and theory models deduced from it are then identified with data from which it was not inferred. we call this passage from data, through theory, to new data semantic production. through it the data acquire physical content, and theoretical terms acquire a meaning that no theory alone fixes. the elements on which semantic production depends, and which cannot be replaced without losing it, form the epistemic core of $λ$cdm. the dark matter fluid belongs to it; the microphysical identity of dark matter and baryogenesis do not.",
+    "submitted": "2026-12-07",
+    "categories": [
+      "physics.hist-ph",
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2612.10946",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.11045",
+    "title": "black hole spins from ringdown gravitational waves",
+    "authors": [
+      "maximiliano isi"
+    ],
+    "abstract": "black hole spins are imprinted on the ringdown gravitational waves produced by the remnant in a black hole merger. the frequencies and damping rates of the ringdown waves encode properties of the remnant black hole, while their amplitudes and phases can carry traces of the binary components. i review the basic theory and practice behind these observations, followed by some salient results from exceptional ligo-virgo-kagra events gw150914, gw190521, gw231123, and gw250114. i compare analysis methods and published spin measurements, emphasizing their dependence on mode identification, analysis start time, and modeling assumptions. gw150914 and gw250114 yield remnant spins broadly consistent with predictions from the full coalescence, whereas gw190521 and gw231123 admit competing mode interpretations that imply substantially different remnant properties. i also discuss how mode excitation and polarization can reveal information about the progenitor spins, and the limitations of current measurements. these observations illustrate the value of ringdown as a complementary probe of black hole spins and a check on models of the full coalescence.",
+    "submitted": "2026-12-07",
+    "categories": [
+      "gr-qc",
+      "astro-ph.he"
+    ],
+    "link": "https://arxiv.org/abs/2612.11045",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.11207",
+    "title": "kerr-schild representation for general separable carter metrics",
+    "authors": [
+      "eloy ayón-beato",
+      "christos charmousis",
+      "mokhtar hassaine"
+    ],
+    "abstract": "we investigate the existence of a kerr--schild representation for the general class of stationary and axisymmetric separable carter metrics, in which metric functions depend arbitrarily and independently on the non-killing coordinates. we demonstrate that, regardless of the explicit form of these functions or the underlying gravitational field equations, and the presence or not of a cosmological constant, every metric in this family admits a kerr--schild representation. in this decomposition, the background seed geometry belongs to the same carter class, and we explicitly determine both the generating shear-free and geodesic null congruence and the coordinate transformations recovering the standard boyer--lindquist form. we illustrate our construction through several explicit spinning black hole spacetimes, including geometries with non-diagonal seed metrics and solutions ranging from gauged supergravity to nonlinear electrodynamics. this includes the kerr-schild form of the taub-nut metric, whose seed is non-diagonal, just as in the kerr-sen rotating black hole with cosmological constant.",
+    "submitted": "2026-12-07",
+    "categories": [
+      "gr-qc",
+      "hep-th"
+    ],
+    "link": "https://arxiv.org/abs/2612.11207",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.11403",
+    "title": "the threshold for primordial black hole formation: acoustic response and shape parameters",
+    "authors": [
+      "ilia musco",
+      "antonio riotto"
+    ],
+    "abstract": "in a radiation dominated universe the linear gravitational potential is the uniform volume average of its primordial value within a sphere whose radius is the sound horizon. this simple real-space picture retains the full wavelength dependence and allows us to follow the linear acoustic response of the overdensities that give rise to primordial black holes, relating this response to the geometry of their initial compaction profiles. using numerical threshold sequences, we show that, although the critical peak compaction depends mainly on the peak-curvature parameter $α$, the critical interior mean can depart substantially from the commonly adopted value $\\simeq0.4$, the so-called \"universal threshold\" in the literature. we characterize these geometrical differences through two further shape parameters, the interior contrast $η$ and the curvature $α_{\\mathrm{av}}$ at the maximum of the averaged compaction, studying their role in the linear acoustic response. we then provide a simple one-parameter threshold fit, improving the accuracy of previous analytic estimates and updating the prescription for representative profiles built from the cosmological power spectrum by incorporating the additional shape parameters. a three-parameter calibration reproduces the thresholds of the families studied to within about one per cent. together, these results relate the dominant and residual profile dependence of the primordial black hole threshold to the geometry and linear acoustic response of the initial perturbation.",
+    "submitted": "2026-12-07",
+    "categories": [
+      "astro-ph.co",
+      "gr-qc",
+      "hep-ph"
+    ],
+    "link": "https://arxiv.org/abs/2612.11403",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.11449",
+    "title": "ergoregion mergers in a new light: five-dimensional myers-perry binaries",
+    "authors": [
+      "enrique mier-alonso",
+      "maría j. rodríguez",
+      "samuel rosende herrero"
+    ],
+    "abstract": "we present a complete analytical classification of ergoregion mergers in aligned binaries of extremal 5d myers--perry black holes within a recently constructed family of regular multicentered vacuum solutions. by recasting the ergosurface condition as a level-set problem, we uncover an exact criterion that determines the merger mechanism, governed by a single combination $δ$ of the individual black-hole dipole parameters. for $δ^2\\leq1$, the ergoregions merge directly on the symmetry axis, whereas for $δ^2>1$, they first merge along an off-axis critical circle, giving rise to a bounded non-ergoregion cavity that eventually vanishes through a subsequent axial transition. we determine the corresponding critical separations and characterize the resulting changes in the global topology of the spatial ergosurfaces. finally, we prove that every regular bounded cavity admits a static timelike geodesic at a unique position on its internal symmetry axis and supports null killing geodesics both on and away from it. the axial null orbit is unique, spatially closed along the compact $ψ$-fiber, and unstable under axial perturbations, whereas off-axis null killing geodesics necessarily involve both rotational directions.",
+    "submitted": "2026-12-07",
+    "categories": [
+      "gr-qc",
+      "hep-th"
+    ],
+    "link": "https://arxiv.org/abs/2612.11449",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.11693",
+    "title": "nonlinear gravitational tails of minkowski spacetime: mimickers, spacetime formulae, and the curvature origin of second-order black hole tails",
+    "authors": [
+      "andrzej rostworowski"
+    ],
+    "abstract": "minkowski spacetime, the simplest solution of einstein's equations, is the end state of gravitational dynamics without collapse and the far zone of any asymptotically flat black hole. for gravitational waves relaxing to it, we show that noncompact initial data produce exact tail mimickers; that tails obey spacetime formulae, whereas asymptotic rates, valid only for $t\\gg r$ or retarded times much shorter than advanced ones, can mislead; and that the second-order source is the wave operator acting on a local function, so second-order tails cancel. second-order black hole tails are thus curvature effects.",
+    "submitted": "2026-12-07",
+    "categories": [
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2612.11693",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.11696",
+    "title": "waveform inaccuracy and missing physics in lisa inference of heavy, aligned-spin black hole binaries",
+    "authors": [
+      "aurora abbondanza",
+      "arnab dhani",
+      "diganta bandopadhyay",
+      "lorenzo pompili",
+      "alessandra buonanno",
+      "jonathan gair"
+    ],
+    "abstract": "the laser interferometer space antenna (lisa) will observe gravitational waves from massive black hole binaries (mbhbs) with signal-to-noise ratios (snrs) up to $\\sim 10^4$. at such snrs, modeling errors can bias the inferred parameters and compromise lisa's science goals. we study systematic biases in bayesian parameter estimation of high-mass ($m \\sim 10^7 m_\\odot$), aligned-spin mbhbs, using noiseless injections and a time-domain lisa response. we consider two sources of error: waveform-model inaccuracy, using the difference between two quasicircular models (seobnrv5phm and imrphenomtphm) as a proxy, and missing physics, recovering eccentric seobnrv5ehm signals with the same model at zero eccentricity. we extend the analysis to a wider parameter space with a semianalytic likelihood optimization, giving the residual snr ($ρ_{\\rm res}$), and a fisher-matrix analysis, each validated against bayesian results. both sources of error can significantly bias intrinsic and extrinsic parameters and make the posterior favor the sky position reflected about the detector plane, misleading electromagnetic follow-up. waveform-model differences leave a $ρ_{\\rm res}$ of up to 15% of the injected snr (mass ratio $q=4$, large positive primary and negative secondary spin), and a wrong sky mode is selected in up to ~40% of the spin configurations. neglecting an eccentricity of $e = 0.1$ at a reference frequency of $10^{-4}$ hz already significantly biases the intrinsic parameters and makes the posterior marginally favor the reflected sky mode. at $e = 0.5$, the fractional residual snr reaches $\\gtrsim 16$%, and for eccentricities between 0.01 and 0.5 the reflected sky mode is preferred in ~55% to over 80% of the configurations, depending on the spins. high-mass mbhbs require more accurate waveform models, the inclusion of eccentricity, and inference strategies that explore all sky modes.",
+    "submitted": "2026-12-07",
+    "categories": [
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2612.11696",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  }
+]
