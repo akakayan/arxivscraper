@@ -1747,5 +1747,411 @@
     "link": "https://arxiv.org/abs/2612.24479",
     "relevance_score": 1,
     "filter_reason": "keyword match"
+  },
+  {
+    "id": "2608.12983",
+    "title": "on solitary wave solutions with two-frequency parameters to the three-component system of quadratic nonlinear schrödinger equations",
+    "authors": [
+      "hiroyuki hirayama",
+      "masahiro ikeda"
+    ],
+    "abstract": "in the present paper, we consider the cauchy problem of a system of three nonlinear schrödinger equations with quadratic nonlinearity. we first prove the existence of ground states in the form of solitary wave solutions with two frequency parameters. we then show that the conditions on the frequency parameters for the existence of ground states depend on the resonance structure of the system.   next, we establish a new threshold for global well-posedness in suitable mixed sobolev spaces using standing wave solutions with two frequency parameters. we also improve the global well-posedness result for oscillating initial data, and prove the orbital stability of the ground state sets for sufficiently small speed parameter.",
+    "submitted": "2026-12-15",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2608.12983",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2609.18711",
+    "title": "determining schrodinger potentials on riemannian manifolds",
+    "authors": [
+      "lu chen",
+      "yan jiang",
+      "hongyu liu",
+      "longyue tao"
+    ],
+    "abstract": "we prove that the dirichlet-to-neumann map uniquely determines a smooth real schrödinger potential on any prescribed compact connected smooth riemannian manifold of dimension at least three with nonempty smooth boundary. the proof combines local continuation of green kernels with uniform estimates for the associated integral representations on shrinking spheres. these estimates yield local recovery of the potential, and a continuation argument extends this recovery throughout the manifold.",
+    "submitted": "2026-12-15",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2609.18711",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.24499",
+    "title": "blow-up for a 3d cubic dirac equation",
+    "authors": [
+      "shijie dong",
+      "jingya zhao"
+    ],
+    "abstract": "we consider the cubic dirac equation of soler model in three space dimensions, which is supercritical with respect to its conserved charge, with zero or nonzero mass $m$. for every $t>0$ with $|m|t\\le1$ we construct smooth compactly supported initial data whose maximal smooth solution breaks down at some time $t_*\\in(0,t]$, with $\\|ψ(t)\\|_{h^2}\\to\\infty$ as $t\\to t_*$.",
+    "submitted": "2026-12-15",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.24499",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.24682",
+    "title": "on dynamics of non-gauge invariant nls with inverse square potential",
+    "authors": [
+      "divyang g. bhimani",
+      "saikatul haque",
+      "masahiro ikeda"
+    ],
+    "abstract": "we consider the nonlinear schrödinger equation (nls) with non gauge invariant nonlinearity   \\[ (i\\partial_t +δ-a|x|^{-2})u=μ|u|^p\\text{ in }[0,t_λ)\\times\\mathbb r^d,\\qquad u(0,\\cdot)=λf\\text{ on }\\mathbb r^d \\]with $u$ being a unknown complex valued function, $a>-(d-2)^2/4$, $μ\\in\\mathbb c\\setminus\\{0\\}$, $λ\\ge1$, $f$ is complex valued data function, $t_λ$ is the maximum time of existence of solution $u$. our aim is mainly two fold: one is a large data blow-up result in $h^s$-critical or $h^s$-subcritical case $p\\leq p_s:=1+4/(d-2s)$ for $s\\in[0,1]$. another is to prove non-existence local weak-solution for (nls) in the $h^s$-supercritical case $p>p_s$: there exists an $f\\in h^s$ such that if there exist $t > 0$ and a weak-solution $u$ to (nls) on $[0, t )$, then $λ=0$.",
+    "submitted": "2026-12-15",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.24682",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.24732",
+    "title": "the schrodinger-poisson equation: normalized solutions and energy isolation",
+    "authors": [
+      "xueqin peng",
+      "matteo rizzi"
+    ],
+    "abstract": "in this paper, we establish a new method to study the existence of normalized solutions to the schrödinger--poisson equation with mass constraint $-δu+v(x)u+λu+\\left(|x|^{-1}\\ast|u|^2\\right)u=|u|^{p-2}u$ in $\\mathbb{r}^{3}$, $u>0$, $\\int_{\\mathbb{r}^{3}}u^2\\,dx=a^2$, where $p\\in(\\frac{10}{3},6)$, $a>0$, the potential satisfies $v\\geq 0$ and $v(x)\\to 0$ as $|x|\\to\\infty$, and $λ$ arises as a lagrange multiplier.   the presence of $v$ complicates the use of the usual $l^2$-preserving scaling arguments, so that the classical mountain-pass approach is not directly applicable. in our previous work, the existence of normalized solutions was established by a bounded-domain approximation scheme under relatively strong regularity assumptions on $v$. in the present paper, we relax these assumptions and prove existence by means of a linking approach. the main difficulty lies in establishing the compactness of palais--smale sequences, since the limit problem, obtained by setting $v=0$, does not have a unique solution. we first prove that, for sufficiently small masses, its normalized ground-state energy is not an accumulation point of constrained critical values. for $p\\in(4,6)$, this energy-gap property helps rule out vanishing, while a positive lower bound for the lagrange multiplier and energy estimates allow us to exclude bubbling. for radial potentials, we obtain radial normalized solutions throughout the range $p\\in(\\frac{10}{3},6)$.",
+    "submitted": "2026-12-15",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.24732",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.24813",
+    "title": "optimal blow-up rate for the conductivity problem with imperfect bonding interfaces",
+    "authors": [
+      "hongjie dong",
+      "zhuolun yang",
+      "hanye zhu"
+    ],
+    "abstract": "we study the field concentration between two closely spaced inclusions with imperfect bonding interfaces of low-conductivity type in dimensions $n\\ge3$. for general boundary data, we showed in \\cite{dongyangzhu-finite} that the gradient of the solution is bounded independently of the distance $\\varepsilon$ between the inclusions when the bonding parameter $γ$ satisfies $γ\\le 2/(nμ)$, and grows at most like $\\varepsilon^{(α_0-1)/2}$ when $γ>2/(nμ)$, where $μ$ is the relative curvature of the inclusions and $α_0\\in(0,1)$ is an explicit exponent. in this paper, we prove that the latter estimate is optimal: for two balls of equal radii with equal conductivities in a larger ball, we find smooth boundary data for which the gradient blows up at the rate $\\varepsilon^{(α_0-1)/2}$. the blow-up comes from the zeroth spherical harmonic mode of the solution in the narrow region. the key ingredient is a functional setup for touching inclusions which allows us to approximately extend a solution defined near the point of contact to a global solution with boundary data. hence, to prove the lower bound, it suffices to construct a suitable local solution. our argument also applies when $n=2$, where it shows that the optimal blow-up rate obtained in \\cite{dongyangzhu-finite} is also attained by boundary data which is even in $x_1$.",
+    "submitted": "2026-12-15",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.24813",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.24927",
+    "title": "dispersion for the wave equation outside a general strictly convex obstacle in r^3 - with dirichlet or neumann boundary conditions",
+    "authors": [
+      "oana ivanovici"
+    ],
+    "abstract": "we consider the wave equation outside a smooth strictly convex obstacle in dimension three. the strichartz estimates of smith and sogge for the dirichlet problem left open the question of pointwise decay in this setting. we prove the frequency-localized estimate uniformly in the source and observation points and for all times. we also obtain the free-space dispersive estimate for the neumann problem. for neumann waves this yields global strichartz estimates without loss, including all finite pairs on the critical line 1/p+1/q=1/2.",
+    "submitted": "2026-12-15",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.24927",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.24938",
+    "title": "a note on the sharp growth of sobolev norms for the defocusing cubic nls on the square torus",
+    "authors": [
+      "xi chen"
+    ],
+    "abstract": "in this note, we announce the construction of a smooth solution $u$ of the defocusing cubic nonlinear schrödinger equation on the square torus such that $\\|u(t)\\|_{h^s}\\to\\infty$ as $t\\to+\\infty$ for every $s>1$. moreover, there exists a sequence of times $t_n\\to+\\infty$, independent of $s$, along which the ratio $\\log\\|u(t_n)\\|_{h^s}/\\log t_n$ tends to $s-1$ for every $s>1$. this disproves bourgain's conjecture of subpolynomial growth. the exponent $s-1$ is sharp, since the $h^s$ norm of every smooth solution grows at most like $t^{s-1}$.",
+    "submitted": "2026-12-15",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.24938",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2506.04387",
+    "title": "a novel test of gravity: does spacetime geometry track matter density?",
+    "authors": [
+      "camille bonvin",
+      "nastassia grimm",
+      "isaac tutusaus"
+    ],
+    "abstract": "we propose a novel test of gravity that combines galaxy clustering with gravitational lensing. one of the cornerstone of general relativity is to link spacetime distortions to matter distribution through einstein's equations. as a consequence, the evolution of matter density fluctuations and the weyl potential -- the sum of spatial and temporal distortions of the geometry -- are governed by the same growth function. in contrast, alternative theories of gravity that modify the relation between geometry and matter can lead to differences in these two growths. exploiting a recent method to directly measure the weyl potential, we constructed a null test that deviates from zero if and only if a mismatch appears between the growth rate of density and geometric distortions. we show that changes in the background expansion due to alternative dark energy models and additional forces in the dark matter sector induce no deviations in this test, making this method a robust probe for detecting departures from general relativity. applying the test to current data, we find no evidence of deviation. from $z_*=10$ to $z\\sim 0.5$, we constrain the evolution of the weyl potential to track that of the density within 33\\%. combining stage-iv surveys will improve the precision across a broad redshift range, limiting differences between the two evolutions to below $2-4\\%$.",
+    "submitted": "2026-12-15",
+    "categories": [
+      "astro-ph.co",
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2506.04387",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2605.30411",
+    "title": "axions create singularities on extremal horizons",
+    "authors": [
+      "gary t. horowitz",
+      "maciej kolanowski",
+      "grant n. remmen",
+      "jorge e. santos"
+    ],
+    "abstract": "we show that axions cause extremal black holes to have singular horizons. this is true for almost all values of the axion mass and coupling provided the black hole is rotating and has some arbitrarily small nonzero charge. when the axion mass becomes large, these singularities are related to the recently discovered singularities induced by higher-derivative corrections to the einstein-maxwell equations. away from extremality, this effect produces anomalously large tidal forces in the vicinity of near-extremal horizons, causing breakdown of the effective theory.",
+    "submitted": "2026-12-15",
+    "categories": [
+      "hep-th",
+      "astro-ph.he",
+      "gr-qc",
+      "hep-ph"
+    ],
+    "link": "https://arxiv.org/abs/2605.30411",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2610.23976",
+    "title": "dynamics of photon orbits around rotating weyl black holes: instability versus chaos",
+    "authors": [
+      "shubham kala",
+      "m. yousaf",
+      "pradeep singh",
+      "faisal javed",
+      "hemwati nandan",
+      "g. mustafa"
+    ],
+    "abstract": "we study null geodesics around the rotating black hole of weyl conformal gravity and examine whether its additional parameters can make photon motion chaotic. we show that the metric belongs to the carter--plebański class, so that the hamilton--jacobi equation separates and a carter-type constant of motion exists. null and timelike geodesic motion is therefore integrable for all values of the spin and of the weyl parameters, and geodesic chaos is excluded in this spacetime. we identify the parameter range in which an event horizon exists, show that equatorial photons have no bound orbits other than the unstable circular ones, and derive the radius, critical impact parameter and lyapunov exponent of these orbits. this exponent, defined with respect to killing time, is invariant under the conformal transformations of the theory. in the static limit the instability accumulated per half orbit equals its schwarzschild value, so any imprint on photon rings requires rotation; even then it reaches a few tens of per cent only for large weyl parameters. we show that finite-time chaos indicators can display only transient divergence of photon trajectories, controlled by the photon-orbit instability, and confirm this numerically. for bound timelike orbits, where all indicators are well defined, poincaré sections, lyapunov exponents, the fast lyapunov indicator, a finite-time kolmogorov--sinai-type rate and weighted birkhoff averages all confirm regular motion. for parameter values inferred from galactic rotation curves, however, these corrections are far too small to be observed for astrophysical black holes.",
+    "submitted": "2026-12-15",
+    "categories": [
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2610.23976",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.24507",
+    "title": "relativistic tidal properties of realistic anisotropic neutron stars",
+    "authors": [
+      "josé f. rodríguez-ruiz",
+      "l. m. becerra",
+      "e. a. becerra-vergara",
+      "f. d. lora-clavijo"
+    ],
+    "abstract": "we compute the relativistic tidal love numbers of anisotropic neutron stars in general relativity, using a self-consistent perturbation of the radial vector that defines the anisotropy. its lagrangian perturbation is determined by the metric perturbations and the fluid displacement, and is restricted to the plane spanned by the fluid four-velocity and the radial vector. we consider the horvat and bowers--liang phenomenological anisotropy models and three equations of state (eoss) with different particle compositions. anisotropy has opposite effects on the two families of love numbers: it slightly increases the magnetic ones and generally decreases the electric ones. in both cases the effect is small for the horvat model and much stronger for the bowers--liang model, for which the maximum of the electric love numbers also shifts toward larger compactness. the dimensionless tidal deformability $\\barλ$ follows a nearly universal relation with compactness across the eoss and anisotropy models, which we describe with a simple fit accurate to within a few percent for $0.1\\lesssim\\mathcal{c}\\lesssim0.3$. comparing with gw170817, we find that anisotropy can make stiffer eoss compatible with the data, but it is degenerate with the eos, so the event alone cannot constrain it. finally, we compare our formalism with a previous one that assumes the closure $δk^θ=0$. the two agree for weak anisotropy, but for strong anisotropy they differ in $\\barλ$ by up to about $30\\%$ for the horvat model and by more than $60\\%$ for the bowers--liang model. this difference is below the measurement error of ligo o2 but, in principle, above that of the einstein telescope and cosmic explorer. thus, closure choice is relevant for third-generation detectors.",
+    "submitted": "2026-12-15",
+    "categories": [
+      "gr-qc",
+      "astro-ph.he",
+      "astro-ph.sr"
+    ],
+    "link": "https://arxiv.org/abs/2612.24507",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.24536",
+    "title": "massive scalar quasinormal modes and exceptional points of rotating black holes in dark matter halos",
+    "authors": [
+      "tieguang zi"
+    ],
+    "abstract": "we compute the quasinormal modes of a massive test scalar field around rotating black holes embedded in dark matter halos. using numerical solutions of the einstein equations with an anisotropic fluid, we follow the corotating dipole from the fundamental mode through the fourth overtone. at fixed black hole spin and scalar mass $μ$, a more compact halo can lengthen the lifetime of the fundamental mode while shortening that of the first overtone. near extremality, these two modes coalesce at an exceptional point and exchange when the spin and scalar mass trace a closed path around it. increasing the halo compactness shifts the coalescence to higher spin and lower scalar coupling $μm_{\\rm bh}$. a redshifted kerr model matched to the horizon area and angular momentum $j$ captures the spin dependence of the damping rates but predicts that the critical value of $μ\\sqrt{j}$ is unchanged from vacuum. at compactness $m_{\\rm halo}/a_0=10^{-5}$, we find that this quantity falls below the kerr prediction by $4.72\\times10^{-5}$ and $3.06\\times10^{-5}$ for halo mass ratios $m_{\\rm halo}/m_{\\rm bh}=3\\times10^{-4}$ and $5\\times10^{-4}$, respectively. the location of the exceptional point thus depends on the radial distribution of dark matter even at fixed compactness.",
+    "submitted": "2026-12-15",
+    "categories": [
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2612.24536",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.24663",
+    "title": "qed corrections to photon polarisation in kerr scattering",
+    "authors": [
+      "claudio corianò",
+      "leonardo torcellini"
+    ],
+    "abstract": "we compute the charged-fermion one-loop contribution to coherent elastic photon scattering from a specified point-monopole and spin-dipole source, at one graviton exchange and leading recoil. interference between helicity-preserving and helicity-flip amplitudes gives a spin-odd circular-response coefficient proportional to the difference between the mass-density and spin-current flip responses. with independent source-stress contacts set to zero, this coefficient vanishes in the one-loop massless and heavy-fermion limits. its higher-order gravitational and electromagnetic uncertainties are estimated by power counting, without a calculated error bound. at fixed impact parameter, a positive spectral representation connects the short-distance conformal splitting to the inverse-mass tidal phase, independently checked from curvature. through quadratic spin, matching the kerr tree amplitude fixes a leading mixing kernel whose conformal exterior correction depends on tree contact data. the corresponding massive correction persists through the mass transition and is threshold suppressed at large mass-distance product. tree-invisible stresses preserve this leading eikonal kernel but can affect finite-angle coefficients. the calculation identifies radiative mechanisms and matching requirements for a coherent response; it does not supply an astrophysical polarimetry prediction.",
+    "submitted": "2026-12-15",
+    "categories": [
+      "hep-ph",
+      "astro-ph.he",
+      "gr-qc",
+      "hep-th"
+    ],
+    "link": "https://arxiv.org/abs/2612.24663",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.24785",
+    "title": "towards a non-linear black hole ringdown",
+    "authors": [
+      "junquan su",
+      "neev khera",
+      "abhishek chowdhuri",
+      "marc casals",
+      "huan yang"
+    ],
+    "abstract": "we propose a green function-based framework to decompose and assemble generic ringdown signals after black hole mergers, order by order in perturbation theory. this includes the dynamically-excited quasinormal modes, direct part and tail at linear order, and nonlinear signals generated by their cross couplings at the second and third perturbation orders. we illustrate this proposal by explicitly computing ringdown signals from a gaussian distributed matter source plunging into a schwarzschild black hole. at second order, quadratic dynamic quasinormal modes, quadratic direct parts and mode-direct part coupling signals are obtained. at third order, dynamic cubic quasinormal modes and other cross coupling signals are also computed. this paves the way towards the construction of a nonlinear ringdown waveform beyond black hole spectroscopy.",
+    "submitted": "2026-12-15",
+    "categories": [
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2612.24785",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.24812",
+    "title": "characteristic-characteristic evolution and nonlinear memory at black hole horizons and null infinity",
+    "authors": [
+      "jia du",
+      "delong kong",
+      "pujian mao",
+      "yu tian",
+      "hongbao zhang"
+    ],
+    "abstract": "in this paper, we develop a characteristic-characteristic evolution scheme by matching two characteristic evolutions formulated in ingoing and outgoing bondi-sachs coordinates. using this scheme, we numerically investigate the fully nonlinear scattering of quadrupolar wave packets by a schwarzschild black hole and the resulting gravitational memory at the dynamical apparent horizon, the event horizon, and null infinity. our simulations reveal that magnetic-type memory arises on both horizons even when the incident wave contains only electric-type modes, which highlights the nonlinear generation of horizon memory. for incident wave packets carrying no angular momentum, the electric-type horizon memory exhibits a quadratic response to the wave amplitude, whereas the magnetic-type horizon memory exhibits a cubic response. when the incident waves spin up the black hole, however, the dominant magnetic response becomes quadratic.",
+    "submitted": "2026-12-15",
+    "categories": [
+      "gr-qc",
+      "hep-th"
+    ],
+    "link": "https://arxiv.org/abs/2612.24812",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.24846",
+    "title": "what a point lens cannot mimic: dark-matter environments of black holes in wave-optics lensing",
+    "authors": [
+      "alice garoffolo",
+      "gianmassimo tasinato"
+    ],
+    "abstract": "we study how wave-optics lensing of gravitational waves can reveal a dark-matter environment around a black hole. for a hernquist halo and a truncated spike, we derive the change of the scattered wave in closed form, in terms of generalized hypergeometric functions, at any frequency in the fraunhofer limit. in the two-image regime, we also obtain a compact analytic formula for the full first-order signal. the environment mainly delays the bright image, while the fainter image, scattered near the black hole, probes the radial distribution of matter: as the wave resolves the environment, its amplitude interpolates between that of a point lens of the total mass and that of the black hole alone. resolving the environment does not guarantee its detection: in geometric optics, a point lens of different mass and impact parameter reproduces the relative magnification and delay of the images. wave optics is the key: the frequency dependence of the fainter image across the transition breaks this degeneracy, unless a halo encloses both images, which at first order mimics a point lens of the black-hole mass at all frequencies. forecasts with the full diffraction integral confirm this picture: for loud lisa and einstein telescope events with fixed intrinsic binary parameters and an impact parameter of 0.3 einstein radii, a spike as large as the einstein radius is distinguished from the best-fitting point lens at a mass fraction of order 0.1, and a halo at 0.15--0.25.",
+    "submitted": "2026-12-15",
+    "categories": [
+      "gr-qc",
+      "astro-ph.co",
+      "hep-th"
+    ],
+    "link": "https://arxiv.org/abs/2612.24846",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.24908",
+    "title": "reconstructing and interpreting waveform deviations in gravitational-wave astronomy",
+    "authors": [
+      "rafael m. santos",
+      "francisco duque",
+      "alexandre toubiana",
+      "jonathan r. gair",
+      "davide gerosa"
+    ],
+    "abstract": "robustly characterizing the properties of compact binaries, testing general relativity, and probing astrophysical environments are key science objectives of gravitational-wave astronomy. pursuing them requires comparing different waveform models to determine which best describes the data. each model requires its own analysis, which ties the data characterization to the model used to interpret it. this is a significant limitation when the available models are incomplete or inaccurate, and repeating the analysis for each model is becoming computationally prohibitive as the number of observations grows. in this work, we implement a two-step framework that decouples the characterization of the data from its interpretation. we augment a base waveform with flexible corrections, trading systematic uncertainties for statistical errors, and then remap the reconstructed deviations onto physics-informed models. using mock lisa observations of massive black-hole binaries, we show that our approach mitigates biases in the inferred source parameters and reconstructs deviations at different post-newtonian orders, of the type produced by accretion disks, dipolar radiation, and non-kerr quadrupole moments, including cases where multiple effects coexist at different post-newtonian orders. in all cases considered, the method is able to identify the correct model and flag inadequate ones through a goodness-of-fit statistic. our framework can be applied to other source classes and also offers a promising approach to mitigating the propagation of systematic errors between overlapping signals, as expected in lisa and next-generation ground-based detectors.",
+    "submitted": "2026-12-15",
+    "categories": [
+      "gr-qc",
+      "astro-ph.he"
+    ],
+    "link": "https://arxiv.org/abs/2612.24908",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.25040",
+    "title": "towards higher accuracy gravitational waveforms with compact finite differences",
+    "authors": [
+      "andrew carroll",
+      "nathanael garey",
+      "eric w. hirschmann",
+      "david neilsen",
+      "luke papenfuss",
+      "david f. van komen",
+      "james bleazard"
+    ],
+    "abstract": "next generation gravitational wave detectors will require numerical relativity waveforms much more accurate than those computed today. to address this challenge, we develop compact finite difference (cfd) operators for numerical relativity and implement them in the dendro-gr code. we generalize the approach of wu and kim, in which boundary closures extrapolate the solution with a high-order polynomial, so that stencils at and near boundaries remain centered-like. our generalization leaves free parameters in both the interior and boundary stencils, which are fixed to minimize a measure of spectral error. the result is families of spectrally optimized, fourth and sixth order operators for first and second derivatives. we test the operators on the maxwell equations, burgers' equation, a nonlinear sigma model, and teukolsky gravitational waves evolved with the full bssn equations. in these tests the fourth order cfds give errors comparable to fourth order explicit operators at twice the resolution, and the sixth order cfds reduce the error by about an order of magnitude relative to sixth order explicit operators. finally, we evolve a schwarzschild black hole in spherical symmetry using the puncture gauge. the presence of the black hole introduces new numerical challenges in using cfds. we introduce a hybrid cfd operator combined with an explicit operator restricted to a \"core\" region near the singularity. we improve the kreiss-oliger dissipation by weighting it by the shift to suppress noise near the black hole horizon. with these modifications, the fourth order hybrid operator reduces the constraint violation outside the horizon by a factor of $\\simeq 50$ relative to current explicit practice, and the sixth order hybrid by up to a factor of three. both modifications are point-wise and carry over directly to three-dimensional binary black hole simulations.",
+    "submitted": "2026-12-15",
+    "categories": [
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2612.25040",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.25048",
+    "title": "is there coherence in baffle backscattering of ground-based gravitational wave detectors?",
+    "authors": [
+      "m. andrés-carcasona",
+      "c. fernando",
+      "a. effler",
+      "a. kontos",
+      "a. ananyeva",
+      "e. chick",
+      "m. evans",
+      "a. f. helmling-cornell",
+      "h. yamamoto"
+    ],
+    "abstract": "we investigate whether coherent backscattering from multiple beamtube baffles can significantly modify the scattered light noise of ground-based gravitational wave detectors. using fft optical simulations, we show that fields scattered from different baffles can interfere strongly with the circulating cavity field, even when their complete speckle fields have little spatial overlap. for microscopic phases which are unknown, however, the phase averaged coherent coupling reduces to the conventional incoherent result while coherent effects broaden the distribution of possible couplings for individual realizations. including correlated baffle motion further restricts coherent contributions, as nonlinear phase wrapping rapidly suppresses the relevant cross terms unless the relative motion remains highly correlated. we test these conclusions against different baffle surface statistics and apply the resulting framework to the advanced ligo mx107 shaker experiment. the measured excess can be reproduced by introducing coherence, but only if the recombined optical phases remain correlated over kilometer-scale distances, which is physically unlikely. we therefore find no generic mechanism requiring coherent enhancement and support incoherent addition as the appropriate baseline for baffle scattered light noise budgets.",
+    "submitted": "2026-12-15",
+    "categories": [
+      "gr-qc",
+      "physics.ins-det"
+    ],
+    "link": "https://arxiv.org/abs/2612.25048",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.25082",
+    "title": "orbital eccentricity or detector noise? the case of gw191204_171526",
+    "authors": [
+      "unai razkin-zufiaur",
+      "antoni ramos-buades",
+      "nicholas cosentino",
+      "andrés álvarez",
+      "jorge valencia",
+      "yumeng xu",
+      "maria rosselló-sastre",
+      "joan llobera-querol",
+      "cecilio garcia-quirós",
+      "sascha husa"
+    ],
+    "abstract": "orbital eccentricity is a key signature of dynamical binary formation, but a robust claim requires knowing how often detector noise alone mimics it. we present a framework that combines inference with independent eccentric waveform families, physical consistency tests and a calibration of the bayes factor in real detector noise, and apply it to gw191204_171526, a novel eccentric binary black-hole candidate with the most consistent support for orbital eccentricity in our analysis of ligo-virgo-kagra o1--o4a events (network signal-to-noise ratio, snr, $\\sim 17$). eccentric phenomenological and effective-one-body models yield consistent source parameters with a measured orbital eccentricity $e_{\\rm 10\\,hz}\\sim 0.18$, and bayes factors ($\\log_{10} \\mathcal{b} \\sim 1.27$--$1.34$) against quasi-circular models, robust to sampler settings, priors and segment length, with an eccentricity that evolves as general relativity predicts. real-noise injections turn this bayes factor into a calibrated significance: only 1 of 280 quasi-circular injections reaches the observed value ($\\sim 2.7σ$), against one in three eccentric ones. our analysis further exposes rare noise fluctuations that mimic eccentricity and pass consistency tests. it thus establishes gw191204_171526 as a well-characterized candidate, limited by its snr, and provides a quantitative standard for eccentricity claims in gravitational-wave events.",
+    "submitted": "2026-12-15",
+    "categories": [
+      "gr-qc",
+      "astro-ph.he"
+    ],
+    "link": "https://arxiv.org/abs/2612.25082",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.25150",
+    "title": "soft cavity modes and the scalar response of a schwarzschild star near the buchdahl limit",
+    "authors": [
+      "madhur mehta"
+    ],
+    "abstract": "when is a low-frequency expansion enough to describe how a compact object responds to a wave? we study a massless scalar monopole in a constant-density schwarzschild star approaching the buchdahl limit, $2m/r=8/9-ε$. as the central redshift diverges, a tower of interior modes moves down to $ωr\\sim\\sqrtε$. these modes set the radius of convergence of the local derivative expansion of the finite-radius response, which therefore shrinks as $\\sqrtε$. in the double-scaling limit $ε\\to0$ at fixed $λ=ωr\\sqrt{2/ε}$, the central problem is exactly solvable. after the quadratic term is subtracted, the response is $ε^{3/2}$ times a closed-form meromorphic function of $λ$, so its residues in $λ$ vanish as $ε^{3/2}$. the quadratic coefficient stays finite, while the higher coefficients diverge as $k_{2j}\\proptoε^{3/2-j}$. carrying the response through the schwarzschild exterior, we find that away from the soft modes the scattering amplitude differs from that of the quadratic truncation only at $o(ε^{3/2})$, while near a mode the same pole produces an ultranarrow resonance. we separate the poles of the finite-radius response from the quasinormal modes of the full star, and derive the shift between them and the asymptotic width of each mode. at fixed $ωr\\ll1$ instead, the resonances become dense, and averaging over a frequency window wide compared with their spacing but narrow compared with $ω$ turns the lossless pole tower into an effective dissipative response, with monopole capture cross section $\\overlineσ_a=81π\\,ω^2r^4[1+o(ωr)]$. the lowest pole thus plays two separate roles: its location sets where the local expansion fails, while its residue sets how strongly the interior shows up outside.",
+    "submitted": "2026-12-15",
+    "categories": [
+      "gr-qc",
+      "hep-th"
+    ],
+    "link": "https://arxiv.org/abs/2612.25150",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
   }
 ]
