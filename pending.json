@@ -2504,5 +2504,928 @@
     "link": "https://arxiv.org/abs/2612.37720",
     "relevance_score": 1,
     "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.38214",
+    "title": "rigidity of quasilocal mass with negative cosmological constant",
+    "authors": [
+      "virinchi rallabhandi"
+    ],
+    "abstract": "in recent previous work, a new quasilocal mass was developed for generic, two-dimensional, spacelike surfaces in spacetimes with negative cosmological constant. it was shown the new quasilocal mass is non-negative, equal to the misner-sharp mass in spherical symmetry, equal to zero for every generic surface in ads, has an appropriate form for gravity linearised about ads and has an appropriate limit for large spheres in asymptotically ads spacetimes. in this paper, rigidity properties of that quasilocal mass are studied further. in particular, it is shown that a surface has zero quasilocal mass if and only if the domain of dependence of any fill-in is maximally symmetric. in addition, it is shown that a certain matrix essential to defining the mass can become singular if and only if the domain of dependence is a siklos wave. finally, the quasilocal mass is calculated on the kerr-ads horizon to illustrate the physical significance of a mild condition on the mean curvature vector required in the quasilocal mass' definition.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "gr-qc",
+      "hep-th",
+      "math-ph",
+      "math.dg",
+      "math.mp"
+    ],
+    "link": "https://arxiv.org/abs/2612.38214",
+    "relevance_score": 2,
+    "filter_reason": "mathematical cross-listing + keyword match"
+  },
+  {
+    "id": "2612.38738",
+    "title": "an improved characterization of the kerr-newman metric",
+    "authors": [
+      "bing-long chen",
+      "ruo-bin wu"
+    ],
+    "abstract": "we classify the local geometry of stationary electrovacuum spacetimes when a pair of wong-type tensors vanishes. this extends the classification result of perjes for stationary vacuum spacetimes with a vanishing simon tensor to the electrovacuum setting.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "gr-qc",
+      "math.dg"
+    ],
+    "link": "https://arxiv.org/abs/2612.38738",
+    "relevance_score": 2,
+    "filter_reason": "mathematical cross-listing + keyword match"
+  },
+  {
+    "id": "2612.39283",
+    "title": "einstein--maxwell instantons from projective plane",
+    "authors": [
+      "bernardo araneda",
+      "maciej dunajski"
+    ],
+    "abstract": "we develop a formalism for the construction of einstein-maxwell gravitational instantons, combining kähler geometry with hidden symmetries of the riemannian einstein-maxwell system. these symmetries are encoded in the ehlers group and closely connected to projective geometry. for scalar-flat kähler and conformally kähler geometries, we prove that the ehlers group preserves different forms of the kähler condition, establishing explicit maps between different sectors of kähler and einstein-maxwell geometry. as an application, we uncover the origin of the new asymptotically flat einstein-maxwell instanton constructed in \\cite{ad25}, showing in particular that it has a multi-centre structure.",
+    "submitted": "2026-12-21",
+    "categories": [
+      "math.dg",
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2612.39283",
+    "relevance_score": 2,
+    "filter_reason": "mathematical cross-listing + keyword match"
+  },
+  {
+    "id": "2612.39287",
+    "title": "bartnik's cosmological splitting under timelike ray completeness",
+    "authors": [
+      "christian lange"
+    ],
+    "abstract": "minguzzi, ohanyan, and takahashi recently proved bartnik's cosmological splitting conjecture. we show that the assumption of timelike geodesic completeness in their theorem can be weakened to timelike ray completeness. this condition is strictly weaker in general and, by a hopf-rinow-type theorem of heidenreich and the author, equivalent to finite compactness in the sense of busemann and beem for globally hyperbolic spacetimes. in particular, a spatially compact, globally hyperbolic spacetime satisfying the timelike convergence condition that is not a static product contains an incomplete timelike ray. the key observation is that both the volume focusing argument and the construction of calibrated rays in their proof can be based on a single divergence property of the lorentzian distance. the remaining steps are adapted to finite compactness, and the conclusion follows from galloway's version of the lorentzian splitting theorem.",
+    "submitted": "2026-12-22",
+    "categories": [
+      "math.dg",
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2612.39287",
+    "relevance_score": 2,
+    "filter_reason": "mathematical cross-listing + keyword match"
+  },
+  {
+    "id": "1607.07643",
+    "title": "global well-posedness of the two-dimensional navier-stokes-maxwell system in the energy space",
+    "authors": [
+      "changxing miao",
+      "xiaoxin zheng"
+    ],
+    "abstract": "for the incompressible navier--stokes--maxwell system, the energy inequality alone gives insufficient compactness to identify the lorentz force in a weak limit. we prove global well-posedness on $\\r^2$ for arbitrary finite-energy data, with three-component fields and ohm's law $\\vect{j}=\\vect{e}+\\vect{u}\\times\\vect{b}$. the unique energy solution satisfies the leray--hopf conditions and the energy equality between any two times. our main innovation is to use the energy transport velocity of a free transverse maxwell wave as the reference velocity in a localized relative energy identity. a matrix weight adapted to the leray projection preserves the current dissipation. a bilinear wave estimate and a square function estimate for the pressure then bound the integrals of $|\\vect{u}|^2$ and a spatial heat potential of $|\\vect{j}|^2$ against the wave energy density. this yields lipschitz stability on bounded subsets of the energy space over each finite time interval and strong convergence of regular approximations. we also prove propagation of logarithmic regularity and continuous dependence in the corresponding norms. for every $t>0$, we exhibit schwartz data converging to zero in energy for which the $l^2(0,t;l^\\infty)$ norms of the velocities have lower limit at least $\\sqrt t$.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/1607.07643",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2108.01650",
+    "title": "application of hardy inequalities for some singular parabolic equations",
+    "authors": [
+      "n. kutev",
+      "t. rangelov"
+    ],
+    "abstract": "boundary value problems for non-linear parabolic equations with singular potentials are considered. existence and non-existence results as an application of different hardy inequalities are proved. blow-up conditions are investigated too.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2108.01650",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2509.12424",
+    "title": "quantitative scattering for the energy-critical wave equation on asymptotically flat spacetimes",
+    "authors": [
+      "benjamin dodson",
+      "sam looi"
+    ],
+    "abstract": "we prove quantitative scattering for the three-dimensional defocusing energy-critical quintic wave equation on a class of asymptotically flat, possibly nonstationary perturbations of minkowski space, by establishing an explicit global $l^8_{t,x}$ bound in this variable coefficient setting. earlier work in this setting established scattering qualitatively. for \\[ pu=u^5,\\qquad p=\\partial_α(g^{αβ}\\partial_β), \\] we show that, under smallness, decay, and regularity assumptions on the metric, global strong solutions satisfying uniform cartesian sobolev and low frequency bounds $a$ obey a quantitative bound for the critical spacetime norm \\[ \\|u\\|_{l^8_{t,x}(\\mathbb r\\times\\mathbb r^3)}. \\] the bound depends only on the energy, $a$, and the constants in the metric and linear energy assumptions. we allow compactly supported or sufficiently rapidly decaying metric perturbations, under suitable vector field and local energy bounds. this gives a quantitative version of scattering for this class of variable coefficient wave equations.   the main difficulty is to control geometric error terms over long times. we handle this by splitting the duhamel history into recent past and remote past. for the recent past, we prove a variable coefficient interaction morawetz estimate that yields, on every sufficiently long interval, a time at which the recent nonlinear contribution is small. for the remote past, we prove a dispersive estimate using integrated local energy decay, uniform translated pointwise decay and averaged backward cone estimates. combining these estimates gives the global $l^8_{t,x}$ bound and hence quantitative scattering.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2509.12424",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2605.28789",
+    "title": "finite-time blow-up for the calogero--sutherland derivative nls on $\\mathbb{t}$",
+    "authors": [
+      "xi chen",
+      "enno lenzmann"
+    ],
+    "abstract": "we study finite-time blow-up for the focusing calogero--sutherland derivative nls on the torus with smooth initial data in the hardy space $l^2_+(\\mathbb{t})$. for finite-gap potentials as initial data, the explicit solution formula reduces the dynamics to a finite-dimensional analytic family of contractions. this yields a complete description of every finite-time blow-up solution in this class: near blow-up time $t >0$, the solution decomposes into finitely many concentrating universal blow-up profiles and a smooth remainder, each bubble carries one unit of $l^2$-mass, the concentration points are distinct, and the blow-up rates are quantized according to $$ \\|u(t) \\|_{h^s(\\mathbb{t})} \\sim_{s,u_0} \\frac{1}{(t-t)^{2sν}} \\quad \\mbox{as} \\quad t \\nearrow t \\quad \\mbox{for any $s > 0$} $$ with some integer $ν\\geq1$.   within an explicit subclass of finite-gap potentials, we identify an exact resonance condition that yields the existence of finite-time blow-up solutions. by a non-perturbative method, we construct single- and multi-bubble blow-up solutions with rate $ν=1$ for every prescribed $l^2$-mass in $(1,\\infty)\\setminus \\{ 2 \\}$. in the complementary non-resonant regime, we prove global existence with uniform sobolev bounds. the construction also shows instability of the blow-up solutions and non-chiral finite-time blow-up examples.   to the best of our knowledge, these results provide the first explicit, non-perturbative construction of finite-time blow-up for an integrable nls-type equation on the torus, together with a complete classification of the singular dynamics within a natural finite-gap class.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2605.28789",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2609.24546",
+    "title": "genuine nonlinearity and gradient catastrophe in one-dimensional euler--poisson--cattaneo systems",
+    "authors": [
+      "qingsong zhao"
+    ],
+    "abstract": "we study the first breakdown of classical solutions to one-dimensional euler--poisson--cattaneo systems. for constitutive laws generated by an extended helmholtz free energy, the first state derivatives of the conductivity cancel from the genuine-nonlinearity coefficient at equilibrium. thus every thermally perfect gas with positive heat capacity at equilibrium has at least one genuinely nonlinear propagating pair for any positive $c^5$ conductivity. for general laws satisfying the stated structural hypotheses, we construct exactly neutral short waves and determine the lifespan up to a first relaxation correction. we obtain a vector gradient blow-up profile along every singular characteristic and express the derivative of the terminal $bv$ trace as a pushforward under the limiting characteristic map. for smooth laws, a unique nondegenerate maximum of the initial profile slope produces a single cubic-root cusp. the spatial derivatives of all four fluid--thermal variables belong locally to $l^r$ for $1\\le r<3/2$ and fail to belong locally to $l^{3/2}$ at the cusp. for each fixed nonempty compact set $e\\subset(-1/2,1/2)$, we construct profiles whose first critical labels are exactly $e$. their $c^{3,1}$ bound is uniform in the two small parameters and may depend on $e$. the resulting traces may have jumps or nonzero cantor derivatives, while the electric field remains lipschitz continuous.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2609.24546",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.37807",
+    "title": "weak coupling limit, triviality and renormalized solution of elliptic $φ_4^4$ model with explosive boundary condition",
+    "authors": [
+      "chunrong feng",
+      "huaizhong zhao",
+      "yanpeng zhi"
+    ],
+    "abstract": "we study the elliptic $φ^4_4$ equation driven by spatial white noise on a four-dimensional cube with explosive boundary data. after wick renormalization, we construct a weak large solution for every real mass. above a finite, noise-dependent mass threshold, we prove pathwise uniqueness. boundary blow-up prevents direct testing by the difference of two solutions, but it produces a positive inverse-square potential which absorbs the error from differentiating the boundary cutoff. a sufficiently large mass controls the lower-order random terms. in this large-mass regime, for a fixed wick prescription, the non-linear remainder depends continuously on the mass and the enhanced noise in a boundary-weighted norm. when the mass and enhanced noise converge to an admissible pair, all solutions of the approximating remainder equations that satisfy the prescribed truncated boundary condition converge to the corresponding remainder. for the unrenormalized equations with bounded noise intensities, the variance of the gaussian component generates a linear damping term. finite damping gives a deterministic large solution in the weak noise regime, while divergent damping gives a zero interior limit in the strong noise regime.",
+    "submitted": "2026-12-22",
+    "categories": [
+      "math.pr",
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.37807",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.38094",
+    "title": "carleman estimates for the 1d wave equation with bv speeds and applications to inverse problems",
+    "authors": [
+      "sylvain ervedoza",
+      "alex imba",
+      "alberto mercado",
+      "axel osses"
+    ],
+    "abstract": "in this article, we study a one-dimensional wave equation with speed $a\\in \\bv(0,l)$. we prove carleman estimates with an observation at $x=l$ under the hypotheses $a \\in \\bv$ and $a$ having $w^{1,1}$ regularity in a neighborhood of $l$. we apply these estimates to obtain lipschitz stability for the inverse problem of recovering a zero-order coefficient in the equation. the applied strategy consist in proving the stated estimates for the case of smooth coefficients in an uniform way and then taking the limit. this approach does not require a deep analysis of the regularity of the solutions near sets where the coefficients are singular, avoiding numbers of technical difficulties.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.38094",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.38164",
+    "title": "existence of nontrivial weakly localized asymptotic states for focusing nls",
+    "authors": [
+      "avy soffer"
+    ],
+    "abstract": "we consider a focusing nonlinear schrödinger equation whose nonlinearity is mass-critical at low amplitude, with a focusing higher-order correction, and saturates at high amplitude. in dimensions $d\\ge3$, and separately in dimension two, we construct a global radial $h^1$ solution with the mass of the critical ground state and zero energy that neither scatters nor remains spatially localized as $t\\to-\\infty$. along a sequence of times it converges, after rescaling, to the ground state, with scales bounded above and below by powers of $|t|$ with exponents in $(0,1)$. its free scattering component vanishes, so its entire mass is carried by a sub-ballistic state that spreads along this sequence; under asymptotic completeness it spreads for all large negative times. in two dimensions we also prove that every radial $h^1$ solution decomposes into a free wave and a sub-ballistic remainder.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "math.ap",
+      "math-ph",
+      "math.mp"
+    ],
+    "link": "https://arxiv.org/abs/2612.38164",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.38282",
+    "title": "finite-time blowup for the focusing mass-critical nls with negative energy",
+    "authors": [
+      "xuan liu"
+    ],
+    "abstract": "we prove that every $h^1(\\mathbb{r}^d)$ solution of the focusing mass-critical nonlinear schrödinger equation with negative energy blows up in finite time in both time directions. no radial symmetry or finite variance is required.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.38282",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.38374",
+    "title": "brunn-minkowski inequalities and rigidity for real k-hessian capacity and its renormalized radius",
+    "authors": [
+      "rubin zhang",
+      "ning zhang",
+      "baocheng zhu"
+    ],
+    "abstract": "let $\\mathcal c_k$ denote the absolute real $k$-hessian capacity. for $1\\le k<n/2$, we prove that $\\mathcal c_k^{1/(n-2k)}$ is concave under minkowski addition on the class of nonempty compact convex sets in $\\mathbb r^n$. for $n/2\\le k<n$, the absolute capacity vanishes. we construct a renormalized radius from relative capacity and prove its concavity on convex bodies. in both inequalities, two convex bodies attain equality at a fixed weight in $(0,1)$ if and only if they are homothetic. we prove rigidity by tracing contact at a single level near infinity back to the initial bodies along directions in which both have a unique support point. for $1\\le k<n$, strict convexity of the body suffices for smoothness of its exterior potential and positivity of all principal curvatures of its positive level hypersurfaces. no boundary regularity is required. for $1\\le k\\le n$, solutions of the normalized homogeneous exterior problem have convex sublevel sets.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.38374",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.38499",
+    "title": "uniqueness, nondegeneracy and sharp radial coercivity for mixed-dispersion schrödinger equations",
+    "authors": [
+      "bastián aceitón",
+      "salomón alarcón"
+    ],
+    "abstract": "let $n\\ge2$, $γ,β,ω>0$, and let $p>1$ be $h^{2}$-subcritical. for $β^{2}\\ge4γω$ we prove that $γδ^{2}u-βδu+ωu=u^{p}$ in $\\mathbb{r}^{n}$ has a unique positive $h^{2}$ solution up to translations. the solution is nondegenerate and has morse index one. for $β^{2}>4γω$, this answers a question of bonheure, castéras, moreira dos santos, and nascimento. the main step is to prove radial coercivity at every positive profile without assuming minimality. we recast the constrained radial problem as a cooperative system for a flux and a centered primitive. the logarithmic slope $x(r)=-ru'(r)/u(r)$ of the centered profile generates a positive comparison pair for this system. a local pohozaev identity and a flux comparison yield a positive remainder in the equation for the flux of $x$. this remainder gives both $x'(r)>0$ for $r>0$ and, through a coupled picone identity, a strict radial spectral gap. on the signed radial nehari manifold the gap makes every critical point locally attracting under the negative gradient flow. all trajectories converge, so connectedness gives uniqueness at fixed parameters. we characterize the extremals of the sharp radial inequality and express its deficit as a sum of three weighted squares. under the full orthogonality constraints, the sharp constant relative to the free quadratic form is attained in angular degree zero, one, or two. at $ω=β^{2}/(4γ)$ the radial linearization remains invertible, allowing local continuation of the positive branch to sign-changing solutions for the odd nonlinearity. for $ω>β^{2}/(4γ)$, every nonzero real $h^{2}$ solution with nonlinearity $|u|^{p-1}u$ changes sign and, if radial, oscillates at infinity.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.38499",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.38502",
+    "title": "two-phase free boundary problem for a compressible-incompressible model",
+    "authors": [
+      "feng ji"
+    ],
+    "abstract": "this paper studies a two-phase free boundary problem motivated by the steady motion of a compressible-incompressible, inviscid, irrotational fluid governed by the euler equations in two dimensions. the model leads to a quasilinear-linear variational functional, and the regularity theory for minimizers and their free boundaries is developed. the quasilinear term prevents direct application of the classical acf monotonicity formula and weiss monotonicity formula. a dichotomy argument based on the rule of ``flatness implies $c^{1,γ}$\"--whose proof relies on partial boundary harnack inequalities and linearization techniques--yields the local lipschitz regularity of the minimizer without relying on the acf monotonicity formula. by a planar translation argument, the author proves that every blow-up limit at a two-phase point is a two-plane solution, without assuming one-homogeneity derived from weiss monotonicity formula or imposing a density condition on the zero phase. this classification supplies the flatness need to obtain $c^{1,γ}$ regularity of each phase boundary even at branch points. these results provide a foundation for further study of regular and singular free boundary behavior in compressible-incompressible flows.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.38502",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.38523",
+    "title": "inverse coefficient problem for the time-fractional kuramoto--sivashinsky equation",
+    "authors": [
+      "zarifboy sobirov",
+      "hojiakbar aminov"
+    ],
+    "abstract": "in this paper, we investigate an inverse coefficient problem for a linear generalized time-fractional kuramoto--sivashinsky equation. the primary objective is to simultaneously determine the unknown time-dependent potential coefficient $q(t)$ and the solution $u(x,t)$ from an integral overdetermination condition. the problem is formulated in the rapidly decreasing schwartz space $s(\\mathbb{r})$ with respect to the spatial variable. by reducing the inverse problem and employing the method of successive approximations alongside properties of the caputo fractional derivative, the two-parameter mittag-leffler function, and fractional gronwall-type inequalities, we establish the local-in-time existence, uniqueness, and continuous dependence (stability) of the solution on the given data. furthermore, a blow-up example is provided to demonstrate that, under the given assumptions, the solution cannot always be continued globally.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.38523",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.38554",
+    "title": "perturbatively interacting algebraic quantum field theory on globally hyperbolic spacetimes and its interplay with timelike boundaries",
+    "authors": [
+      "beatrice costeri"
+    ],
+    "abstract": "this thesis investigates algebraic quantum field theory in two complementary settings: free scalar fields on spacetimes with timelike boundary and self-interacting scalar fields on globally hyperbolic spacetimes without boundary.   the first part concerns the construction of fundamental solutions and hadamard states for a real scalar field on d-dimensional half-minkowski spacetime and on standard static globally hyperbolic spacetimes with timelike boundary. we construct the advanced and retarded propagators for the klein-gordon operator subject to robin boundary conditions, adopting an approach complementary to existing spectral methods. the resulting explicit representations allow us to analyse the causal support and singular structure of the propagators. we establish a radzikowski-type characterization of the hadamard condition adapted to the presence of a timelike boundary, proving the equivalence between the local hadamard form and the global microlocal spectrum condition, and derive an explicit local hadamard form for the two-point function.   the second part addresses the conservation of the wick-ordered stress-energy tensor for a real scalar field with cubic or quartic self-interaction on globally hyperbolic spacetimes without boundary. building on moretti's construction for the free theory, we add a term proportional to the interacting equation of motion to the classical stress-energy tensor. this term vanishes classically on shell but contributes non-trivially after quantization. we identify sufficient conditions on the renormalization freedoms under which this correction restores conservation perturbatively. in the conformal quartic case on four-dimensional minkowski spacetime, we also compute the corresponding trace anomaly.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "math-ph",
+      "hep-th",
+      "math.ap",
+      "math.mp"
+    ],
+    "link": "https://arxiv.org/abs/2612.38554",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.38652",
+    "title": "an adaptive entropy-weighted sequential quadratic hamiltonian optimization framework for nonlinear viscoelastic photoacoustic tomography",
+    "authors": [
+      "madhu gupta",
+      "anwesa dey",
+      "prapti tala",
+      "m. farooq wahab",
+      "souvik roy"
+    ],
+    "abstract": "we develop an adaptive entropy-weighted sequential quadratic hamiltonian (ae-sqh) method for initial-pressure reconstruction in photoacoustic tomography governed by a nonlinear viscoelastic wave equation. the acoustic model incorporates westervelt-type quadratic pressure nonlinearity and hereditary attenuation through an exponential relaxation kernel. a recursive memory discretization and its consistent discrete adjoint facilitate pde-constrained optimization. the reconstruction functional combines amplitude and sparsity penalties with adaptive spatial regularization and normalized weighted entropy, yielding a coupled augmented hamiltonian formulation. we establish uniform regularizer bounds, sufficient decrease, and stationarity under fixed or summably varying weight profiles. for periodic weight updates, we derive an exact blockwise energy balance and establish self-consistent frozen-weight stationarity and a quantitative residual bound under a relative entropy-drift condition and controlled inner residuals. numerical experiments employ independently generated fine-grid measurements and physically calibrated acoustic coefficients in the weakly nonlinear regime. comparisons with lossless time reversal and standard sqh demonstrate improved structural similarity, reduced reconstruction error, and suppression of oscillatory artifacts across clean and noisy measurement conditions. additional experiments characterize reconstruction performance under limited detector coverage and acoustic coefficient uncertainties. the mathematical analysis and numerical results establish ae-sqh as an effective framework for initial-pressure recovery, combining nonlinear viscoelastic modeling, adaptive regularization, and hamiltonian-based optimization to achieve accurate and structurally faithful photoacoustic reconstructions in attenuating media.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "math.na",
+      "cs.ms",
+      "cs.na",
+      "math.ap",
+      "math.oc"
+    ],
+    "link": "https://arxiv.org/abs/2612.38652",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.38813",
+    "title": "uniqueness and qualitative properties of bound states for the nonlinear schrödinger equation with inverse-square potential",
+    "authors": [
+      "tianhao liu",
+      "xin sun",
+      "wenming zou"
+    ],
+    "abstract": "we study the existence, uniqueness and qualitative properties of bound states of the nonlinear schrödinger equation with inverse-square potential \\[ -δu-\\fracλ{|x|^2}u+u=|u|^{p-1}u \\quad\\text{in }\\mathbb{r}^n,\\qquad 0\\ne u\\in h^1_{\\mathrm{rad}}(\\mathbb{r}^n), \\] where $n\\ge3$, $p>1$ and $λ\\in\\mathbb{r}$. we prove that bound states exist if and only if \\[ 1<p< (n+2)/(n-2),\\qquad λ< {(n-2)^2}/{4}.\\] throughout this range, for every integer $k\\ge0$, there exists, up to sign, a unique bound state $u_{k,λ}$ with exactly $k$ nodes. this extends the uniqueness results of kwong \\cite{kwong} and tang \\cite{tang} in the free case $λ=0$ to both attractive and repulsive inverse-square potentials. we further establish radial nondegeneracy, determine the radial morse indices and give a complete classification of the shooting solutions. finally, we derive the precise asymptotic growth of the shooting coefficients as the number of nodes tends to infinity. in the free case $λ=0$, we also treat dimension two. for every $n\\ge2$ and every sobolev-subcritical exponent $p>1$, we prove that \\[   \\|u_{k,0}\\|_{l^\\infty(\\mathbb{r}^n)}\\sim c_{n,p}\\,k^{\\frac{2(n-1)}{n+2-(n-2)p}}\\qquad\\text{as }k\\to\\infty, \\] for some constant $c_{n,p}>0$, confirming the growth exponent conjectured by di menza.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.38813",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.38846",
+    "title": "dynamics at and below the ground-state mass for the focusing mass-critical gkdv equation",
+    "authors": [
+      "lei zhang",
+      "bin liu",
+      "xiuting li"
+    ],
+    "abstract": "for the focusing mass-critical generalized korteweg--de vries equation on the line \\[   u_t+\\partial_x(u_{xx}+u^5)=0, \\] we characterize two-sided scattering for real $l^2$ solutions whose mass does not exceed that of the ground state $q$. below $m(q)$, a new nonlinear virial weight coupling the cumulative distributions of mass and modified energy allows us to rule out nonzero solutions that are almost periodic modulo translations and dilations. this proves conjecture 2 of dodson and gavrus [\\emph{discrete contin. dyn. syst.} \\textbf{42} (2022), 1767--1799, p. 1768] and, by concentration compactness, yields the global well-posedness and two-sided scattering asserted in their conjecture 1. the resulting $l_x^5l_t^{10}$ bound is uniform for $m(u)\\le m$ whenever $m<m(q)$ and settles the focusing cases of tao's conjecture 1 [\\emph{discrete contin. dyn. syst.} \\textbf{18} (2007), 1--14, p. 2] and conjecture 1.4 of killip et al. [\\emph{discrete contin. dyn. syst.} \\textbf{32} (2012), 191--221]. at the threshold, we combine these bounds with the algebraic left tail of the minimal-mass blow-up solution $s$ to prove that $s$ scatters forward, as conjectured by martel et al. [\\emph{j. eur. math. soc.} \\textbf{17} (2015), 1855--1925, p. 1859]. their corollary 1.5 then yields forward scattering in the exit regime, where the mass may exceed $m(q)$. finally, using the forward scattering of $s$ and a one-sided regularity argument near the solitary wave, we show that every maximal $l^2$ solution of mass $m(q)$ scatters in both time directions unless it coincides, up to symmetries, with $q(x-t)$ or $s$.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.38846",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.39069",
+    "title": "when waves meet free boundaries: obstacle and bernoulli problems in scattering",
+    "authors": [
+      "pu-zhao kow",
+      "mikko salo",
+      "henrik shahgholian"
+    ],
+    "abstract": "what does it mean for an object to be invisible to a wave? we explain how this question in inverse scattering leads naturally to free boundary problems. if an inhomogeneity produces no scattered wave for some incident field, then the scattered field vanishes outside the inhomogeneity together with its gradient, and it solves a free boundary problem of obstacle or bernoulli type. we illustrate this with explicit examples, including invisible domains with cusps and invisible corners whose angles are rational multiples of $π$. we then describe the blow-up method from free boundary regularity theory and show how it explains why corners typically scatter. this is an expository article written for a general mathematical audience.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.39069",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.39188",
+    "title": "the neumann problem for schrödinger operators on dirichlet metric spaces",
+    "authors": [
+      "chao zhang"
+    ],
+    "abstract": "let $(x,d,μ,\\mathscr e)$ be a strongly regular complete dirichlet metric space satisfying doubling and the carré du champ $(p_2)$ inequality. for $ł=l+v$, where $l$ is the nonnegative self-adjoint operator associated with $\\mathscr e$, $0\\not\\equiv v\\in rh_q(x)\\cap a_\\infty(x)$ and $q\\ge (q+1)/2$, we prove whitney-averaged full-gradient regularity for the neumann problem with $l^p$ data, $1<p\\le2$, and with data in the operator-adapted hardy space $h_ł^p(x)$ for every $0<p\\le1$. the solution is constructed by the poisson semigroup and is unique in a normalized regularity class.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "math.ap",
+      "math.fa"
+    ],
+    "link": "https://arxiv.org/abs/2612.39188",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.39229",
+    "title": "smooth minkowski flows for torsional rigidity",
+    "authors": [
+      "graziano crasta",
+      "ilaria fragalà"
+    ],
+    "abstract": "for $p\\ge0$, we study the normalized $l_p$-minkowski flows for torsional rigidity associated with a positive and even weight on the sphere. in particular, the cases $p=1$ and $p=0$ correspond respectively to the minkowski and to the logarithmic minkowski problem for torsion, and in the latter case, for a constant weight, the flow is the variational counterpart of firey's worn-stone flow introduced in our previous work [15]. compared with the classical flows by gauss curvature, the speed contains an additional nonlocal factor, the inverse square of the boundary gradient of the torsion function, which blows up if corners are formed. we prove that, in any space dimension, starting from an origin-symmetric body with smooth boundary of positive gauss curvature, the flow has a unique smooth solution, defined for all times. moreover, this solution converges, smoothly and exponentially fast, to the unique origin-symmetric solution of the corresponding normalized $l_p$-minkowski problem.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.39229",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.39237",
+    "title": "on the mass of action ground states and applications",
+    "authors": [
+      "colette de coster",
+      "damien galant",
+      "louis jeanjean",
+      "teresa oitaben santos"
+    ],
+    "abstract": "inspired by the approach introduced in [18], we propose a general framework to obtain information on the $l^2$-norm (the mass) of action ground states of semilinear equations of the form $\\mathcal{l}u+λu=f(x,u)$. as a byproduct, this yields insights into the existence of so-called normalized solutions. our approach is applied to several diverse problems, which can thus be treated in a unified manner. in particular, we consider nonlinear schrödinger-type equations posed either on bounded or unbounded domains of $\\mathbb{r}^n$, or on graphs. we also present an application involving the bi-laplacian.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.39237",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.39332",
+    "title": "an fio-based approach to $l^p$-bounds for the wave equation on two-step carnot groups: the case of a direct product of multiple métivier groups and abelian groups",
+    "authors": [
+      "alessio martini",
+      "detlef müller"
+    ],
+    "abstract": "we prove sharp fixed-time $l^p$-bounds with loss of derivatives of miyachi-peral type for the wave equation driven by a sub-laplacian on a direct product 2-step carnot group, whose factors are abelian groups or métivier groups. this demonstrates the applicability beyond the class of métivier groups of the fio-based approach developed in our previous work. even for this wider class of groups, the sharp critical $l^p$ loss of derivatives is confirmed to be $(d-1)|1/2-1/p|$, where $d$ is the topological dimension of the group, i.e., it coincides with that for the classical wave equation on $\\mathbb{r}^d$. this is despite the lack of ellipticity of the sub-laplacian, as well as the degeneracy of the group structure due to the failure of the métivier condition, which dramatically influence the structure of caustics for the geodesic flow.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "math.ap",
+      "math.fa"
+    ],
+    "link": "https://arxiv.org/abs/2612.39332",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.39415",
+    "title": "parabolicity helps: logistic damping below the parabolic-elliptic threshold prevents blow-up in the three-dimensional fully parabolic keller-segel system",
+    "authors": [
+      "mario fuest"
+    ],
+    "abstract": "we consider the fully parabolic keller--segel system with logistic source \\begin{align*}   \\begin{cases}   u_t = δu - \\nabla \\cdot (u \\nabla v) + λu - μu^2, \\\\   v_t = δv - v + u   \\end{cases} \\end{align*} in smooth bounded domains $ω\\subset \\mathbb r^3$ with homogeneous neumann boundary conditions, where $μ> 0$ and $λ\\in \\mathbb r$. we show that all solutions emanating from suitably regular nonnegative initial data are global in time and bounded provided that $μ\\geq 0.2205$. for the corresponding parabolic--elliptic system, the condition $μ> \\frac13$ is known to be sufficient and recent blow-up constructions in $\\mathbb r^3$ indicate that the constant $\\frac13$ cannot be improved there. thus, at least as far as this question of global boundedness versus blow-up is concerned, the parabolicity of the second equation has a regularising effect.   the proof relies on a functional of the form $\\int_ωf(u, |\\nabla v|^2)$, where $f$ is homogeneous of degree $p$ slightly larger than $\\frac32$. combined with two integration-by-parts identities involving free coefficient functions, the question whether such a functional yields boundedness reduces to a semidefinite feasibility problem in one variable, which we solve numerically and then verify in exact rational arithmetic. under the stronger condition $μ\\geq 0.3$, which is still less restrictive than $μ> \\frac13$, we also give a proof which can be checked by hand.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.39415",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.39479",
+    "title": "space-time least squares for evolution equations with boundary data",
+    "authors": [
+      "robin smeets"
+    ],
+    "abstract": "motivated by the linear wave equation, we study space-time least-squares methods for first-order evolution equations with time-dependent coefficients and inhomogeneous boundary conditions. for a general class of spatial operators, we prove well-posedness of the continuous problem and density of regular functions in the corresponding graph spaces. we impose boundary conditions weakly by integration by parts and characterize the boundary data that can be prescribed independently of the forcing and initial values. the natural norm of these data equals the weighted space-time $l^2$-norm of the solution with zero forcing and initial value. we establish quasi-optimality of conforming least-squares approximations and prove convergence under a spatial approximation assumption. we further characterize when the least-squares residual provides a reliable and efficient a posteriori error estimator in the graph norm. the analysis covers mixed dirichlet, neumann and absorbing boundary conditions. we illustrate the method numerically for heat transport with relaxation.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "math.na",
+      "cs.na",
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.39479",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.39504",
+    "title": "existence of solutions in $l^p$ spaces for one-dimensional semilinear hyperbolic systems with boundary conditions given by inclusions",
+    "authors": [
+      "yacine chitour",
+      "swann marx",
+      "guilherme mazanti"
+    ],
+    "abstract": "this work considers a semilinear hyperbolic system in a bounded one-dimensional space domain, with a boundary condition stating that the boundary value at one extremity of the domain is a set-valued function of the boundary value at the other extremity. this general class of equations appear in many applications, with the set-valued boundary condition allowing for considering nonsmooth or even discontinuous phenomena. the main aim of the present work is to prove existence and uniqueness of solutions of such a system in a weak sense. the well-posedness result is proved by considering first an associated open-loop system, whose analysis, of independent interest, relies on the method of characteristics and a fixed-point formulation. we then study the original system in terms of another fixed-point formulation involving sums of set-valued maps. the paper also illustrates through a series of examples how our main results can be applied to many systems of practical relevance.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.39504",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.39508",
+    "title": "on the mass of nodal action ground states and applications",
+    "authors": [
+      "louis jeanjean",
+      "teresa oitaben santos"
+    ],
+    "abstract": "we study sign-changing solutions of semilinear equations of the form $\\mathcal{l}u+λu=f(x,u)$, which are nodal action ground states, i.e. minimizers of the action functional on the nodal nehari set. extending an abstract approach previously developed for action ground states, we first derive, for $λ>-λ_1$, where $λ_1$ is the bottom of the spectrum of $\\mathcal{l}$, information on the set of masses of nodal action ground states from the dini derivatives of the nodal action ground state level. a new phenomenon appears near $-λ_1$: in presence of a spectral gap and under a gagliardo--nirenberg type condition, the masses of all sign-changing solutions with $λ>-λ_1$ are bounded away from $0$. our main contribution is then to go below $-λ_1$. when $λ_1$ is attained by a positive function, and under a compactness condition which only concerns the nonlinear term, we show that nodal action ground states exist down to minus the second min-max level of $\\mathcal{l}$, and that, below $-λ_1$, they coincide with the ground states of nehari--pankov type of the action functional. in the first spectral gap, this extends results of galant and weth to linear operators whose spectrum need not be discrete. we apply these results to schrödinger equations on $\\mathbb{r}^n$, including autonomous equations in the radial setting, and on bounded domains.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.39508",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.39557",
+    "title": "sharp $l^p$-bounds for the wave equation on the free two-step carnot group on three generators",
+    "authors": [
+      "alessio martini",
+      "detlef müller"
+    ],
+    "abstract": "we present a short proof of the fact that the critical regularity index for $l^p$-bounds with loss of derivatives for the wave equation driven by the sub-laplacian on the free two-step carnot group $n_{3,2}$ on three generators is $d|1/2-1/p|$, where $d$ is the topological dimension of the group. the same proof extends to direct product groups $n_{3,2} \\times \\mathbb{r}^n$.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "math.ap",
+      "math.fa"
+    ],
+    "link": "https://arxiv.org/abs/2612.39557",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.39696",
+    "title": "asymptotic analysis of breathers of the $ϕ^4$ equation near the constant solution",
+    "authors": [
+      "michał kowalczyk",
+      "yvan martel"
+    ],
+    "abstract": "in the small-energy limit, we study the asymptotic behavior of sequences of breathers of the nonlinear klein-gordon model \\[ \\partial_t^2 η= \\partial_x^2 η- 2 η+ a η^2 + b η^3, \\quad (t,x)\\in {\\bf r}\\times{\\bf r}, \\] depending on the constants $a$ and $b$. this applies to breathers close to the constant solution $ϕ=1$ of the classical $ϕ^4$ model, which corresponds to the case $a=-3$ and $b=-1$.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.39696",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2504.02025",
+    "title": "the spinning self-force eft: 1sf waveform recursion relation and compton scattering",
+    "authors": [
+      "dogan akpinar",
+      "vittorio del duca",
+      "riccardo gonzo"
+    ],
+    "abstract": "building on recent approaches, we develop an effective field theory for the interaction of spinning particles modeling kerr black holes within the gravitational self-force expansion. to incorporate dimensional regularization into this framework, we analyze the higher-dimensional metric arising from the minimal coupling solution, comparing it against the myers-perry black hole and its particle description. we then derive the 1sf self-force effective action up to quadratic order in the spin expansion, identifying a new type of spinning recoil term that arises from integrating out the heavy dynamics. next, we study the 1sf metric perturbation both from the traditional self-force perspective and through the diagrammatic background field expansion, making contact with the radiative waveform. this leads us to consider a novel recursion relation for the curved space 1sf compton amplitude, which we study up to one-loop in the wave regime and compare with the flat space one-loop compton for kerr up to quadratic order in spin. finally, we investigate the 1sf spinning compton amplitude in the eikonal regime, clarifying how strong-field effect -- such as the location of the separatrix -- emerge from the resummation of the perturbative weak-field expansion.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "hep-th",
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2504.02025",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2603.04645",
+    "title": "junction conditions for general gravitational theories",
+    "authors": [
+      "josé m. m. senovilla"
+    ],
+    "abstract": "the junction conditions for general theories of gravity based on actions that depend on arbitrary functions of the curvature scalar invariants (including differential invariants) are obtained using the distributional formalism. in case of the existence of thin shells, a general expression for the shell energy-momentum tensor is presented. generalized israel equations are also obtained. the conditions for a proper matching, without shells, are derived. the main results are: (i) shells may arise if the $2m$th-covariant derivative of the riemann tensor is continuous at the matching hypersurface, where $m$ is the maximum order of differentiation appearing in the lagrangian density; (ii) a proper junction without thin shells generically requires further that the $(2m+1)$-th derivative be also continuous, (iii) theories with $m=0$ that are quadratic in the curvature are special for they allow for discontinuities of the riemann tensor resulting in the existence of thin shells and {\\em gravitational double layers} and (iv) general relativity and $f(r)$ theories constitute an exceptional class in which discontinuities of the second fundamental form may be allowed (at most its trace must be continuous), and thereby they admit shells of curvature (i.e. impulsive gravitational waves). for proper junctions, the continuity across the matching hypersurface of the normal components of the energy-momentum tensor is proven to be a {\\em universal} property, independently of the field equations, thereby providing important necessary conditions for any matching in any gravitational theory. all results are derived for a minimal coupling with the matter, but the strategy would be analogous for more general couplings.",
+    "submitted": "2026-12-22",
+    "categories": [
+      "gr-qc",
+      "hep-th"
+    ],
+    "link": "https://arxiv.org/abs/2603.04645",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2606.10910",
+    "title": "convex foliations and trapped submanifolds",
+    "authors": [
+      "gustavo dotti"
+    ],
+    "abstract": "the conjecture that compact trapped submanifolds (ctms) of any codimension greater than one cannot intersect the domain of outer communications of a black hole is tested in symmetrically collapsing spacetimes of $n+1$ dimensions, $n \\geq 2$, and on the entire kerr-newman sub-extreme family. the results provide evidence to the idea that ctms of lower dimension, such as trapped loops, should be ragarded as black hole signatures.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "gr-qc",
+      "hep-th"
+    ],
+    "link": "https://arxiv.org/abs/2606.10910",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2607.03674",
+    "title": "a population of ligo-virgo-kagra mergers happening inside active galactic nuclei",
+    "authors": [
+      "dhruv kumar",
+      "alejandro torres-orjuela"
+    ],
+    "abstract": "multimessenger observations of compact binary mergers in active galactic nuclei (agn) offer unique probes of black hole formation channels and cosmology. we analyse 17 gravitational-wave events from lvk observing runs o3--o4b paired with 27 candidate agn counterparts proposed in the literature, incorporating electromagnetic sky-localisation and distance constraints from the host agn and supermassive black hole (smbh)-induced environmental redshift corrections. additionally, a penalty for chance flare coincidences within each gravitational-wave (gw) localisation volume is included to account for coincident but unrelated flares from other agns. of the 27 candidate pairs, 17 are favoured over a baseline model where the gw event and the agn flare are unrelated, five are inconclusive, and five are disfavoured. after resolving agns claimed by several events and events with several candidates, 12 unique binary black hole--agn associations are preferred. sky localisation and distance agreement are the dominant drivers of model selection; at current detector sensitivity, the environmental redshift corrections are neither decisively confirmed nor ruled out, motivating future high-precision multimessenger follow-up.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "astro-ph.ga",
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2607.03674",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2607.19814",
+    "title": "characterization of the scattered light noise in kagra interferometer",
+    "authors": [
+      "shih-hong hsu",
+      "hirotaka yuzurihara",
+      "chia-jui chou",
+      "yi yang"
+    ],
+    "abstract": "in a gravitational wave (gw) telescope, non-stationary noise can prevent stable interferometer operation and limit the gw analyses. among the non-stationary noise, we focus on the scattered light noise. it fluctuates across a wide frequency band within a short time. therefore, the scattered light noise can mimic the gw signal, increase the false alarm rate, or bias the parameter estimation results. in this work, we propose a new analysis method, named f-cluster, to characterize these features without prior assumptions about the scattering source. the scattered light noise shows characteristic arch-shaped features in time-frequency maps. therefore, the algorithm extracts the periodicity of the arch shapes from the spectrogram. the algorithm detects the occurrence times and periodicity of excess-power regions in the spectrogram to estimate the oscillation frequency of the scattering object. to demonstrate the algorithm, we applied this method to kagra data from april 1 to 30, 2025, and successfully identified a scattering frequency of $f_{sc} = 0.432$ hz. furthermore, we found a strong correlation between the occurrence rate of the scattered light noise and the amplitude of ground motion in the $0.3-1.0$ hz band with a pearson correlation coefficient of 0.82. this correlation showed that the occurrence of scattered light noise can be forecast from the seismic motion. we confirmed that our algorithm identifies the frequency of the scattered light noise and its occurrence time, without making assumptions about the scattering object, thereby contributing to the characterization of the scattered light noise in real data. our algorithm provides information that leads to further investigation into the noise hunting to specify the source of scattered light noise.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "gr-qc",
+      "astro-ph.im"
+    ],
+    "link": "https://arxiv.org/abs/2607.19814",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2610.15105",
+    "title": "non-commutativity in geodesic congruences",
+    "authors": [
+      "aarav shah",
+      "louis h. kauffman"
+    ],
+    "abstract": "we propose a geometric realization of spacetime non-commutativity in which the manifold remains smooth while the commutation relation between tangent and separation vectors of geodesic congruences is generalized via frobenius' theorem. this kinematic deformation leads to a modified raychaudhuri equation with a shifted expansion scalar $\\tildeθ=θ+θ^{\\rm nc}$. the geodesics and their conjugate points remain those of general relativity, and we introduce timelike and null non-commutative energy conditions (ncec) as new sufficient criteria for these conjugate points, which can hold where the strong energy condition is violated. we generalize the focusing lemmas, conjugate-point propositions, and singularity theorems for timelike geodesics orthogonal to a cauchy surface and null geodesics orthogonal to a trapped surface. we formulate physical principles that restrict $θ^{\\rm nc}$ from a free function to an effective expansion with a few constants, and that guarantee that a divergence of $\\tildeθ$ signals a genuine conjugate point. in a flrw spacetime, $θ^{\\rm nc}$ modifies the friedmann, acceleration and continuity equations for the physical expansion rate. these corrections modify the dilution of the standard cosmological fluids and contribute an effective component to the dark-energy sector, giving a geometric mechanism for dynamical dark energy without new degrees of freedom or changes to einstein's field equations. adopting, as a phenomenological postulate, that the observed redshift tracks the physical scale factor, we illustrate that it imprints a localized feature on the expansion history near the onset of acceleration, which for a negative infrared rate raises the cmb-inferred hubble constant. a direct confrontation with observational data is needed to establish the robustness of these results.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2610.15105",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.37839",
+    "title": "parameterized field regularization for black hole quasinormal modes",
+    "authors": [
+      "lionel london",
+      "marica minucci",
+      "melize ferrus",
+      "michelle foucoin",
+      "rodrigo panosso-macedo",
+      "alex vano-vinuales"
+    ],
+    "abstract": "the quasinormal modes (qnms) of perturbed black holes are a key tool in gravitational wave observation and tests of general relativity. however, in standard coordinates and tetrads, the qnm spatial functions diverge at the black hole event horizon and at infinity, thus presenting challenges for numerical and analytic relativity. we introduce parameterized field regularization (pfr), a boundary-condition-driven approach to gauge and tetrad fixing that removes these divergences. whether this is possible is decided by counting degrees of freedom, which defines strong and weak geometric regularity. for kerr qnms, pfr selects the cauchy-fixing hyperboloidal coordinates. applied to thirteen black hole spacetimes, pfr finds five strongly and eight weakly geometrically regular cases, and yields the first regularizing gauges for kerr-taub-nut and kerr-sen, and the first closed-form ones for kerr-de sitter and myers-perry. we expect pfr to be used to construct gauges for simulations and to decide, for new spacetimes and theories, whether a regularizing gauge exists. we also expect that pfr will be relevant to qnm orthogonality in those settings. pfr carries over to black holes beyond general relativity, including formulations in which the corrections enter as a source. there it identifies when no single gauge regularizes every mode.",
+    "submitted": "2026-12-22",
+    "categories": [
+      "gr-qc",
+      "hep-th"
+    ],
+    "link": "https://arxiv.org/abs/2612.37839",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.38004",
+    "title": "fuzzy-sphere thermodynamics in the ikkt matrix model: mass terms and black-hole comparison",
+    "authors": [
+      "koichiro matsumoto"
+    ],
+    "abstract": "can the ikkt matrix model describe black holes? as a step toward answering this question, we study the one-loop thermodynamics of a fuzzy sphere, supported by a myers term, at finite temperature. we also examine the effect of mass terms of the form generated by compactification. the free energy, entropy and heat capacity are obtained in closed form in a scaling regime. the heat capacity is positive, as for d0 and d2 black holes, in a range of temperatures, and for a sufficiently large mass it remains positive at higher temperatures. we then compare the logarithmic slope $d\\ln s/d\\ln t$ of the entropy with that of these black holes, assuming how the two temperatures are related. to first order in the loop-expansion parameter, the black-hole values are not reached when this parameter is small. they can be reached for larger values if the entropy stays positive, but higher-order terms are then not negligible. we also show that, at the classical radius, the sphere has a lower action than competing backgrounds of equal-size blocks whenever the latter have a one-loop stationary point. under the stated assumptions, our results are not inconsistent with d0 and d2 thermodynamics in a limited range, but do not reproduce it.",
+    "submitted": "2026-12-22",
+    "categories": [
+      "hep-th",
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2612.38004",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.38315",
+    "title": "wormrings in five dimensions",
+    "authors": [
+      "masato nozawa",
+      "umpei miyamoto",
+      "takashi torii"
+    ],
+    "abstract": "the einstein-phantom-scalar equations in five dimensions are shown to admit a family of exact solutions describing static, asymptotically flat wormholes with biaxial symmetry. for a certain range of parameters, these solutions possess a throat of topology $s^1\\times s^2$, and are aptly dubbed ``wormrings.'' the spacetime is horizonless, geodesically complete, and free of curvature and conical singularities. in the thin ring limit, the wormring reduces to a static and uniform wormstring with vanishing adm tension. wormrings exhibit continuous nonuniqueness at fixed adm masses and scalar charges at both ends. a numerical analysis of stable minimal hypersurfaces reveals that throats of topology $s^3$ also arise and that four throats, two of each topology, can coexist in a single spacetime. we further establish a sharp inequality relating the asymptotic scalar-field values to the relative redshift between the two ends of regular static wormholes in arbitrary dimensions. the bound is saturated exclusively by the ellis-bronnikov family, whereas the wormring exceeds it by a universal factor of $2/\\sqrt{3}$, thereby evading the hypotheses of the uniqueness theorem. this inequality translates into a lower bound on the geodesic proper time in the scalar target space, closely related to the imaginary distance bound for euclidean wormholes.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "gr-qc",
+      "hep-th"
+    ],
+    "link": "https://arxiv.org/abs/2612.38315",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.38368",
+    "title": "testing general relativity inside massive galaxies with resolved stellar kinematics and the first euclid strong lenses",
+    "authors": [
+      "jing-zhao qi",
+      "xin zhang"
+    ],
+    "abstract": "general relativity predicts that light and slowly moving matter respond to the same gravitational potential. it is confirmed to a few parts in $10^5$ in the solar system but only at the 4-10% level inside galaxies, where earlier tests relied on simplified stellar dynamics. here we analyse 50 slacs and sl2s strong lenses, 12 with spatially resolved stellar kinematics, and 228 lens candidates from the first euclid catalogue with desi and sdss spectroscopy. our hierarchical analysis includes axisymmetric corrections to spherical jeans models, line-of-sight structure and spectroscopic calibration. the data measure the ratio of lensing to dynamical mass, $(1+γ_{\\rm ppn})/(2λ_{\\rm int})=0.964^{+0.033}_{-0.029}$ (statistical) $\\pm0.022$ (systematic), with $λ_{\\rm int}$ the internal mass sheet of the lenses. for pure power-law deflectors this gives a post-newtonian parameter $γ_{\\rm ppn}=0.927^{+0.065}_{-0.058}$ (statistical) $\\pm0.044$ (systematic), consistent with general relativity. this holds for constant orbital anisotropy, whereas osipkov-merritt anisotropy, disfavoured with $δ\\ln l=3.8$, gives $1.07\\pm0.07$. if general relativity holds, the same ratio corresponds to an internal mass sheet that would raise the hubble constant inferred from power-law models of similar time-delay lenses by $4\\pm4$%. the resolved kinematics carry the constraint, and the euclid lenses test its consistency. integral-field follow-up of 100 euclid lenses would reduce the statistical error below the systematic error.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "astro-ph.co",
+      "astro-ph.ga",
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2612.38368",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.38792",
+    "title": "exact static two-body gravitational potential at second self-force order",
+    "authors": [
+      "ricardo monteiro"
+    ],
+    "abstract": "we derive the static two-body potential for non-spinning point masses in general relativity to all powers in newton's constant $g$ at second self-force order, that is, to cubic order in the light mass. the derivation employs harmonic gauge and dimensional regularisation, such that it is directly comparable to analogous computations in post-newtonian effective field theory. while at first self-force order the static potential can be described in terms of elementary functions, at second self-force order we find in addition dilogarithms and a generalised hypergeometric function ${}_5f_4$. one of the ingredients in the derivation is the bach--weyl solution to linear order in the light mass. our exact-in-$g$ result reproduces previously known coefficients in the second self-force sector up to $g^{12}$.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "gr-qc",
+      "hep-th"
+    ],
+    "link": "https://arxiv.org/abs/2612.38792",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.38843",
+    "title": "spinning charged particles on poincaré cones around magnetically charged black holes",
+    "authors": [
+      "semra gurtas dogan",
+      "abdullah guvendi"
+    ],
+    "abstract": "we study an electrically charged spinning test body in a static, spherically symmetric spacetime with magnetic monopole flux, using the mathisson--papapetrou--dixon--souriau equations with the tulczyjew condition. the radial projection of the conserved total angular momentum is $\\mathbf n\\cdot\\mathbf j=s^{\\hatθ\\hatϕ}-qp$, independently of the metric function, of the gyromagnetic coupling and of the spin expansion, so the opening of the poincaré cone changes only through the radial spin. at linear order in spin, circular cone orbits have a stationary spin direction. for gyromagnetic ratio $g=2$ it is the cone normal, and the radial motion reduces to the equatorial motion of a neutral spinning particle with angular momentum $\\sqrt{j^2-q^2p^2}$; the radial potential, the innermost stable circular orbit (isco) and the radial epicyclic frequency are then independent of $qp$, while the azimuthal frequency and the periapsis advance are not. for $g\\neq2$ the stationary spin is tilted, the particle carries a hidden momentum, and the linear isco shift depends on charge and gyromagnetic ratio only through $λ=(1-g/2)qp/(μm)$; for $λ\\gtrsim2$ an aligned spin moves the isco outward. integrations of the full equations with two independent codes confirm these results, with residuals of order $s^2$. finite-spin circular orbits of the full pole--dipole equations, found as relative equilibria, give the isco and reproduce the linear coefficients to four digits for $g=0,1,2,3$ and $|s|\\le0.1\\,μm$. for magnetic reissner--nordström and bardeen black holes we give the isco, a weierstrass solution of the bound $g=2$ orbits, the 3:2 frequency-ratio radii and the energies of several periodic orbits.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "gr-qc",
+      "hep-th"
+    ],
+    "link": "https://arxiv.org/abs/2612.38843",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.38962",
+    "title": "spacetime from a conformal spinor",
+    "authors": [
+      "tomi s. koivisto",
+      "joosep lember",
+      "manuel hohmann"
+    ],
+    "abstract": "we show that spacetime geometry can arise as the broken phase of a conformal gauge theory with two null vectors, which in the euclidean real form are bilinears of a single spinor. the theory is topological when the spinor vanishes. generic values of the spinor break the conformal symmetry, and the covariant derivatives of the null vectors become the coframes of spacetime. a metric and its einstein dynamics emerge on the branch where the two coframes are proportional. for an open set of couplings de sitter space solves the complete field equations, and in a family of polynomial models the only additional degree of freedom is the spinor condensate, a scalar whose mass is set by the cosmological constant. fermions acquire mass through yukawa couplings to the null vectors, which also suppress the fifth force of the condensate, so that it may evolve as dark energy. its equation of state is then related to the variation of particle mass ratios and to violations of the equivalence principle. the wider theory space contains palatini $f(r)$ and weyl-squared-type gravity, a dynamical barbero--immirzi parameter and a dark photon with dilaton and axion couplings to the condensate.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "gr-qc",
+      "hep-th"
+    ],
+    "link": "https://arxiv.org/abs/2612.38962",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.38969",
+    "title": "exact charged black holes in compactified einstein-maxwell-chern-simons gravity",
+    "authors": [
+      "francisco s. n. lobo",
+      "manuel e. rodrigues"
+    ],
+    "abstract": "electric and magnetic fields can change the size of a compact dimension and excite scalar fields that a black-hole ansatz attempts to hold fixed. we examine these consistency conditions in a five-dimensional einstein-maxwell-chern-simons theory with a nonminimally coupled scalar. circle reduction retains the original scalar, the independent radius of the compact direction, and the gauge potential along the circle. conserved electric displacement charges yield a nonnegative charge potential whose derivatives determine the gauge sources in the radial scalar equations. together with the scalar potential, this gives explicit conditions for constant-scalar solutions and regular horizon data for nonconstant profiles. the resulting framework accommodates electric and magnetic dilaton branches, a varying-radius kaluza-klein dyon with a finite-area extremal limit, and a charge parameterization of the known constant-radius dyonic class at arbitrary classical chern-simons coupling. at $λ^2=128/27$ in our normalization, an einstein-maxwell embedding also gives rotating dyonic kerr-newman lifts. we distinguish local horizon regularity from global circle patching and establish agreement of stationary entropy between the five-dimensional nonminimal frame and the reduced einstein frame. {in all exact backgrounds the original scalar vanishes and the metrics are independent of its nonminimal coupling. these solutions provide reference geometries on which the curvature contribution to the scalar equation can be identified explicitly.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "gr-qc",
+      "hep-th"
+    ],
+    "link": "https://arxiv.org/abs/2612.38969",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.39033",
+    "title": "time-dependent general-relativistic simulations of charged and magnetized tori as fluid counterparts of vlasov disks in the wald magnetosphere of kerr black holes",
+    "authors": [
+      "orhan donmez",
+      "g. mustafa"
+    ],
+    "abstract": "stationary solutions of the general-relativistic vlasov equation describe disks of collisionless test charges in the wald field of a kerr black hole, but their dynamical stability is not known. we show that disks with a single canonical angular momentum have an exact fluid counterpart: a perfect fluid with uniform specific charge and the canonical energy and angular momentum of the particles has the enthalpy $h=\\sqrt{1+ζ^2}$, where $ζ$ is the meridional momentum of the kinetic problem. the fluid torus shares the boundary, the cusp and the surface of rotation reversal with the kinetic disk. we evolve neutral, charged and magnetized tori in axisymmetry with the general-relativistic magnetohydrodynamics code \\mucur. weakly coupled tori remain in equilibrium for 8.6 and 11.2 orbits for both signs of the coupling, whereas without the lorentz force the torus falls into the black hole within half an orbit. for strongly coupled tori the discretization of the azimuthal torque decides the outcome: when the canonical angular momentum is transported in conservation form, the equilibrium is kept to $1.4\\times10^{-6}$, four orders of magnitude better than with a separately applied torque on the same grid. with this formulation a relativistically hot torus and a disk open along the field lines to infinity remain in equilibrium for 6.6 and 2.3 orbits. a marginal charged torus overflows its cusp less than its neutral counterpart. when the torus is a perfectly conducting plasma threaded by the wald field, it accretes $4\\times10^3$--$4\\times10^4$ times faster than the neutral torus for plasma beta 1000 and 100, and for plasma beta 10 it loses its inner part within about three orbits and then accretes in episodes in a magnetically arrested state. test charges in a fixed field therefore form long-lived tori, whereas a plasma that carries the same field is accreted rapidly.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "astro-ph.he",
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2612.39033",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.39120",
+    "title": "general cubic curvature corrections to compact stars in gravitational efts",
+    "authors": [
+      "kota numajiri",
+      "pengju hu",
+      "yi pang",
+      "shinji mukohyama"
+    ],
+    "abstract": "we investigate general cubic curvature corrections to compact stars within the effective field theory of gravity. treating the eight independent six-derivative operators perturbatively, we construct static, spherically symmetric stellar solutions and compute corrections to their gravitational masses. to ensure regularity, we introduce a prescription for regularizing and smoothing the stellar equation of state. we find that different curvature operators induce distinct mass corrections, depending on the central pressure and equation of state. by examining perturbative consistency, we obtain indicative constraints on the eft parameters that can be tighter than existing black-hole-based bounds. our results demonstrate that neutron stars provide a complementary and potentially more sensitive probe of gravitational effective field theories, particularly of curvature operators inaccessible to vacuum black-hole observations.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "gr-qc",
+      "hep-th"
+    ],
+    "link": "https://arxiv.org/abs/2612.39120",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.39122",
+    "title": "gaussian-process constraints on the metric of sgr a* from its shadow to its stars",
+    "authors": [
+      "herzallah alharazin",
+      "julia yu. panteleeva"
+    ],
+    "abstract": "the shadow of sgr a* and its stars' orbits probe the spacetime metric at distances a thousand times apart. we link them with a gaussian-process prior over metrics tied to no single class. the data fix $g_{tt}$ from the light ring to the stars, cap the horizon at $2.2m$, and predict the flares' orbit. a prior three times freer than known black holes widens the ranges less than twofold. the radial metric, frame dragging, quadrupole and $γ_{\\rm ppn}$ stay largely unconstrained. kerr is favored by only 1.8 to 1; present errors allow at most 2.6 to 1. errors four times smaller would tell it from a moderate charge.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "gr-qc",
+      "astro-ph.ga",
+      "astro-ph.he"
+    ],
+    "link": "https://arxiv.org/abs/2612.39122",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.39358",
+    "title": "stability of shells around $(2+1)$-dimensional black holes and point particles",
+    "authors": [
+      "cameron r d bunney",
+      "robert b mann"
+    ],
+    "abstract": "the linear mechanical stability of thin shells of stress energy surrounding ($2+1$)-dimensional black holes and point particles is investigated. we show that when the interior and exterior metrics are black-hole solutions, there exist no stable thin-shell configurations with positive stress energy and a causal speed of sound. by contrast, we show that when the interior and exterior metrics are point-particle solutions, all thin-shell configurations with positive stress energy and causal propagation speed are stable against radial perturbations. configurations comprising an interior black-hole metric and exterior point-particle metric may be stable or unstable depending on the parameter regime. in all cases, we find that the dominant energy condition is a necessary condition for the stability of a given configuration.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2612.39358",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.39389",
+    "title": "triggering nonlinear critical relaxation in scalarized black holes",
+    "authors": [
+      "lang zhao",
+      "yuan-yuan wu",
+      "peng-cheng li",
+      "cheng-yong zhang"
+    ],
+    "abstract": "scalarized black holes can exhibit prolonged nonlinear relaxation when a perturbation drives them beyond a saddle-node bifurcation. we investigate how this critical behavior is triggered and which features of the subsequent evolution are determined by the dynamics near the bifurcation. in einstein-maxwell-scalar theory, we perturb an additional minimally coupled scalar field that interacts with the scalar hair only through gravity and leaves the equilibrium branches unchanged. fully nonlinear evolutions show that the outgoing radiation in the perturbing field is concentrated at early times, while the main burst in the field supporting the hair occurs progressively later as the threshold is approached. the bottleneck lifetime scales approximately as $t_{b}\\proptoε^{-1/4}$, where $ε$ is the relative excess pulse amplitude. similar scaling is observed for different initial states, coupling parameters, and pulse profiles. under a matching assumption, an asymptotic reduction near the critical zero mode yields an inertial saddle-node equation. the rescaled horizon trajectories support the predicted time and amplitude scalings during the slow stage. we further distinguish this nonlinear bottleneck from type i critical behavior on the unstable branch of the same equilibrium diagram, where exponential departure from an unstable black hole gives rise to a logarithmic lifetime.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2612.39389",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.39628",
+    "title": "compact objects supported by self-interacting mass-dimension-one spinor fields",
+    "authors": [
+      "t. m. guimarães",
+      "r. de c. lima",
+      "s. h. pereira"
+    ],
+    "abstract": "we investigate how the properties of self-gravitating spinor fields change when the fields obey second-order equations with a scalar self-interaction. the requirement that the fields satisfy the spinorial klein--gordon equation in curved spacetime fixes the nonminimal curvature coupling at $ξ=1/2$, for which the first-order factorized sector at vanishing self-interaction coupling ($λ=0$) recovers the corresponding $κ$-dirac stars. in the presence of self-interactions, the first-order radial relations are recovered in the weak-field limit, with the relative norm of their residuals decreasing as $(1-ν)^{3/2}$, where $ν$ is the frequency normalized by the mass scale of the spinor fields. by studying nodeless equilibrium families with different total angular momenta $j$, we find that the influence of the self-interaction on the matter distribution and geometry becomes less pronounced at larger $j$. the variational mass--charge relation shows the importance of the time component of the spin connection in the calculation of the noether charge, and the stationary matter energy remains positive even in the presence of local violations of the energy conditions. for the shell solutions with $j=3/2$ and $5/2$, positive radial pressure allows pairs of light rings to appear at maximum compactness below $2/3$. for $j=1/2$, light rings are also found at $λ=0$ when the solutions are continued beyond the point at which the coefficient of the ricci scalar in the action vanishes at the center, with their formation suppressed along the extended families as $λ$ increases beyond $λ_c\\simeq 2.28$.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "gr-qc",
+      "hep-th"
+    ],
+    "link": "https://arxiv.org/abs/2612.39628",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.39650",
+    "title": "a simple form of the kerr-newman and reissner-nordström black holes accelerating in a bertotti-robinson field",
+    "authors": [
+      "marco astorino",
+      "andrea di pinto",
+      "hryhorii ovcharenko",
+      "jiri podolsky",
+      "adriano viganò"
+    ],
+    "abstract": "in this paper we present a novel, and remarkably simple, form of the solution of the einstein-maxwell equations that describes an accelerating, rotating and charged black hole immersed in an external bertotti-robinson electromagnetic field. the main physical and geometrical properties of this class are analyzed. in particular, we find that, in this new parametrization, the resulting temperature, entropy, mass, angular momentum and charge are exactly those of the usual kerr-newman black hole, without any modification arising from the external electromagnetic field. we also present a comprehensive description of all the possible black hole subcases contained in this family of solutions, which can be straightforwardly obtained by simply setting the corresponding physical parameter to zero. this in particular results to the direct identification of the non-twisting reissner-nordström black hole accelerating in a bertotti-robinson background. regarding the relations with other representations, we identify this solution within the conformal-to-carter ovcharenko-podolský class, we provide a direct connection of the non-twisting subcase to the van den bergh-carminati class, and also to the reissner-nordström black hole in a bertotti-robinson field found by alekseev.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "gr-qc",
+      "astro-ph.he",
+      "hep-th"
+    ],
+    "link": "https://arxiv.org/abs/2612.39650",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.39694",
+    "title": "canonical analysis of a two-oscillator representation of the reissner-nordström black hole t-region",
+    "authors": [
+      "darko radovančević",
+      "ljubiša nešić"
+    ],
+    "abstract": "the t-region of a nonextremal reissner-nordström black hole, whose geometry can be described by a homogeneous kantowski-sachs metric, is considered. starting from the einstein-maxwell action with appropriate boundary terms, the lagrangian of the model is derived and canonical analysis is carried out in the six-dimensional phase space for a fixed auxiliary integration interval and at fixed charge. following an initial point canonical transformation, a non-point canonical transformation is constructed for nonzero charge using a type-2 generating function. in the corresponding sector of phase space, this transformation removes the explicit charge dependence from the hamiltonian constraint, the canonical hamiltonian, and the corresponding lagrangian, while a boundary term in the action is identified. a second point transformation and lapse rescaling reduce the model to a system of two uncoupled harmonic oscillators of equal frequency, with the hamiltonian constraint requiring their energies to be equal. the exact reconstruction of the reissner-nordström metric is demonstrated, and the interval of the evolution parameter corresponding to the black hole t-region is determined. the domain of validity of the oscillator representation is established, a special solution branch corresponding to the bertotti-robinson geometry is examined, and the mass function is analyzed, with clarification of the physical meaning of the resulting oscillators. it is shown that the model in the regular sector of phase space has only one physical degree of freedom, corresponding to a local canonical pair consisting of the mass function and its conjugate momentum.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2612.39694",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
   }
 ]
