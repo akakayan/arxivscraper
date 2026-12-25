@@ -1,1 +1,638 @@
-[]
+[
+  {
+    "id": "2612.41285",
+    "title": "summation-by-parts scheme for a conservation law: tests on spherical and static backgrounds",
+    "authors": [
+      "shalabh gautam",
+      "anuraag reddy"
+    ],
+    "abstract": "we present a general integration-by-parts (ibp) scheme for a given conservation law on a general spacetime metric, which will serve as the foundation for constructing a summation-by-parts (sbp) scheme for a spatial discretization. this ibp scheme is valid for any spatial dimension, spacetime foliation, provided that the slices are spatial, and a conserved current exists. next, we apply this ibp scheme to a class of spherically symmetric and static backgrounds to derive our sbp scheme. we not only detail how to construct the sbp operators but also identify the variables on which they should act. before concluding, we propose how the covariant artificial dissipation operators described in our previous works apply on curved manifolds. we perform our numerical tests on a class of nonlinear wave equations in the schwarzschild background and obtain promising results. this work is our first attempt towards formulating the sbp scheme on curved manifolds, with the ultimate goal of applying it to the einstein field equations on hyperboloidal slices.",
+    "submitted": "2026-12-24",
+    "categories": [
+      "gr-qc",
+      "math-ph",
+      "math.ap",
+      "math.mp"
+    ],
+    "link": "https://arxiv.org/abs/2612.41285",
+    "filter_reason": "math.AP + gr-qc cross-listing",
+    "relevance_score": 3
+  },
+  {
+    "id": "2612.41294",
+    "title": "a sharp threshold for extremal characteristic gluing",
+    "authors": [
+      "junwoo lee"
+    ],
+    "abstract": "characteristic gluing to extremal reissner-nordström black holes has been an active area of research, particularly in connection with the third law of black hole mechanics. in this paper, we establish a sharp threshold for characteristic gluing in the spherically symmetric einstein-maxwell-charged klein-gordon system. we prove that characteristic gluing from a prescribed sphere in the schwarzschild exterior to the horizon of an extremal reissner-nordström black hole is possible at every finite order of regularity if and only if \\( (e^2-m^2)m^2>1/4 \\), where \\( m \\) is the mass of the extremal black hole and \\( e \\) and \\( m \\) are the charge and mass parameters of the scalar field, respectively. this threshold agrees with the bound conjectured by hod and piran for dynamical formation of extremal black holes and coincides with the condition for violation of the breitenlohner-freedman bound in the near-horizon geometry of extremal reissner-nordström.",
+    "submitted": "2026-12-24",
+    "categories": [
+      "gr-qc",
+      "math-ph",
+      "math.ap",
+      "math.mp"
+    ],
+    "link": "https://arxiv.org/abs/2612.41294",
+    "filter_reason": "math.AP + gr-qc cross-listing",
+    "relevance_score": 3
+  },
+  {
+    "id": "2612.41343",
+    "title": "late-time asymptotics for cold extremal reissner--nordström--de sitter",
+    "authors": [
+      "allen juntao fang",
+      "marios antonios apetroaie"
+    ],
+    "abstract": "we describe the polynomially decaying in time asymptotic tails for solutions to the conformal wave equation on the cold extremal reissner--nordström--de sitter black hole spacetime, which admits a degenerate event horizon $\\mathcal{h}$, and a non-degenerate cosmological horizon $\\overline{\\mathcal{h}}$. we obtain the sharp decay profiles in terms of the black hole parameters along $r$-constant hypersurfaces, $r\\geq r_{\\mathcal{h}}$, including the event horizon. we subsequently show that higher-order transversal, translation-invariant derivatives grow polynomially in time along the event horizon $\\mathcal{h}.$ we first derive energy estimates for appropriately renormalized quantities using a stationary solution analogous to [gaj23b] in order to derive suitably horizon-weighted low-frequency resolvent estimates. then, we use a partial expansion for the resolvent near the zero frequency, following [hin22], to capture the precise late-time tail of the solution.",
+    "submitted": "2026-12-24",
+    "categories": [
+      "gr-qc",
+      "math-ph",
+      "math.ap",
+      "math.mp"
+    ],
+    "link": "https://arxiv.org/abs/2612.41343",
+    "filter_reason": "math.AP + gr-qc cross-listing",
+    "relevance_score": 3
+  },
+  {
+    "id": "2612.41012",
+    "title": "supergravity and its twists from the double copy",
+    "authors": [
+      "leron borsten",
+      "mehran jalali farahani",
+      "branislav jurco",
+      "hyungrok kim",
+      "christian saemann",
+      "martin wolf"
+    ],
+    "abstract": "we show that the double copy relates the twists of supersymmetric gauge theories to those of supergravity. concretely, we construct a manifestly local derived double copy that commutes with twisting. ten-dimensional super yang-mills theory yields type iib supergravity plus ramond-ramond zero modes, and its holomorphic twist yields bershadsky-cecotti-ooguri-vafa (bcov) theory, the closed string field theory of the topological b-model. this proves the classical costello-li conjecture on twisted type iib supergravity in flat space for all holomorphic supercharges twisting both factors.",
+    "submitted": "2026-12-24",
+    "categories": [
+      "hep-th",
+      "gr-qc",
+      "math-ph",
+      "math.mp"
+    ],
+    "link": "https://arxiv.org/abs/2612.41012",
+    "relevance_score": 2,
+    "filter_reason": "mathematical cross-listing + keyword match"
+  },
+  {
+    "id": "2506.02650",
+    "title": "weighted $l^2$ estimates with applications to $l^p$ problems",
+    "authors": [
+      "shukun wu"
+    ],
+    "abstract": "we establish some weighted $l^2$ estimates for the fourier extension operator in $\\mathbb{r}^2$ and discuss several applications to $l^p$ problems. these include estimates for the maximal schrödinger operator and the maximal extension operator, decay of circular $l^p$-means of fourier transform of fractal measures, and an $l^p$ analogue of the mizohata-takeuchi conjecture.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "math.ca",
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2506.02650",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2602.17279",
+    "title": "singular convergence for semilinear wave equations with steep potential well",
+    "authors": [
+      "martino prizzi"
+    ],
+    "abstract": "we consider a semilinear wave equation in the whole space with a deep potential well. we prove that as the depth of the well tends to infinity, the solutions of the equation converge to the solutions of a wave equation defined on the bottom of the well, with dirichlet condition on the boundary.",
+    "submitted": "2026-12-24",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2602.17279",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2606.25405",
+    "title": "the lp centro-sectional minkowski problem",
+    "authors": [
+      "karoly j. boroczky",
+      "jiaqian liu",
+      "renqing you"
+    ],
+    "abstract": "as part of lutwak's broadening of the brunn-minkowski theory, and extending the notion of affine quermassintegrals and dual curvature measure discussed by milman, yehudayoff and huang, lutwak, yang and zhang, centro-sectional measures with real parameter q have been recently introduced by cai, leng, wu, xi. in this paper, we introduce the lp cross sectional minkowski problem analogously to the lp dual minkowski problem formulated by lutwak, yang and zhang. we solve the lp centro-sectional minkowski problem for p>1 and q>0, discuss the regularity and uniqueness of the solution, and prove lp brunn-minkowski-type inequalities when $p$ is relatively large.",
+    "submitted": "2026-12-24",
+    "categories": [
+      "math.ap",
+      "math.mg"
+    ],
+    "link": "https://arxiv.org/abs/2606.25405",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.40215",
+    "title": "sharp pointwise convergence for the half-wave equation with critical potentials",
+    "authors": [
+      "jiecheng chen",
+      "dashan fan",
+      "jinyu jiang",
+      "ziyao liu",
+      "dang zheng"
+    ],
+    "abstract": "let $n\\ge 2$, $1\\le p\\le\\infty$ and $0\\le v\\in l_{\\mathrm{loc}}^{n/2}(\\mathbb{r}^n)$. for both the euclidean and the $(-δ+v)$-sobolev spaces of order $s\\ge 0$ we prove that $e^{it\\sqrt{-δ+v}}f\\to f$ almost everywhere as $t\\to 0$ for every initial datum if and only if $s>\\max\\left\\{\\frac{n}{p}-\\frac{n-1}{2},\\frac{1}{p},\\frac{n-1}{2n}\\right\\}$. at equality each space contains a real $l^2$ datum with unbounded evolution almost everywhere near zero. for sign-changing potentials with $-δ+v\\ge 0$ we characterize existence and convergence by heat semigroup estimates. for the corresponding hardy spaces, $0<p\\le 1$, the sharp range is $s\\ge n/p-(n-1)/2$.",
+    "submitted": "2026-12-24",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.40215",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.40284",
+    "title": "remarks on estimates in modulation spaces and wiener-amalgam spaces for schrödinger evolution operators with perturbed harmonic oscillators",
+    "authors": [
+      "yoshiaki odashima",
+      "shingo ito",
+      "keiichi kato"
+    ],
+    "abstract": "in this paper, we give estimates for the solution to the schrödinger equation with perturbed harmonic oscillators in modulation spaces by the norm of the initial functions in wiener-amalgam spaces, which follows the paper by k. hamaoka, s. takizawa and one of the authors.",
+    "submitted": "2026-12-24",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.40284",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.40691",
+    "title": "existence of positive bounded solutions for a class of quasilinear schrödinger type equations",
+    "authors": [
+      "anna maria candela",
+      "sabrina caputo",
+      "giusi vaira"
+    ],
+    "abstract": "we study the existence of a positive weak bounded solution for a class of quasilinear problems with subcritical growth which generalizes the socalled modified nonlinear schrödinger equation. by combining an approximation scheme on bounded domains with a perturbation by coercive potentials, we develop a variational approach which allows us to treat bounded external potentials, in particular finite potential wells. the existence result holds for every λ larger than an explicit threshold, and for every λ > 0 if the coefficient of the pure power term vanishes at infinity.",
+    "submitted": "2026-12-24",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.40691",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.40911",
+    "title": "functional chord measures and their minkowski problems",
+    "authors": [
+      "károly j. böröczky",
+      "xiaxing cai"
+    ],
+    "abstract": "we establish a two-sided variational formula for functional chord integrals of all orders q>0 using a new integral-geometric approach. two chord measures for log-concave functions arise naturally in this formula, one on euclidean space and the other on the sphere. for characteristic functions of convex bodies, our formula recovers the geometric variational formula of lutwak, xi, yang, and zhang. when q=1, it strengthens the existing variational results for functional surface area measures. we also solve the joint minkowski problem by establishing necessary and sufficient conditions for the existence of a log-concave function with prescribed euclidean and spherical chord measures.",
+    "submitted": "2026-12-24",
+    "categories": [
+      "math.mg",
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.40911",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.41147",
+    "title": "skeleton evolution equations in critical spaces",
+    "authors": [
+      "esmée theewis",
+      "mark veraar"
+    ],
+    "abstract": "we develop a local well-posedness theory in an $l^p$-setting for nonlinear parabolic evolution equations with lower-order terms that are singular in time. the initial value problem takes the form \\[ u'+a(\\cdot, u)u + b(\\cdot, u)u=f(\\cdot, u)+g(\\cdot, u)+f, \\ \\ u(0) = u_0. \\] the terms $b$ and $g$ satisfy critical time integrability conditions motivated by deterministic skeleton equations arising in large deviation theory for spdes. the nonlinearities $f$ and $g$ may have critical polynomial-type growth, and the initial data may be critical. using maximal $l^p$-regularity theory for singular perturbations, we prove local existence, uniqueness, and regularity. we further construct maximal solutions and derive blow-up criteria and temporal regularization. applications to large deviations are treated in a companion paper.",
+    "submitted": "2026-12-24",
+    "categories": [
+      "math.ap",
+      "math.fa",
+      "math.pr"
+    ],
+    "link": "https://arxiv.org/abs/2612.41147",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.41169",
+    "title": "algebraic-to-exponential blow-up bounds for three-dimensional navier--stokes flows in nonhomogeneous lei--lin--gevrey spaces",
+    "authors": [
+      "lotfi jlali"
+    ],
+    "abstract": "in this paper, we investigate the finite-time blow-up behavior of maximal solutions to the three-dimensional incompressible navier--stokes equations in nonhomogeneous lei--lin--gevrey spaces $\\mathcal{x}_{a,γ}^{-1,ρ} (\\mathbb{r}^3)$, where $a>0$, $γ\\in(0,1)$, and $ρ\\geq-1$. we first establish a blow-up criterion in the underlying functional space and prove that finite-time blow-up necessarily implies the divergence of a suitable time integral involving a gevrey norm. we then derive an explicit algebraic lower bound for the nonhomogeneous fourier norm $\\mathcal{x}^{0,ρ+1}$, describing its growth as the solution approaches its finite maximal existence time. furthermore, under the additional assumption that the initial velocity belongs to $l^2(\\mathbb{r}^3)$, we establish an exponential- type lower bound in the original nonhomogeneous lei--lin--gevrey space. our approach combines nonlinear fourier estimates, nonhomogeneous interpolation inequalities, energy estimates, and the power-series expansion of the gevrey weight. in particular, the algebraic lower bound, together with the gevrey structure, leads to an exponential growth constraint as the maximal existence time is approached. these results provide a quantitative description of possible finite-time blow-up in nonhomogeneous fourier--gevrey spaces for the three-dimensional navier--stokes equations.",
+    "submitted": "2026-12-24",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.41169",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.41244",
+    "title": "type i blow-up and energy collapsing for the energy-critical nonlinear heat equation in higher dimensions",
+    "authors": [
+      "hideyuki miura",
+      "jin takahashi",
+      "yifu zhou"
+    ],
+    "abstract": "we study finite-time blow-up for the energy-critical nonlinear heat equation $u_t-δu=|u|^{4/(n-2)}u$ in the whole space $\\mathbf{r}^n$. for $n\\geq7$, the first result shows that all finite-time blow-ups are of type i with no assumption on the sign, symmetry or energy of solutions. for $n\\geq6$ and initial data in the energy class $\\dot h^1(\\mathbf{r}^n)$, the second result shows that the energy of blow-up solutions always tends to $-\\infty$ at the blow-up time. both dimension thresholds are optimal due to earlier constructions of type ii blow-up solutions.",
+    "submitted": "2026-12-24",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.41244",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.41274",
+    "title": "a new critical curve for a weakly coupled system of semilinear damped $σ$-evolution equations with unbounded space-dependent coefficients",
+    "authors": [
+      "cung the anh",
+      "tang trung loc"
+    ],
+    "abstract": "in this paper, we study the cauchy problem for a class of weakly coupled systems of semilinear damped $σ$-evolution equations with space-dependent coefficients. these coefficients behave asymptotically like polynomials in $|x|$ and may grow without bound as $|x| \\to \\infty$. our main aim is to prove global existence of mild solutions to these systems with small initial data and to establish their decay rates. in the blow-up part, the interplay between the unbounded coefficients and the fractional laplacian complicates the use of standard test functions. to overcome this difficulty, we construct a new test function adapted to the spatial growth of the coefficients. the global existence and blow-up results identify the critical curve and show how it depends on the growth rates of the spatial weights.",
+    "submitted": "2026-12-24",
+    "categories": [
+      "math.ap"
+    ],
+    "link": "https://arxiv.org/abs/2612.41274",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2503.04321",
+    "title": "effect of spin on the dynamics of multi-component trans-relativistic accretion flows around kerr black holes",
+    "authors": [
+      "kalyanbrata pal",
+      "souvik ghose",
+      "shilpa sarkar",
+      "tapas k. das"
+    ],
+    "abstract": "we investigate axially symmetric accretion of low-angular-momentum hydrodynamic matter onto a rotating black hole. the gravitational field under consideration is assumed to be described by the pseudo-newtonian kerr potential proposed by artemova, björnsson, and novikov (1996). a relativistic equation of state that incorporates information about different species is used in this work. our aim is to construct and solve the hydrodynamical conservation equations governing such a flow and to obtain the corresponding stationary integral solutions. we find that, depending on the values of the initial boundary conditions, the accretion flow may exhibit multitransonic behaviour and a standing shock may form. it is observed that the spin of the black hole influences the transonic properties of the accretion flow. in addition, the composition of the infalling matter determines the thermodynamic characteristics of the flow. in this work, we investigate in detail the interplay between spin and composition in shaping the dynamics of accretion flows and the astrophysics of shock formation.",
+    "submitted": "2026-12-24",
+    "categories": [
+      "astro-ph.he",
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2503.04321",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2509.08728",
+    "title": "smbh shadows: gravity fingerprints revealed by spectral line background radiation",
+    "authors": [
+      "konstantinos kostaros",
+      "padelis papadopoulos",
+      "wing-fai thi",
+      "george pappas"
+    ],
+    "abstract": "shadows of supermassive black holes (smbhs), outlined against the continuum of their hot accretion disks, have been used for strong-gravity tests. that continuum, however, is turbulent, time-varying and reaches down to the innermost stable circular orbit, so lensing is hard to separate from accretion-disk physics. we propose a spectral-line background instead, i.e., the broad line region (blr) and its recently proposed neutral phase, blr$^{0}$, a more distant ($r\\sim10^2$--$10^4\\,r_s$, $r_s=2gm/c^2$) gas disk that can still illuminate the smbh adequately. it produces an hourglass/ring-like line brightness distribution centred on the smbh, with a narrow double peak signature in the global line profile, which together give the smbh mass, and a clean image of the light-ring against a line-free background. the displacement of the light-ring relative to the einstein ring/hourglass may, under the idealised conditions studied here, provide an estimate of the spin and a test of the kerr metric. eht imaging cannot exploit this, as no strong mm/submm lines are expected from the blr$^{0}$, whose brightest lines lie in the infrared. if the blr$^{0}$ is confirmed as a spectral-line illuminator, such observables may offer new ways of testing general relativity and of probing the blr itself, but exploiting them would require infrared interferometers well beyond current ones. expanding ground-based near-ir interferometers, and constructing space-borne ones, may then open a new observational window to black-hole physics. our theoretical analysis is prospective, assuming an idealised, optically thin, keplerian disk, and our discussion of the relevant observables is with respect to near-edge-on orientations ($θ_0\\gtrsim88^\\circ$ in our fiducial model).",
+    "submitted": "2026-12-24",
+    "categories": [
+      "gr-qc",
+      "astro-ph.he"
+    ],
+    "link": "https://arxiv.org/abs/2509.08728",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2602.15275",
+    "title": "to boost or not to boost, that's the question",
+    "authors": [
+      "yu nakayama"
+    ],
+    "abstract": "or should we talk about the ds/cft correspondence or the ds/sft correspondence in cosmological correlators? in non-unitary field theories, which are conjectured to be dual to cosmological correlators, scale invariance does not necessarily imply conformal invariance. while general relativity predicts conformal invariance (or the boost symmetry in the bulk), various modified theories of gravity predict only scale invariance without the boost symmetry in the bulk. we demonstrate the difference in the einstein-aether theory as a typical example.",
+    "submitted": "2026-12-24",
+    "categories": [
+      "hep-th",
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2602.15275",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2604.15251",
+    "title": "kontorovich-lebedev-fourier space for de sitter correlators",
+    "authors": [
+      "nathan belrhali",
+      "arthur poisson",
+      "sébastien renaux-petel",
+      "denis werth"
+    ],
+    "abstract": "we build a novel frequency-momentum space for $(d+1)$-dimensional de sitter (ds) correlators from first principles. this construction follows directly from the decomposition into unitary irreducible representations (uirs) of the spacetime isometry group $\\mathrm{so}(1,d+1)$. while the spatial momentum space is given by the standard $d$-dimensional fourier transform, the frequency space arises from diagonalising the quadratic casimir operator, leading to the $(d+1)$-dimensional kontorovich-lebedev-fourier (klf) transform. we show that square-integrable functions decompose only along the principal series, whereas more general functions can receive discrete contributions from other uirs. applying this framework to the bulk cft two-point function reproduces its källén-lehmann representation. using the path integral formulation, we derive the feynman rules for in-in perturbation theory in klf space, leading to the introduction of klf-space correlators, which are simply related to late-time correlation functions through a reduction formula. furthermore, klf space sheds light on the simple mathematical structure of perturbative computations. in particular, the propagators take the form of simple rational functions, and tree-level diagrams can be written as spectral integrals over known meromorphic functions, as shown for the single-exchange four-point function. at the loop level, we show, through the example of the self-energy correction to the scalar propagator, that the group-theoretical nature of the construction allows the momentum integral to be recast as an orthogonality relation among $\\mathrm{so}(1,d+1)$ clebsch-gordan coefficients. because klf propagators are diagonal in the frequency, bubble chains can be resummed algebraically, and the källén-lehmann density of the dressed field takes a breit-wigner form whose width is fixed by the two-particle spectral density.",
+    "submitted": "2026-12-24",
+    "categories": [
+      "hep-th",
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2604.15251",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2606.07070",
+    "title": "gravitational waveforms from binaries in higher-derivative gravity: a love story",
+    "authors": [
+      "pablo a. cano",
+      "francesco fucito",
+      "jose f. morales",
+      "alejandro ruipérez"
+    ],
+    "abstract": "we study the emission of gravitational waves by a test particle orbiting a non-rotating black hole in higher-derivative gravity theories with cubic and quartic contractions of the riemann tensor. to this aim, we first derive the master equations describing even- and odd-parity perturbations in the presence of an arbitrary source term, and then construct a post-minkowskian expansion of the solutions to the homogeneous master equations. specializing to a circular binary system, we compute the post-newtonian expansion of the waveform, as well as the energy and angular-momentum fluxes at infinity. we show that higher-derivative corrections to the waveform and to the fluxes always appear at 5pn order, and are universally proportional to the love number describing the deformability of the geometry under the $\\ell=2$ mode perturbation. these analytical results are validated against numerical computations, which also allow us to extend the analysis to larger velocities.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "gr-qc",
+      "hep-th"
+    ],
+    "link": "https://arxiv.org/abs/2606.07070",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2607.02380",
+    "title": "direct waves are not a meaningful test of horizon properties",
+    "authors": [
+      "anuj kankani",
+      "sean t. mcwilliams"
+    ],
+    "abstract": "recently, a distinct component of black hole binary merger radiation, named the direct wave, has been identified. the frequency and damping time of the direct wave have been associated with properties of the remnant horizon. this has led to direct wave based analysis of gw250114, including a test of hawking's area law. however, as we demonstrate here for comparable mass binaries using numerical relativity strain data, the direct wave frequency is not correlated with the horizon frequency or surface gravity, other than an incidental crossing around $χ_f \\approx 0.7$ corresponding closely to the remnant spin of gw250114. because the damping time shows significant evolution a single damped sinusoid model with a fixed damping time is not appropriate to model the entire direct wave, except for short time intervals. we further show that an evolving frequency model based on horizon properties also does not model the direct wave component for systems with large remnant spins. we demonstrate that testing hawking's area law with a horizon frequency based on the direct wave interpretation may lead to apparent violations of hawking's area law when no violation actually occurs. our results therefore indicate that the direct wave is not a reliable probe of the remnant horizon's properties for comparable mass mergers.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2607.02380",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2607.08880",
+    "title": "generalized fisher-janis-newman-winicour (fjnw) and yilmaz-rosen solutions in the higher-dimensional scalar-tensor theory with nonminimal coupling",
+    "authors": [
+      "k. k. ernazarov"
+    ],
+    "abstract": "this paper investigates higher-dimensional scalar-tensor theories of gravity with nonminimal coupling, focusing on the reconstruction of exact spherically symmetric solutions. we systematically apply the formalism developed in previous works, which demonstrates that any static spherically symmetric metric can be represented as an exact solution of a scalar-tensor theory with specific coupling functions $f(ϕ)$ and potential $u(ϕ)$. our analysis centers on two important classes of solutions in arbitrary spacetime dimensions: the fisher-janis-newman-winicour (fjnw) metric and its limiting case, the generalized yilmaz-rosen metric.   we derive the key relations for the coupling function $f(ϕ)$ and the scalar field potential $u(ϕ)$ for both solution families using the master equation formalism in the jordan frame. for the fjnw metric, we find that in the special case $s = 2$, $d = 6$, the coupling function $f(ϕ)$ is positive in the domain $u^3 > m$, corresponding to gravitational attraction and a canonical scalar field with vanishing potential $u(ϕ) = 0$. in contrast, for the generalized yilmaz-rosen metric in arbitrary dimensions $d > 4$, the reconstructed coupling function is always negative, $f(ϕ) < 0$, indicating a phantom scalar field with negative kinetic energy and repulsive gravity.",
+    "submitted": "2026-12-24",
+    "categories": [
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2607.08880",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2608.05913",
+    "title": "emergent gravitational action from non-local $t\\bar t$-like deformations",
+    "authors": [
+      "yun-ze li",
+      "bo-rui li",
+      "yu-xiao liu",
+      "song he"
+    ],
+    "abstract": "we study the gravitational effective action induced, at first order in the deformation parameter, by non-local $t\\bar t$-like deformations of quantum field theories. using a heat-kernel formulation, we extract the local geometric terms generated by stress-tensor two-point functions, and apply the construction to free fermions, massive maxwell theory, and second-order yang-mills theory. while the resulting coefficients are generally model dependent, conformal field theories contain a universal sector fixed by the central charge $c_t$. after regularization and renormalization, this sector yields finite, scheme-independent contributions organized into a finite set of curvature invariants. we further analyze trace-trace deformations, for which the relevant contact terms are determined by the weyl anomaly, and derive the corresponding finite gravitational action for a general class of minimal non-local kernels. these results provide a quantum effective-action realization of induced gravity in which universal conformal data determine calculable contributions to the emergent geometric response.",
+    "submitted": "2026-12-24",
+    "categories": [
+      "hep-th",
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2608.05913",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2609.06347",
+    "title": "distinguishing lensing and precessional modulation in binary black-hole inspiral waveforms",
+    "authors": [
+      "tien n. nguyen-vo",
+      "tamanjyot singh",
+      "benjamin mckallip",
+      "michael kesden",
+      "lindsay king"
+    ],
+    "abstract": "binary black holes (bbhs) emit gravitational waves (gws) as they inspiral toward merger. these gws can be gravitationally lensed by large-scale structure along the line of sight, potentially creating multiple images of the same source with fixed time delays determined by the lensing geometry. as the bbhs inspiral, the gw frequency increases, leading to successive constructive and destructive interference between the multiple images. we work in the geometrical-optics regime and consider cuspy axisymmetric lenses, for which the first (second) image to arrive forms at a minimum (saddle point) of the time-delay surface. bbhs also have spins $\\mathbf{s}_i$ that may be misaligned with their orbital angular momentum $\\mathbf{l}$. as the bbhs inspiral, these misaligned spins cause $\\mathbf{l}$ to precess about the total angular momentum $\\mathbf{j}$, modulating the gw emission similar to pulsar emission resulting from a misaligned jet rotating in and out of the line of sight. we model this modulation with inspiral-only, regularly precessing (rp) waveforms in the quadrupole approximation, in which $\\mathbf{l}$ precesses on a cone about $\\mathbf{j}$ without nutation. we investigate the ability of a single ligo-like interferometer with perpendicular arms to distinguish between these two sources of modulation. we find that precessional modulation can mimic the lensing modulation between two images with comparable magnifications when the time delay between the images is short enough that fewer than three interference fringes occur during the time the gw signal spends in the sensitivity band of the detector. as strong lensing is rare for gw sources at moderate redshift while misaligned spins are common for bbhs produced in certain formation channels, ruling out precessional modulation is essential to identifying genuinely lensed systems. (abridged)",
+    "submitted": "2026-12-24",
+    "categories": [
+      "gr-qc",
+      "astro-ph.co"
+    ],
+    "link": "https://arxiv.org/abs/2609.06347",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.19004",
+    "title": "support for structure near $20\\,m_\\odot$ and $60\\,m_\\odot$ in the gwtc-5.0 binary black hole primary-mass distribution with two independent flexible analyses",
+    "authors": [
+      "sofia alvarez-lopez",
+      "ivan juarez reyes",
+      "salvatore vitale",
+      "ben farr",
+      "amanda m. farah"
+    ],
+    "abstract": "structure in the mass distribution of merging binary black holes (bbhs) can shed light on the astrophysical processes that shape the population. while previous studies have reported hints of additional structure beyond the prominent features near $10\\,m_\\odot$ and $30\\,m_\\odot$, its significance and morphology remain uncertain and sensitive to modeling assumptions. in this letter, we analyze the gwtc-5.0 dataset with two independent mixture models that combine parametric peaks with a flexible continuum. despite substantially different modeling assumptions, we find striking agreement between the inferred primary-mass distributions. across our analyses, we recover a dip near $13\\,m_\\odot$ and a peak near $20\\,m_\\odot$, each with a posterior probability of at least 93%, with remarkably consistent locations. we find that the power-law prescription of the gwtc-5.0 default model is not sufficiently flexible to describe these features. we also find support for additional structure near $60\\,m_\\odot$ beyond the steep power-law decline of the default model, particularly when we model the $\\sim30\\,m_\\odot$ feature parametrically, although the morphology of the $\\sim60\\,m_\\odot$ feature remains uncertain. taken together, our results show that the gwtc-5.0 dataset is sufficiently informative to make robust, data-driven statements about the structure of the bbh mass distribution and to explore its astrophysical origin. in particular, the additional mass structure in the continuum, together with its broad effective-spin distribution and support for unequal-mass binaries, is consistent with a contribution from hierarchical mergers to the bbh population.",
+    "submitted": "2026-12-24",
+    "categories": [
+      "astro-ph.he",
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2612.19004",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.39851",
+    "title": "effect of anisotropy on the evolution of yang-mills fields in expanding spacetime",
+    "authors": [
+      "narasimha gosala"
+    ],
+    "abstract": "weakly anisotropic expansion can generate anisotropic stress in an initially isotropic yang--mills condensate while leaving its radiation-like dilution nearly unchanged. we study this response for a homogeneous classical $su(2)$ field on prescribed flrw and bianchi i backgrounds. in spatially flat flrw spacetime, a single exact solution in conformal time describes the isotropic condensate during the de sitter, radiation-dominated, and matter-dominated eras. its energy density scales as $a^{-4}$, allowing bounds on extra radiation from big bang nucleosynthesis to constrain the initial energy density of a decoupled condensate. in bianchi i spacetime, the same initially isotropic field configuration retains equal pressures under shear-free expansion but develops unequal pressures when the directional expansion rates differ. in our radiation-era example, the largest difference between two pressures reaches $4.4\\%$ of the condensate energy density, while the fractional change in $ρ_{\\rm ym}\\bar a^4$, with $\\bar{a}$ the mean scale factor, remains below $1.1\\times10^{-5}$ over the same interval.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2612.39851",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.40304",
+    "title": "transmission zeros and matter modes in gravitational-wave scattering by a black hole surrounded by a thin fluid shell",
+    "authors": [
+      "jining tang",
+      "hongsheng zhang"
+    ],
+    "abstract": "gravitational-wave scattering by a schwarzschild black hole surrounded by a static, self-gravitating barotropic fluid shell probes both geometry and the shell equation of state. we give, to our knowledge, the first general proof that when $dp/dσ\\geq0$ at equilibrium, each even-parity partial wave with $\\ell\\geq2$ has exactly one positive frequency of complete reflection, at which the surface density oscillates while no wave reaches the horizon. the junction conditions alone fix this zero, whose frequency rises strictly with the sound speed at fixed geometry and admits a closed-form inverse; along shells sharing the exterior mass and complex quadrupole pole, the zero instead falls with the sound speed, lifting the degeneracy locally. in the light-shell limit one quadratic polynomial in $ω^2$ governs the zero and the free motion, and its roots have opposite signs, so buckling persists down to the quadrupole even for radially stable shells. for our reference shell of finite mass the quadrupole grows at a rate $γ_2\\simeq0.177/m_+$. the pole residues for an incident pulse predict both the oscillatory radiation and the growing quadrupole that soon obscures it. for two shells with identical linear response, a single surface stress proportional to the difference in the second derivatives of their pressure laws drives their differing second-order radiation and, being quadratic in the density perturbation, can excite the $\\ell=4$ buckling mode even when the pulse suppresses quadrupole growth.",
+    "submitted": "2026-12-24",
+    "categories": [
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2612.40304",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.40418",
+    "title": "new black hole solutions in einstein-geometric proca gravity with affine curvature-hypercharge mixing",
+    "authors": [
+      "elham ghorani",
+      "beyhan puliçe",
+      "farruh atamurotov",
+      "ahmadjon abdujabbarov"
+    ],
+    "abstract": "in this work, we investigate static, spherically symmetric configurations in einstein-geometric proca gravity with affine curvature-hypercharge mixing. building upon the metric-palatini framework, in which a massive geometric $z^\\prime$ boson emerges from the independent affine connection, we introduce a coupling between the antisymmetric affine ricci tensor and the standard model hypercharge field strength. following electroweak symmetry breaking, this interaction induces kinetic mixing of the geometric proca field with both the photon and the $z$ boson. we focus on the geometric proca-photon sector and investigate its gravitational implications for asymptotically anti-de sitter (ads) black hole configurations. we derive the coupled gravitational and vector field equations and investigate the resulting configurations in ads spacetime. we obtain analytical expressions for the geometric proca field and show that, in the absence of an independent maxwell charge, the electromagnetic field strength is entirely determined by the geometric proca field in the original field basis. we then examine the associated gravitational backreaction and the dependence of the metric functions on the geometric proca charge parameters, the mixing strength, and the effective proca mass. the curvature singularities and horizon structure are analyzed through the kretschmann scalar and the radial behavior of the metric functions. our numerical analysis identifies distinct parameter-space regions associated with black hole and naked-singularity configurations and reveals how the geometric proca parameters and kinetic mixing influence the locations of curvature singularities and horizons. these results characterize the gravitational implications of curvature-induced proca-photon mixing within the einstein-geometric proca framework.",
+    "submitted": "2026-12-24",
+    "categories": [
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2612.40418",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.40662",
+    "title": "dynamical systems approach of type 1 newer general relativity with matter",
+    "authors": [
+      "manuel hohmann",
+      "vasiliki karanasou"
+    ],
+    "abstract": "in this paper, we study the cosmological dynamics of a nonmetricity-based theory, the so-called newer general relativity, using dynamical systems methods for a spatially flat friedmann-lemaître-robertson-walker spacetime. in previous work, the dynamical behavior of the vacuum solutions was studied across the full parameter space. here, we extend the analysis to solutions with matter and we consider two models in particular: one involving a single fluid and one with dust and radiation. we focus our study on a physically motivated one-parameter subclass of theories, known as type 1, for which the post-newtonian parameters have the same values as in general relativity. we determine the fixed points, the occurrence of bounces and turnarounds, potential singularities and the emergence of effective dark energy. finally, we construct the phase diagrams and we discuss the possible cosmological scenarios.",
+    "submitted": "2026-12-24",
+    "categories": [
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2612.40662",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.40902",
+    "title": "the all-order structure of gravitational compton scattering by kerr black holes",
+    "authors": [
+      "dean carmi"
+    ],
+    "abstract": "we show that the angular dependence of gravitational compton scattering by a kerr black hole can be expressed in the same elliptic function space as in the schwarzschild case. this result holds for both helicity channels at generic scattering angles and to all orders in the post-minkowskian and spin expansions. we compute explicit scattering amplitudes for arbitrary incidence through seventh post-minkowskian order and quadratic order in spin. we further show that the helicity-reversing component of the connected scattering phase, is determined entirely by the angular problem. at each order in spin, only odd post-minkowskian orders contribute to this component, and the corresponding coefficients reduce to ordinary harmonic polylogarithms. using an angular resolvent, we derive an exact integral representation of this phase valid at arbitrary real frequency.",
+    "submitted": "2026-12-23",
+    "categories": [
+      "gr-qc",
+      "hep-th"
+    ],
+    "link": "https://arxiv.org/abs/2612.40902",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.41087",
+    "title": "gravitational waveforms from resonant bound orbits around a hairy kerr black hole",
+    "authors": [
+      "sen yang",
+      "yu-peng zhang",
+      "yu-qiang liu",
+      "yu-xiao liu"
+    ],
+    "abstract": "the bound geodesic motion of test particles and the associated orbital resonances provide sensitive probes of the spacetime geometry of rotating black holes. gravitational waves emitted by extreme mass-ratio inspirals offer a complementary means of testing deviations from the kerr paradigm. in this work, we investigate bound timelike geodesics, resonant orbits, and their gravitational-wave signatures in the spacetime of a hairy kerr black hole. this stationary and axisymmetric solution is characterized by a dimensionless hair parameter $α$ and a primary hair length scale $l_0$, and reduces to the kerr solution in the limit $α=0$. since the hairy deformation enters only through the radial metric function $δ(r)$, the hamilton--jacobi equation remains separable, enabling the extension of the standard kerr geodesic formalism to this spacetime. we parameterize generic eccentric and inclined orbits in terms of the orbital elements $(p,e,z_1)$ and determine the corresponding constants of motion $(e,l_z,q)$ by solving the resulting algebraic equations. based on the three fundamental orbital frequencies, we identify radial--polar and radial--azimuthal resonances and examine how the hairy parameters influence their locations. for selected equatorial resonant orbits, we further construct physically scaled numerical kludge waveforms to explore the imprints of orbital resonances on the emitted gravitational radiation. our results demonstrate that the hairy deformation modestly shifts the locations of orbital resonances and alters the associated orbital dynamics, thereby leaving characteristic imprints on the gravitational-wave waveforms.",
+    "submitted": "2026-12-24",
+    "categories": [
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2612.41087",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.41144",
+    "title": "thermodynamic and dynamical instability of the canfora-maeda black hole",
+    "authors": [
+      "jose f. rodriguez-ruiz",
+      "l. m. becerra"
+    ],
+    "abstract": "canfora and maeda found an exact einstein-skyrme black hole, for massless pions, whose hedgehog profile is frozen on the equator of the target three-sphere. its small black holes have positive heat capacity, which has been read as a sign of local thermodynamic stability. we show that, in unbounded space, these black holes are neither thermodynamically nor dynamically stable, for every coupling and horizon size. linear radial pion perturbations decouple from the metric and see a potential that is negative everywhere outside the horizon, so a tilt of the profile off the equator grows in time. the same tilt lowers the mass at fixed horizon area, without bound as the tilted region grows. the instability does not rely on the asymptotic region: a reflecting wall at $2.305$ horizon radii, which holds the profile on the equator, already traps a growing mode, and no smaller constant serves the whole family. the heat capacity misses the instability because it measures the curvature of the euclidean action only along the family of solutions. in a cavity, the hessian of the reduced action splits into a family part, fixed by the cavity heat capacity $c_r$, and the radial pulsation operator. hence, in the spherical hedgehog sector the number of static canonical negative modes equals the number of growing modes, plus one when $c_r<0$. a positive $c_r$ is thus necessary but not sufficient for canonical stability, and its sign does not decide dynamical stability. as the cavity grows, $c_r$ tends to the heat capacity $c=de/dt$ used in the literature, while the growing modes multiply without bound. a positive $c$ therefore does not certify stability.",
+    "submitted": "2026-12-24",
+    "categories": [
+      "gr-qc",
+      "astro-ph.he",
+      "hep-th"
+    ],
+    "link": "https://arxiv.org/abs/2612.41144",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.41158",
+    "title": "horizon-resolved spectroscopy of rotating multicenter kaluza-klein black holes",
+    "authors": [
+      "krishnashis mandal",
+      "arindam mondal",
+      "surya teja gavva",
+      "rickmoy samanta"
+    ],
+    "abstract": "in rotating multicenter kaluza-klein geometries, neutral scalar waves with identical frequencies and lifetimes can deposit most of their energy in different black holes. we investigate this phenomenon in stationary binaries, a triple and a chain of four rotating black holes. when black holes form mirror pairs of equal mass with spins of equal magnitude and opposite sign, reversing the direction of wave circulation preserves both the quasinormal and quasibound spectra while interchanging the absorption currents at the horizons. in one binary, reversing the phase pattern of a periodic source switches which black hole absorbs nearly all of the injected power. for quasinormal modes localized near stable light rings, we derive and numerically verify a tunnelling prediction for the spin dependence of the escape currents. we also identify mode exchanges in unequal-mass binaries. for weakly bound scalar clouds, we derive individual absorption rates, including corrections due to the masses and spins of the companion black holes. our results demonstrate that frame dragging in the exterior geometry can strongly influence the absorption of scalar waves by individual black holes, even when the angular velocity of every horizon vanishes.",
+    "submitted": "2026-12-24",
+    "categories": [
+      "gr-qc",
+      "hep-th"
+    ],
+    "link": "https://arxiv.org/abs/2612.41158",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.41190",
+    "title": "a gauge theory correspondence for the perturbed universe",
+    "authors": [
+      "yu-cheng wang",
+      "jing-rui zhang",
+      "tucker manton",
+      "yun-long zhang"
+    ],
+    "abstract": "we propose a gauge theory description of a spatially flat friedmann-lemaître-robertson-walker (flrw) universe at any finite order in cosmological perturbation theory. in the homogeneous limit, two abelian gauge fields in minkowski spacetime determine the scale factor through an electromagnetic invariant. two conserved charges fix the abundances of pressureless matter and radiation, respectively. to describe local anisotropy, we introduce a medium whose direction-dependent electromagnetic response determines the local light cone. the transverse, traceless part of the difference between the gauge potentials encodes the momentum conjugate to the spatial strain. for our choice of constitutive law and universal metric coupling, the reduced actions of the medium and the flrw universe agree before perturbative expansion. their nonlinear dynamics therefore agree order by order as long as the gauge remains regular and the fluids remain smooth. hubble damping corresponds to the time-dependent electromagnetic response of the medium. the background charges also determine the weights of the fluid stresses that source scalar-induced gravitational waves. even when the initial gravitational potential and total momentum perturbation vanish, fluid flows with compensating momenta can excite tensor modes. for two tensor waves of equal wave number propagating along orthogonal directions, we recover the polarization dependence predicted by einstein gravity.",
+    "submitted": "2026-12-24",
+    "categories": [
+      "gr-qc",
+      "hep-ph",
+      "hep-th"
+    ],
+    "link": "https://arxiv.org/abs/2612.41190",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.41312",
+    "title": "accelerating, rotating eight-charge dyonic ads black holes in gauged stu supergravity",
+    "authors": [
+      "justin f. vázquez-poritz"
+    ],
+    "abstract": "we construct an accelerating, rotating eight-charge dyonic ads black hole solution in four-dimensional gauged stu supergravity. the acceleration and nut parameters can be chosen such that there are neither conical singularities nor misner strings, leaving black holes with eight independent charges that are regular on and outside the horizon, as opposed to at most seven without acceleration. for pairwise-equal charges, we find a relatively simple solution that reduces to dyonic kerr-nut-ads black holes for vanishing acceleration, charged c-metrics for vanishing rotation, and the plebański-demiański family for vanishing scalar fields. its supersymmetric limit includes previously-conjectured black holes with spindle horizons, as well as generalizations of superstars with rotation, acceleration and nut charge. we also find a nut-like sector, which reduces to dyonic taub-nut-ads black holes for vanishing acceleration and has no counterpart in the plebański-demiański family.",
+    "submitted": "2026-12-24",
+    "categories": [
+      "hep-th",
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2612.41312",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  },
+  {
+    "id": "2612.41415",
+    "title": "conformal reconstructions of scalar-tensor gravity",
+    "authors": [
+      "luis guajardo",
+      "kristiansen lara",
+      "francisco reyes"
+    ],
+    "abstract": "we investigate the reconstruction of scalar-tensor theories from signed combinations of einstein-hilbert actions evaluated on conformally related metrics. in arbitrary spacetime dimension $d>2$, we formulate the two-copy reconstruction as a geometric problem in an auxiliary field space endowed with an indefinite metric. we unveil an underlying $\\mathrm{so}(1,1)$ structure that allows us to classify the admissible self-interaction potentials in the einstein and conformally coupled jordan frames. in the latter, we establish a rigidity result that requires the conformal compensators to be affine functions of the scalar field, thereby providing a geometric derivation of the known (super-)renormalizable family of scalar potentials. in three dimensions, extending the composite chern-simons construction for scalar-tensor gravity, we recover the thermodynamic properties of a rotating hairy black hole and its associated gravitational soliton. we further establish their modular relation directly at the level of the gauge connections, consistently reproducing the black hole entropy through a cardy-like formula. finally, we show how the inclusion of additional einstein-hilbert copies relaxes the two-copy rigidity, allowing for the reconstruction of free and massive klein-gordon scalar field actions.",
+    "submitted": "2026-12-24",
+    "categories": [
+      "hep-th",
+      "gr-qc"
+    ],
+    "link": "https://arxiv.org/abs/2612.41415",
+    "relevance_score": 1,
+    "filter_reason": "keyword match"
+  }
+]
